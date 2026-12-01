@@ -16,6 +16,9 @@
   "context" : [{
     "type" : "element",
     "expression" : "CDSHooksResponse.cards.suggestions.actions.extension"
+  }, {
+    "type" : "element",
+    "expression" : "CDSHooksResponse.systemActions.extension"
   }],
   "differential": {
     "element": [
