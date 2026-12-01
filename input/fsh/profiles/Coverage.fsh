@@ -7,9 +7,9 @@ Description: "This profile specifies constraints on the Coverage resource to sup
 * . ^definition = "This profile specifies constraints on the Coverage resource to support coverage requirements discovery."
 * ^extension[$compliesWithProfile][+].valueCanonical = "http://hl7.org/fhir/us/core/StructureDefinition/us-core-coverage|6.1.0"
 * policyHolder MS
-* policyHolder only Reference(CRDPatient or CRDOrganization)
+* policyHolder only Reference(CRDPatient or USCoreRelatedPersonProfile or CRDOrganization)
 * subscriber MS
-* subscriber only Reference(CRDPatient)
+* subscriber only Reference(CRDPatient or USCoreRelatedPersonProfile)
 * beneficiary only Reference(CRDPatient)
 * dependent MS
 * payor only Reference(CRDOrganization)
