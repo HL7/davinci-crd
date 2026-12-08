@@ -216,20 +216,20 @@ When using the "Propose Alternate Request" response type, the proposed orders (a
     </tr>
   </thead>
   <tr>
-    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td><a href="StructureDefinition-profile-appointment-with-order.html">profile-appointment-with-order</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-appointment-no-order.html">profile-appointment-no-order</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-communicationrequest.html">profile-communicationrequest</a></td>
     <td/>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
-  </tr>
-  <tr>
-    <td><a href="StructureDefinition-profile-encounter.html">profile-encounter<sup>†</sup></a></td>
-    <td/>
-  </tr>
-  <tr>
-    <td/>
-    <td><a href="{{site.data.fhir.ver.uscore6}}/StructureDefinition-us-core-medication.html">us-core-medication</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
@@ -248,7 +248,6 @@ When using the "Propose Alternate Request" response type, the proposed orders (a
     <td/>
   </tr>
 </table>
-<sup>†</sup> Only used if updating an Encounter (e.g., to add a note)
 
 §§
 
