@@ -75,7 +75,7 @@ RuleSet: CommonClient
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of ordering and/or performing organization's information if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresourceCRD(#Patient, profile-patient)
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of the patient demographics if patient is not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
-  * insert CSresource(#Practitioner, "http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner")
+  * insert CSresourceCRD(#Practitioner, profile-practitioner)
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of ordering and/or performing provider's information if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresource(#PractitionerRole, "http://hl7.org/fhir/us/davinci-hrex/StructureDefinition/hrex-practitionerrole")
     * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of ordering and/or performing provider's (including associated Practitioners and Organizations) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])

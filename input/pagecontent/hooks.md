@@ -101,8 +101,8 @@ While this hook supports userIds of Patient and RelatedPerson, for CRD purposes 
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
     <td/>
-    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-practitioner.html">US Core practitioner</a></td>
   </tr>
   <tr>
     <td/>
@@ -141,8 +141,8 @@ Note that Practitioner and PractitionerRole include both licensed healthcare pro
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
     <td/>
-    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-practitioner.html">US Core practitioner</a></td>
   </tr>
   <tr>
     <td/>
@@ -182,8 +182,8 @@ Potentially relevant CRD advice related to this hook might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
     <td/>
-    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-practitioner.html">US Core practitioner</a></td>
   </tr>
   <tr>
     <td/>
@@ -252,8 +252,8 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
     <td/>
-    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-practitioner.html">US Core practitioner</a></td>
   </tr>
   <tr>
     <td/>
@@ -347,8 +347,8 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
     <td/>
-    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-practitioner.html">US Core practitioner</a></td>
   </tr>
   <tr>
     <td/>
