@@ -2,7 +2,7 @@
 
 ### Usage
 
-§prof-2^crd-client^exchange:CRD Clients **SHALL** use either this Appointment without Order and/or the [no-order](StructureDefinition-profile-appointment-no-order.html) to provide `appointments` context objects to CRD Servers when invoking the [appointment-book](hooks.html#appointment-book) hook as well as to [resolve other references](foundation.html#additional-data-retrieval) to Appointment resources.§
+§prof-2^crd-client^exchange:CRD Clients **SHALL** use either this Appointment with Order profile and/or the [no-order](StructureDefinition-profile-appointment-no-order.html) profile to provide `appointments` context objects to CRD Servers when invoking the [appointment-book](hooks.html#appointment-book) hook as well as to [resolve other references](foundation.html#additional-data-retrieval) to Appointment resources.§
 
 This profile conveys the details of the appointment in an associated [ServiceRequest](StructureDefinition-profile-servicerequest.html).
 
