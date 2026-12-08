@@ -39,7 +39,6 @@
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.actions.type">
 			<path value="CDSHooksResponse.cards.suggestions.actions.type"/>
-			<patternCode value="create"/>
 			<mustSupport value="true"/>
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.actions.resource">
