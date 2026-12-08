@@ -217,9 +217,9 @@ Severity: #error
 Expression: "extension.where(url = 'reason').empty() or extension.where(url = 'reason').value.text.exists() or extension.where(url = 'reason').value.memberOf('http://hl7.org/fhir/us/davinci-crd/ValueSet/coverageAssertionReasons')"
 
 Invariant: crd-ci-q8
-Description: "If doc-purpose is present with a value other than 'conditional', then reason must be present"
+Description: "If doc-needed is present with a value other than 'conditional', then reason must be present"
 Severity: #error
-Expression: "extension.where(url = 'doc-purpose' and value != 'conditional').exists() implies extension.where(url = 'reason').exists()"
+Expression: "extension.where(url = 'doc-needed' and value != 'conditional').exists() implies extension.where(url = 'reason').exists()"
 
 Invariant: crd-ci-q9
 Description: "If any of 'covered', 'pa-needed', or 'doc-needed' is set to 'indeterminate', then reason must be present to explain the issue that is preventing the payer from making a coverage determination."
