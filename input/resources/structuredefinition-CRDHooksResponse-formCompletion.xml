@@ -41,6 +41,7 @@
 			<type>
         <code value="Resource"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-taskquestionnaire"/>
+        <profile value="http://hl7.org/fhir/StructureDefinition/Questionnaire"/>
       </type>
       <mustSupport value="true"/>
 		</element>
