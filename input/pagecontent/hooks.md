@@ -379,4 +379,4 @@ Use and profiles for [order-select](#order-select) also apply to `order-sign`.  
 
 Notes: 
 * §hook-38^crd-server^processing:CRD Servers **MAY** use the order-sign hook as a basis for associating a patient with a particular practitioner from a payer attribution perspective.§
-* §hook-39^crd-client,crd-server^exchange,processing:CRD clients and servers **SHALL**, at minimum, support returning and processing the [Coverage Information](StructureDefinition-ext-coverage-information.html) system action for all invocations of the order-select hook.§
+* <a name="FHIR-57896"> </a><a name="FHIR-56985"> </a>§hook-39^crd-client,crd-server^exchange,processing:CRD clients and servers **SHALL**, at minimum, support returning and processing the [Coverage Information](StructureDefinition-ext-coverage-information.html) system action for all invocations of the order-sign hook.§
