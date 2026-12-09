@@ -8,6 +8,7 @@ Description: "This profile defines the common requirements for all CRD Bundles u
 * type = #collection
 * total 0..0
 * entry 1..* MS
+  * obeys crd-bun1
   * fullUrl 1..1
   * resource 1..1
   * search 0..0
@@ -29,3 +30,8 @@ Title: "CRD Bundle of Request Resources"
 Description: "This profile defines the Bundle used to convey the relevant orders for the order-select and order-sign hooks."
 * ^experimental = false
 * entry.resource only CRDCommunicationRequest or CRDDeviceRequest or CRDMedicationRequest or CRDNutritionOrder or CRDServiceRequest or CRDVisionPrescription
+
+Invariant: crd-bun1
+Description: "Resources passed as context must have an id"
+Severity: #error
+Expression: "resource.id.exists()"
