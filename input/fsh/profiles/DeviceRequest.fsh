@@ -4,7 +4,6 @@ Id: profile-devicerequest
 Title: "CRD Device Request"
 Description: "This profile specifies extensions and constraints on the DeviceRequest resource to support coverage requirements discovery."
 * ^experimental = false
-* id 1..1
 * extension ^slicing.discriminator[+].type = #value
 * extension ^slicing.discriminator[=].path = "url"
 * extension ^slicing.discriminator[+].type = #value

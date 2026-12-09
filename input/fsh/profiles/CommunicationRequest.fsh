@@ -4,7 +4,6 @@ Id: profile-communicationrequest
 Title: "CRD Communication Request"
 Description: "This profile specifies constraints on the CommunicationRequest resource to support coverage requirements discovery."
 * ^experimental = false
-* id 1..1
 * ^extension[$fmm].valueInteger = 1
 * extension contains CRDCoverageInformation named Coverage-Information 0..* MS
 * contained MS

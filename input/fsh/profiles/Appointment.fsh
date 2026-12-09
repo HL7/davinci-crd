@@ -5,7 +5,6 @@ Title: "CRD Base Appointment"
 Description: "This profile specifies extensions and constraints on the Appointment resource to support coverage requirements discovery."
 * obeys crd-apt1 and crd-apt2
 * ^experimental = false
-* id 1..1
 * ^abstract = true
 * contained MS
   * ^comment = "Any references found in this resource, with the exception of 'Patient' could potentially be resource-specific and thus transmitted as contained resources."
