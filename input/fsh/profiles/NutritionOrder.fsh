@@ -4,6 +4,7 @@ Id: profile-nutritionorder
 Title: "CRD Nutrition Order"
 Description: "This profile specifies extensions and constraints on the NutritionOrder resource to support coverage requirements discovery."
 * ^experimental = false
+* id 1..1
 * ^extension[$fmm].valueInteger = 1
 * extension ^slicing.discriminator[+].type = #value
 * extension ^slicing.discriminator[=].path = "url"
