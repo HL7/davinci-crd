@@ -101,7 +101,7 @@ While this hook supports userIds of Patient and RelatedPerson, for CRD purposes 
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
+    <td><span class="modified-content"><a name="FHIR-58810"> </a><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></span></td>
     <td/>
   </tr>
   <tr>
@@ -141,7 +141,7 @@ Note that Practitioner and PractitionerRole include both licensed healthcare pro
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
+    <td><span class="modified-content"><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></span></td>
     <td/>
   </tr>
   <tr>
@@ -182,7 +182,7 @@ Potentially relevant CRD advice related to this hook might include:
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
+    <td><span class="modified-content"><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></span></td>
     <td/>
   </tr>
   <tr>
@@ -252,7 +252,7 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
+    <td><span class="modified-content"><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></span></td>
     <td/>
   </tr>
   <tr>
@@ -347,7 +347,7 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></td>
+    <td><span class="modified-content"><a href="StructureDefinition-profile-practitioner.html">profile-practitioner</a></span></td>
     <td/>
   </tr>
   <tr>
