@@ -16,9 +16,17 @@
 	<baseDefinition value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponseBase"/>
 	<derivation value="constraint"/>
 	<differential>
+		<element id="CDSHooksResponse">
+			<path value="CDSHooksResponse"/>
+			<constraint>
+        <key value="crd-resfc-1"/>
+        <severity value="error"/>
+        <human value="Form completion must be conveyed using either cards or system actions"/>
+        <expression value="cards.exists() or systemActions.exists()"/>
+      </constraint>
+		</element>
 		<element id="CDSHooksResponse.cards">
 			<path value="CDSHooksResponse.cards"/>
-			<min value="1"/>
 			<mustSupport value="true"/>
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions">
@@ -51,6 +59,29 @@
 		</element>
 		<element id="CDSHooksResponse.cards.links">
 			<path value="CDSHooksResponse.cards.links"/>
+			<max value="0"/>
+		</element>
+		<element id="CDSHooksResponse.systemActions">
+			<path value="CDSHooksResponse.systemActions"/>
+			<mustSupport value="true"/>
+		</element>
+		<element id="CDSHooksResponse.systemActions.type">
+			<path value="CDSHooksResponse.systemActions.type"/>
+			<patternCode value="create"/>
+			<mustSupport value="true"/>
+		</element>
+		<element id="CDSHooksResponse.systemActions.resource">
+			<path value="CDSHooksResponse.systemActions.resource"/>
+			<min value="1"/>
+			<type>
+        <code value="Resource"/>
+        <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-taskquestionnaire"/>
+        <profile value="http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire"/>
+      </type>
+      <mustSupport value="true"/>
+		</element>
+		<element id="CDSHooksResponse.systemActions.resourceId">
+			<path value="CDSHooksResponse.systemActions.resourceId"/>
 			<max value="0"/>
 		</element>
 	</differential>
