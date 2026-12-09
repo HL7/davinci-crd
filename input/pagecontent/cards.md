@@ -204,7 +204,7 @@ Multiple alternatives can be proposed by providing multiple suggestions. §resp-
 
 §resp-54^crd-server^exchange:The choice of "update" vs. "delete + create" **SHOULD** be based on how significant the change is and how relevant the other decision support on the original request will still be.§ If cards returned by other service providers might still be relevant (e.g., because there was just a small change in dose or frequency), then performing an update will allow updates from other decision support cards to also be applied. If the change is significant enough that other decision support will not be relevant, a "delete + create" will allow the client to suppress decision support cards that no longer apply.
 
-§§resp-55^crd-server^exchange:When using the "Propose Alternate Request" response type, the proposed orders **SHALL** comply with the required profiles.^
+<div markdown="1" class="modified-content fhir-conformance" id="resp-55^crd-server^exchange" summary="When using the 'Propose Alternate Request' response type, the proposed orders **SHALL** comply with the required profiles."><a name="FHIR-56701-a"> </a>
 
 When using the "Propose Alternate Request" response type, the proposed orders **SHALL** comply with the following profiles:
 
@@ -249,7 +249,7 @@ When using the "Propose Alternate Request" response type, the proposed orders **
   </tr>
 </table>
 
-§§
+</div>
 
 For example, this card proposes replacing the draft prescription for a brand-name drug (shown only as the 'resourceType' and 'id' from the `draftOrders` entry) and instead creating an equivalent prescription with a lower-cost medication.
 
