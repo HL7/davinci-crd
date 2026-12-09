@@ -122,7 +122,7 @@ functionality.  However, not all the capabilities and guidance included there ha
 For this release of the implementation guide, these requirements will be handled as follows:
 
 #### if-none-exist
-<p class="modified-content" markdown="1">The `suggestion.action` object will use an extension to carry the if-none-exist query, as per FHIR's [conditional create]({{site.data.fhir.path}}http.html#ccreate) functionality.  The extension property will be [davinci-crd.if-none-exist](StructureDefinition-CDSHookServiceResponseExtensionIfNoneExist.html).</p>
+<p class="modified-content" markdown="1"><a name="FHIR-58269"> </a>The `suggestion.action` and `systemAction` objects will use an extension to carry the if-none-exist query, as per FHIR's [conditional create]({{site.data.fhir.path}}http.html#ccreate) functionality.  The extension property will be [davinci-crd.if-none-exist](StructureDefinition-CDSHookServiceResponseExtensionIfNoneExist.html).</p>
 
 <span class="modified-content" markdown="1"><a name="FHIR-52533"> </a><a name="FHIR-52707"> </a>For example, this [CDS Hooks Suggestion]({{site.data.fhir.ver.cdshooks}}/index.html#suggestion) adhering to the [Request Form Completion Response Type](cards.html#request-form-completion-response-type) contains a single [Action]({{site.data.fhir.ver.cdshooks}}/index.html#action) referencing an HL7 [Questionnaire]({{site.data.fhir.path}}questionnaire.html).</span>  The Questionnaire will only be created if it did not already exist:
 
