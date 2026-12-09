@@ -42,29 +42,29 @@ RuleSet: CommonClient
   * insert CSresourceCRD(#Appointment, profile-appointment-with-order)
     * resource[=].supportedProfile[+] = "http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-no-order"
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the appointment in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the appointment in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#CommunicationRequest, profile-communicationrequest)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the communication request in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the communication request in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#DeviceRequest, profile-devicerequest)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the device request in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the device request in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#Encounter, profile-encounter)
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the encounter in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the encounter in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
     * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of the encounter for a nutrition order (including referenced location) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
     * resource[=].versioning = #versioned-update
   * insert CSresourceCRD(#MedicationRequest, profile-medicationrequest)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the medication request in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the medication request in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#NutritionOrder, profile-nutritionorder)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the nutrition order in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the nutrition order in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#ServiceRequest, profile-servicerequest)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the service requests in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the service requests in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#VisionPrescription, profile-visionprescription)
     * resource[=].versioning = #versioned-update
-    * insert CSinteraction(#MAY, #update, [[Allows annotating the vision prescription in response to a card.  (When CRD Clients support hook invocation on this resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.)]])
+    * insert CSinteraction(#MAY, #update, [[Allows annotating the vision prescription in response to a card.  See [conf-15](conformance.html#conf-15) for expectations on updating coverage-information extensions.]])
   * insert CSresourceCRD(#Coverage, profile-coverage)
     * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of the patient's coverage information if it is not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)  Note that only coverages relevant to the payer(s) associated with the requesting CRD Server are allowed to be returned.]])
   * insert CSresourceCRD(#Device, profile-device)
