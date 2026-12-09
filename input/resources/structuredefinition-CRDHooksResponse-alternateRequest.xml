@@ -27,8 +27,8 @@
 			<constraint>
         <key value="crd-respar-1"/>
         <severity value="error"/>
-        <human value="Must have either one update action or one delete and one create action"/>
-        <expression value="(actions.count()=1 and actions.all(type='update')) or (actions.count()=2 and actions.exists(type='create') and actions.exists(type='delete') and actions.where(type='create').all(resource.exists() and resourceId.empty()) and actions.where(type='delete').all(resource.empty() and resourceId.exists()))"/>
+        <human value="Must have either one update action or one delete and one create action, plus optional create actions for referenced Device or Medication resources"/>
+        <expression value="actions.where(type='create').all(resource.exists() and resourceId.empty()) and ((actions.where(type='update').count()=1 and actions.where(type='delete').empty() and actions.where(type='create').all(resource is Device or resource is Medication)) or (actions.where(type='update').empty() and actions.where(type='delete').count()=1 and actions.where(type='delete').all(resource.empty() and resourceId.exists()) and actions.where(type='create' and (resource is Device or resource is Medication).not()).count()=1))"/>
       </constraint>
 			<mustSupport value="true"/>
 		</element>
@@ -44,12 +44,15 @@
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.actions.resource">
 			<path value="CDSHooksResponse.cards.suggestions.actions.resource"/>
+			<comment value="Device and Medication resources are only included if referenced from a DeviceRequest or MedicationRequest, respectively."/>
 			<type>
         <code value="Resource"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-with-order"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-no-order"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-communicationrequest"/>
+        <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-device"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-devicerequest"/>
+        <profile value="http://hl7.org/fhir/us/core/StructureDefinition/us-core-medication"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-medicationrequest"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-nutritionorder"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-servicerequest"/>

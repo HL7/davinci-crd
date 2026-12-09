@@ -228,8 +228,16 @@ When using the "Propose Alternate Request" response type, the proposed orders (a
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
+  </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore6}}/StructureDefinition-us-core-medication.html">us-core-medication</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
