@@ -35,6 +35,12 @@ This specification makes significant use of [FHIR profiles]({{site.data.fhir.pat
 
 The full set of profiles defined in this implementation guide can be found by following the links on the [Artifacts](allartifacts.html) page.
 
+<div class="new-content" markdown="1">
+<a name="FHIR-60058"> </a>
+### Contained resources
+FHIR allows referenced resources to be nested as [contained]({{site.data.fhir.path}}references.html#contained) resources.  For example, a MedicationRequest.medication might point to a contained Medication rather than a stand-alone resource.  §conf-16^crd-client^exchange:CRD clients **SHALL** only use 'contained' resources where the target does not have its own independent identity.§  In other words, 'contained' is not used as a 'handy packaging mechanism'.  §conf-17^crd-server^processing:CRD servers **SHALL** handle referenced contained resources in the same manner they process non-contained resources.§
+</div>
+
 ### US Core
 This implementation guide also leverages the [US Core 3.1]({{site.data.fhir.ver.uscore3}}), [US Core 6.1]({{site.data.fhir.ver.uscore6}}), and [US Core 7.0]({{site.data.fhir.ver.uscore7}}) set of profiles defined by HL7 for sharing non-veterinary EHR individual health data in the United States. Where US Core profiles exist, this guide either leverages them directly or uses them as a base for any additional constraints needed to support the coverage requirements discovery use case. Where no constraints are needed, this IG does not define additional profiles, as all US Core profiles are deemed to be part of this IG and available for use in CRD communications. For example, the US Core Observation and Condition profiles are likely to be of interest in at least some CRD scenarios and may be used by solutions conformant to this guide.
 
