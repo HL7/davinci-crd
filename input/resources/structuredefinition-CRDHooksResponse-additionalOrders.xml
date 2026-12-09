@@ -38,15 +38,12 @@
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.actions.resource">
 			<path value="CDSHooksResponse.cards.suggestions.actions.resource"/>
-			<comment value="Device and Medication resources are only included if referenced from a DeviceRequest or MedicationRequest, respectively."/>
 			<type>
         <code value="Resource"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-with-order"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-no-order"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-communicationrequest"/>
-        <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-device"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-devicerequest"/>
-        <profile value="http://hl7.org/fhir/us/core/StructureDefinition/us-core-medication"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-medicationrequest"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-nutritionorder"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-servicerequest"/>
