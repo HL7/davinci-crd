@@ -19,10 +19,16 @@
 		<element id="CDSHooksResponse">
 			<path value="CDSHooksResponse"/>
 			<constraint>
-        <key value="crd-resfc-1"/>
+        <key value="crd-resfc-2"/>
         <severity value="error"/>
         <human value="Form completion must be conveyed using either cards or system actions"/>
         <expression value="cards.exists() or systemActions.exists()"/>
+      </constraint>
+			<constraint>
+        <key value="crd-resfc-3"/>
+        <severity value="error"/>
+        <human value="System actions for form completion must include a Task create action"/>
+        <expression value="systemActions.empty() or systemActions.where(resource is Task).exists()"/>
       </constraint>
 		</element>
 		<element id="CDSHooksResponse.cards">
