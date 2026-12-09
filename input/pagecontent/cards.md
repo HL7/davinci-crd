@@ -260,11 +260,11 @@ For example, this card proposes replacing the draft prescription for a brand-nam
 
 
 ### Identify Additional Orders Response Type
-This response type can be used to present a card that recommends the introduction of additional orders as companions or prerequisites for the current order. For example, the payer might recommend that certain lab tests be ordered along with a medication that is known to affect liver function. This will normally involve additional 'create' actions. The fact that there is no 'delete' for the original order conveys that these are supplemental actions rather than replacement actions. As with the [Propose Alternate Request](#propose-alternate-request-response-type) response type, in some cases multiple resources will need to be created to convey the full suggestion such as 'medication', 'device', etc.
+This response type can be used to present a card that recommends the introduction of additional orders as companions or prerequisites for the current order. For example, the payer might recommend that certain lab tests be ordered along with a medication that is known to affect liver function. This will normally involve additional 'create' actions. The fact that there is no 'delete' for the original order conveys that these are supplemental actions rather than replacement actions. <span class="modified-content" markdown="1"><a name="FHIR-56702"> </a>As with the [Propose Alternate Request](#propose-alternate-request-response-type) response type, Medication and Device resources are not created; any Medication or Device referenced by a proposed order will either point to a resource that already exists on the CRD client or be [contained]({{site.data.fhir.path}}references.html#contained) within the order.</span>
 
-§§resp-57^crd-server^exchange:When using the "Identify Additional Orders" response type, the proposed orders and any associated resources **SHALL** comply with the required profiles^
+<div markdown="1" class="modified-content fhir-conformance" id="resp-57^crd-server^exchange" summary="When using the 'Identify Additional Orders' response type, the proposed orders **SHALL** comply with the required profiles"><a name="FHIR-56702-a"> </a>
 
-When using the "Identify Additional Orders" response type, the proposed orders and any associated resources **SHALL** comply with the following profiles:
+When using the "Identify Additional Orders" response type, the proposed orders **SHALL** comply with the following profiles:
 
 <table class="grid">
   <thead>
@@ -274,20 +274,20 @@ When using the "Identify Additional Orders" response type, the proposed orders a
     </tr>
   </thead>
   <tr>
-    <td><a href="StructureDefinition-profile-communicationrequest.html">profile-communicationrequest</a></td>
+    <td><a href="StructureDefinition-profile-appointment-with-order.html">profile-appointment-with-order</a></td>
     <td/>
   </tr>
   <tr>
-    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td><a href="StructureDefinition-profile-appointment-no-order.html">profile-appointment-no-order</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-communicationrequest.html">profile-communicationrequest</a></td>
     <td/>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
-  </tr>
-  <tr>
-    <td/>
-    <td><a href="{{site.data.fhir.ver.uscore6}}/StructureDefinition-us-core-medication.html">us-core-medication</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
@@ -307,7 +307,7 @@ When using the "Identify Additional Orders" response type, the proposed orders a
   </tr>
 </table>
 
-§§
+</div>
 
 This example proposes adding a monthly test to check liver function:
 
