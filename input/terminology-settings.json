@@ -4,5 +4,8 @@
   "parameter" : [{
     "name" : "system-version",
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  }, {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
   }]
 }
