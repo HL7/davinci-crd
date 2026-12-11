@@ -98,9 +98,14 @@
             "code": {
               "coding": [
                 {
-                  "system": "https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
+                  "system": "http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
                   "code": "E0431",
                   "display": "Portable gaseous oxygen system, rental; includes portable container, regulator, flowmeter, humidifier, cannula or mask, and tubing"
+                },
+                {
+                  "system": "https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
+                  "code": "E0431",
+                  "display": "Incorrect coding using invalid old HCPCS code system URI"
                 }
               ]
             },
