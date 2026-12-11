@@ -12,6 +12,10 @@
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -20,35 +24,11 @@ v: {
   "display" : "Diclofenac Potassium (product)",
   "code" : "0093-0948",
   "system" : "http://hl7.org/fhir/sid/ndc",
-  "version" : "2021-11-01",
-  "severity" : "warning",
-  "error" : "The concept '0093-0948' has a status of inactive and its use should be reviewed",
+  "version" : "20261117",
   "server" : "https://tx.fhir.org/r4",
-  "inactive" : true,
-  "diagnostics" : "0ms tx-op\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Validate \"[http://hl7.org/fhir/sid/ndc#0093-0948 (\"Diclofenac Potassium (product)\")]\"\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Check \"http://hl7.org/fhir/sid/ndc#0093-0948\"\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: CodeSystem found: http://hl7.org/fhir/sid/ndc|2021-11-01 for http://hl7.org/fhir/sid/ndc|2021-11-01\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: check code in (http://hl7.org/fhir/sid/ndc) at CodeableConcept.coding[0]\n23ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Code \"0093-0948\" found in http://hl7.org/fhir/sid/ndc|2021-11-01",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: Validate \"[http://hl7.org/fhir/sid/ndc#0093-0948 (\"Diclofenac Potassium (product)\")]\"\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: Check \"http://hl7.org/fhir/sid/ndc#0093-0948\"\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: CodeSystem found: http://hl7.org/fhir/sid/ndc|20261117 for http://hl7.org/fhir/sid/ndc|20261117\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: check code in (http://hl7.org/fhir/sid/ndc) at CodeableConcept.coding[0]\n6ms http://hl7.org/fhir/sid/ndc/vs|20261117: Code \"0093-0948\" found in http://hl7.org/fhir/sid/ndc|20261117",
   "issues" : {
-  "resourceType" : "OperationOutcome",
-  "issue" : [{
-    "extension" : [{
-      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
-      "valueString" : "INACTIVE_CONCEPT_FOUND"
-    },
-    {
-      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
-      "valueUrl" : "https://tx.fhir.org/r4"
-    }],
-    "severity" : "warning",
-    "code" : "business-rule",
-    "details" : {
-      "coding" : [{
-        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
-        "code" : "code-comment"
-      }],
-      "text" : "The concept '0093-0948' has a status of inactive and its use should be reviewed"
-    },
-    "expression" : ["CodeableConcept.coding[0]"]
-  }]
+  "resourceType" : "OperationOutcome"
 }
 
 }
@@ -66,6 +46,10 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -74,35 +58,11 @@ v: {
   "display" : "OxyContin (product)",
   "code" : "59011-410",
   "system" : "http://hl7.org/fhir/sid/ndc",
-  "version" : "2021-11-01",
-  "severity" : "warning",
-  "error" : "The concept '59011-410' has a status of inactive and its use should be reviewed",
+  "version" : "20261117",
   "server" : "https://tx.fhir.org/r4",
-  "inactive" : true,
-  "diagnostics" : "0ms tx-op\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Validate \"[http://hl7.org/fhir/sid/ndc#59011-410 (\"OxyContin (product)\")]\"\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Check \"http://hl7.org/fhir/sid/ndc#59011-410\"\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: CodeSystem found: http://hl7.org/fhir/sid/ndc|2021-11-01 for http://hl7.org/fhir/sid/ndc|2021-11-01\n0ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: check code in (http://hl7.org/fhir/sid/ndc) at CodeableConcept.coding[0]\n22ms http://hl7.org/fhir/sid/ndc/vs|2021-11-01: Code \"59011-410\" found in http://hl7.org/fhir/sid/ndc|2021-11-01",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: Validate \"[http://hl7.org/fhir/sid/ndc#59011-410 (\"OxyContin (product)\")]\"\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: Check \"http://hl7.org/fhir/sid/ndc#59011-410\"\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: CodeSystem found: http://hl7.org/fhir/sid/ndc|20261117 for http://hl7.org/fhir/sid/ndc|20261117\n1ms http://hl7.org/fhir/sid/ndc/vs|20261117: check code in (http://hl7.org/fhir/sid/ndc) at CodeableConcept.coding[0]\n2ms http://hl7.org/fhir/sid/ndc/vs|20261117: Code \"59011-410\" found in http://hl7.org/fhir/sid/ndc|20261117",
   "issues" : {
-  "resourceType" : "OperationOutcome",
-  "issue" : [{
-    "extension" : [{
-      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
-      "valueString" : "INACTIVE_CONCEPT_FOUND"
-    },
-    {
-      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
-      "valueUrl" : "https://tx.fhir.org/r4"
-    }],
-    "severity" : "warning",
-    "code" : "business-rule",
-    "details" : {
-      "coding" : [{
-        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
-        "code" : "code-comment"
-      }],
-      "text" : "The concept '59011-410' has a status of inactive and its use should be reviewed"
-    },
-    "expression" : ["CodeableConcept.coding[0]"]
-  }]
+  "resourceType" : "OperationOutcome"
 }
 
 }

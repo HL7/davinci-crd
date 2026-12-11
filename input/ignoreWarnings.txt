@@ -6,16 +6,16 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-crd/Str
 WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-bundle-request'): The Implementation Guide contains no examples for this profile
 
 # 00b. The profile references all have an extension pointing to a sub-element, but the validation is occurring against the root profile element, not the referenced sub-element.  https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Profiles.20referencing.20sub-elements.20not.20working.20for.20LMs/with/531685344
-INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.systemActions[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: Binary/CRDServiceResponse3: CDSHooksResponse.systemActions[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.cards[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse: CDSHooksResponse.systemActions[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse2: CDSHooksResponse.cards[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Binary/CRDServiceResponse3: CDSHooksResponse.systemActions[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 
 # 00c. These codes are valid, however we need the version of CPT supported by tx.fhir.org to be updated to a more recent version.  See https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/CPT.20codes.20complaining.20about.20non-validity/with/562484006
 Unknown code '0795T' in the CodeSystem 'http://www.ama-assn.org/go/cpt' version '2023'
@@ -26,18 +26,43 @@ Unknown code '0823T' in the CodeSystem 'http://www.ama-assn.org/go/cpt' version 
 Unknown code '0915T' in the CodeSystem 'http://www.ama-assn.org/go/cpt' version '2023'
 
 # 00d. The IG publisher is incorrectly validating CRD slices against US core slices that they're not intended to derive from.  https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Checking.20terminology.20isn't.20working.20across.20slices/with/569134880
-ERROR: StructureDefinition/profile-medicationrequest: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0'
-ERROR: StructureDefinition/profile-servicerequest: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest|6.1.0'
+ERROR: StructureDefinition/profile-medicationrequest: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0' because: Mismatch in slicing at MedicationRequest.category:us-core: no slice found for the discriminator pattern:$this with the values Medication request  category  codes
+ERROR: StructureDefinition/profile-servicerequest: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest|6.1.0' because: Mismatch in slicing at ServiceRequest.category:us-core: no slice found for the discriminator pattern:$this with the values US Core ServiceRequest Category Codes
 
-# 00e. **[New Issue] New issues caused by change of tx server
-WARNING: MedicationRequest/annotated-example: MedicationRequest.medication.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://www.nlm.nih.gov/research/umls/rxnorm' version '05062024' could not be found, so the code cannot be validated. Valid versions: 02032025
-WARNING: StructureDefinition/profile-encounter: StructureDefinition: The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|6.1.0'
-WARNING: StructureDefinition/profile-encounter: StructureDefinition: The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|3.1.1'
+# 00e. **[New Issue] - Because this is a technical correction, we can't align or derive from yet.  We will in the next minor release
+US FHIR Usage rules require that all profiles on Appointment derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
+US FHIR Usage rules require that all profiles on DeviceRequest derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
+US FHIR Usage rules require that all profiles on NutritionOrder derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
+
+# 00f. **[New Issue] - This is a bug in the tools IG
+WARNING: StructureDefinition/CRDHooksResponseBase: StructureDefinition.snapshot.element[33].constraint[0]: cds-resp-2: The left side is inherently a collection, and so the expression 'type = 'delete'' may fail or return false if there is more than one item in the content being evaluated
+
+# 00g. **[New Issue] - This is a bug in the tools -https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Don.27t.20check.20for.20conformance.20words.20in.20generated.20content/with/649103920
+INFORMATION: en/Requirements-fromNarrative.ai.html: The html source contains the word 'SHALL NOT' but it is not in a text phrase marked as a conformance clause: ''
+
+# 00h. **[New Issue] - This is a tooling bug - https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/CDSHooksResponse.20FHIRPath.20error/with/649123867
+ERROR: Requirements/fromNarrative: Requirements.actor[0].extension[0][url='http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key']: Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+ERROR: Requirements/fromNarrative: Requirements.actor[1].extension[0][url='http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key']: Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+ERROR: Requirements/fromNarrative: Requirements.actor[2].extension[0][url='http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key']: Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+ERROR: Requirements/fromNarrative: Requirements.actor[3].extension[0][url='http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key']: Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+
+# 00i. **[New Issue] - We have locked the terminology version because this is a technical correction.  This will be fixed in the subsequent minor release
+WARNING: ImplementationGuide/hl7.fhir.us.davinci-crd: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package hl7.terminology.r4#7.1.0 released on 2026-03-08, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
+
+# 00j. **[New Issue] - These codes are valid in both 3.1.1 and 7.0.0  https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/CDC.20Race.20.26.20Ethnicity.20validation.20issue/with/649041602
+ERROR: Patient/example: Patient.extension[0].extension[0].value.ofType(Coding): The Coding provided (urn:oid:2.16.840.1.113883.6.238#2028-9) is not in the value set 'OMB Race Categories' (http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0), and a code is required from this value set.  (error message = Error from https://tx.fhir.org/r4: Error: This server supports the code system urn:oid:2.16.840.1.113883.6.238|3.1.1 itself, so it is not to be sent (as a tx-resource): leave it out, and the server uses its own. Only a user who is logged in, with the role 'upload-special-code-systems', may send it. If you believe you really need to, consult the server's administrator (grahameg@gmail.com))
+ERROR: Patient/example: Patient.extension[1].extension[1].value.ofType(Coding): The Coding provided (urn:oid:2.16.840.1.113883.6.238#2148-5) is not in the value set 'Detailed ethnicity' (http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0), and a code is required from this value set.  (error message = Error from https://tx.fhir.org/r4: Error: The value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20190518 can't be processed: ValueSet.compose.exclude[0].filter[0] has a modifier extension that isn't understood (vsacOpModifier))
 
 
-# 01. **[Updated to denote approval] While technically invalid, US Core has approved this as a patch https://jira.hl7.org/browse/FHIR-39382
-ERROR: StructureDefinition/profile-organization: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization|3.1.1'
-ERROR: StructureDefinition/profile-practitioner: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner|3.1.1'
+
+
+A definition for CodeSystem 'http://www.nlm.nih.gov/research/umls/rxnorm' version '05062024' could not be found, so the code cannot be validated. Valid versions: 11022026
+
+
+
+# 01. While technically invalid, US Core has approved this as a patch https://jira.hl7.org/browse/FHIR-39382
+ERROR: StructureDefinition/profile-organization: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization|3.1.1' because: The max value of '*' on the path Organization.identifier:NPI does not comply with the value '1' from the claimed profile and The max value of '*' on the path Organization.identifier:CLIA does not comply with the value '1' from the claimed profile
+ERROR: StructureDefinition/profile-practitioner: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner|3.1.1' because: The max value of '*' on the path Practitioner.identifier:NPI does not comply with the value '1' from the claimed profile
 
 # 02. These versions are before we started including Jira references in the change log and there's little value in going back to document them now
 WARNING: DA VINCI: The Change Log page (changes.html) does not include any Jira tracker items links for the section with title Release 2.0.1
@@ -50,9 +75,12 @@ WARNING: DA VINCI: The Change Log page (changes.html) does not include an h3 sec
 WARNING: DA VINCI: The Change Log page (changes.html) does not include an h3 section for the version 0.3.0
 WARNING: DA VINCI: The Change Log page (changes.html) does not include an h3 section for the version 0.1.0
 
-# 04. **[Combined suppression warnings under one heading] These are inherited from US Core and SDC
-INFORMATION: StructureDefinition/CDSHookServiceRequestExtensionRequestCRDVersion: StructureDefinition.snapshot.element[3].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0-ballot-tc1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
-INFORMATION: StructureDefinition/profile-appointment-base: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0-ballot-tc1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+# 04. **[Updated] These are inherited from US Core and SDC
+INFORMATION: StructureDefinition/profile-task-dispatch: StructureDefinition.snapshot.element[20].pattern.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/CodeSystem/task-code|4.0.1
+INFORMATION: StructureDefinition/profile-task-dispatch: StructureDefinition.differential.element[3].pattern.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/CodeSystem/task-code|4.0.1
+INFORMATION: Binary/CRDServiceRequest2: CDSHooksRequest.context.fulfillmentTasks[0]/*Task/A*/.code: Reference to draft CodeSystem http://hl7.org/fhir/CodeSystem/task-code|4.0.1
+INFORMATION: StructureDefinition/CDSHookServiceRequestExtensionRequestCRDVersion: StructureDefinition.snapshot.element[3].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+INFORMATION: StructureDefinition/profile-appointment-base: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 INFORMATION: StructureDefinition/profile-coverage: StructureDefinition.snapshot.element[29].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/profile-coverage: StructureDefinition.snapshot.element[9].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/profile-medicationrequest: StructureDefinition.snapshot.element[15].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
@@ -63,15 +91,18 @@ INFORMATION: StructureDefinition/profile-servicerequest: StructureDefinition.sna
 # 05. This link is intended to be version-independent
 %The link 'http://hl7.org/fhir/us/davinci-crd' for "Coverage Requirements Discovery (CRD)" is a canonical link and is therefore unsafe with regard to versions
 
-# 06. **[updated as approved] Device for CRD doesn't meet the constraints of Implantable Device.  Approved in US Core Ticket FHIR-29674
+# 06. Device for CRD doesn't meet the constraints of Implantable Device.  Approved in US Core Ticket FHIR-29674
 WARNING: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-device').baseDefinition: US FHIR Usage rules require that all profiles on Device derive from the core US profile. See https://confluence.hl7.org/display/CGP/US+Core+Variance+Request+Process
 
 # 07. These are example code systems, so no resolution is expected
 A definition for CodeSystem 'https://example.org/some-organization/device-codes' could not be found, so the code cannot be validated
 A definition for CodeSystem 'http://example.org/fhir/CodeSystem/SomeCodes' could not be found, so the code cannot be validated
 
-# 08. This is a terminology server limitation
+# 08. **[Updated] This is a terminology server limitation
 A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the code cannot be validated
+%The XML can't be checked for what a browser would run if it opened it: JAXP00010003: The length of entity "[xml]" is "100,001" that exceeds the "100,000" limit set by "jdk.xml.maxGeneralEntitySizeLimit". (this is not allowed on the ci-build)
+INFORMATION: ValueSet.where(id = 'edible-substance-type'): The value set expansion is too large, and only a subset has been displayed
+WARNING: Encounter/example: Encounter.hospitalization.dischargeDisposition.coding[0].system: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/PatDischargeStatus' could not be found, so the code cannot be validated
 
 # 09. These patterns are all for slices and are merely constraining the system, so this is intentional
 INFORMATION: StructureDefinition/profile-organization: StructureDefinition.snapshot.element[10].pattern.ofType(Identifier): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
@@ -80,15 +111,16 @@ INFORMATION: StructureDefinition/profile-organization: StructureDefinition.snaps
 INFORMATION: StructureDefinition/profile-practitioner: StructureDefinition.snapshot.element[10].pattern.ofType(Identifier): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 
 # 10. **[Updated pinning choices] This version pinning is expected and wanted
-%to 20240606 from choices of 20170601 (us.nlm.vsac#0.11.0), 20240606 (us.nlm.vsac#0.19.0)
-%to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#5.0.0), 3.0.0 (hl7.terminology.r4#6.2.0)
-%to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#6.2.0), 3.0.0 (hl7.terminology.r4#7.1.0)
+%to 20240606 from choices of 20170601 (us.nlm.vsac#0.18.0), 20240606 (us.nlm.vsac#0.19.0)
+%to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#5.0.0), 3.0.0 (hl7.terminology.r4#7.1.0)
+%to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#5.5.0), 3.0.0 (hl7.terminology.r4#7.1.0)
 %to 4.0.0 from choices of 3.0.0 (hl7.fhir.uv.sdc#3.0.0), 4.0.0 (hl7.fhir.uv.sdc#4.0.0)
-%to 5.0.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
-%to 5.3.0-ballot-tc1 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 5.1.0-cibuild (hl7.fhir.uv.extensions.r4#5.1.0-snapshot1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0-ballot-tc1 (hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1)
-%to 5.3.0-ballot-tc1 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0-ballot-tc1 (hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1)
+%to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+%to 5.4.1 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 5.1.0-cibuild (hl7.fhir.uv.extensions.r4#5.1.0-snapshot1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0-ballot-tc1 (hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1), 5.4.1 (hl7.fhir.uv.extensions.r4#5.4.1)
+%to 5.4.1 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0-ballot-tc1 (hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1), 5.4.1 (hl7.fhir.uv.extensions.r4#5.4.1)
 %to 7.0.0 from choices of 3.1.1 (hl7.fhir.us.core#3.1.1), 6.1.0 (hl7.fhir.us.core#6.1.0), 7.0.0 (hl7.fhir.us.core#7.0.0)
 %to 7.0.0 from choices of 6.1.0 (hl7.fhir.us.core#6.1.0), 7.0.0 (hl7.fhir.us.core#7.0.0)
+%to 1.3.1 from choices of 1.1.2 (hl7.fhir.uv.tools.r4#1.1.2), 1.3.1 (hl7.fhir.uv.tools.r4#1.3.1)
 
 # 11. These are example references and are not expected to resolve
 WARNING: Binary/CRDServiceRequest: CDSHooksRequest.context.userId: No definition could be found for URL value 'Practitioner/ABC'
@@ -103,11 +135,9 @@ INFORMATION: CodeSystem/coverage-information-codes: CodeSystem: Most code system
 INFORMATION: CodeSystem/crd-metric-codes: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
 # 13. We explicitly only want the versions pointed to in current and anticipated regulation
-WARNING: ImplementationGuide/hl7.fhir.us.davinci-crd: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is 8.0.1. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/hl7.fhir.us.davinci-crd: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is 9.0.0. This reference is getting old and the more recent version should be considered
 
 # 14. These are inherited from US Core.  US Core marks identifier as MS, but in doing so, don't actually intend that all identifiers are supported (even though that's what marking the base element as MS means)
-WARNING: StructureDefinition/profile-organization: StructureDefinition.snapshot: The slice 'CLIA' on path 'Organization.identifier' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
-WARNING: StructureDefinition/profile-organization: StructureDefinition.snapshot: The slice 'NAIC' on path 'Organization.identifier' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
 
 # 15. There is an example of this profile as part of another instance
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-medication'): The Implementation Guide contains no explicitly linked examples for this profile
@@ -123,9 +153,9 @@ WARNING: StructureDefinition/CRDHooksResponse-instructions: StructureDefinition:
 WARNING: StructureDefinition/CRDHooksResponse-launchSMART: StructureDefinition: CDSHooksResponse is labeled as an abstract type, but no concrete descendants were found (check definitions - this is usually an error unless concrete definitions are in some other package)
 
 # 17. The deprecated value sets are included as an additional binding for backwards compatibility purposes
-Reference to deprecated ValueSet http://hl7.org/fhir/us/davinci-crd/ValueSet/coverageDetail|2.2.1
+Reference to deprecated ValueSet http://hl7.org/fhir/us/davinci-crd/ValueSet/coverageDetail|2.2.2
 
-# 18. **[Updated to reflect text changes] The use of conformance verbs on these pages isn't actually as conformance statements
+# 18. The use of conformance verbs on these pages isn't actually as conformance statements
 INFORMATION: en/conformance.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'This implementation guide uses specific terminology such as SHALL, SHOULD, MAY to flag statements that have relevance for the evaluation of conformance with the guide.  As well, profiles in this implementation guide make use of the mustSupport element.  Base expectations for the interpretation of these terms are set in the FHIR core specification and general Da Vinci-wide expectations are defined in HRex.  A summary of all such conformance statements found in this implementation guide can be found here.'
 INFORMATION: en/conformance.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'In order to conform to this implementation guide, in addition to adhering to any relevant 'SHALL' statements:'
 INFORMATION: en/conformance.html: The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause: 'This implementation guide uses specific terminology such as SHALL, SHOULD, MAY to flag statements that have relevance for the evaluation of conformance with the guide.  As well, profiles in this implementation guide make use of the mustSupport element.  Base expectations for the interpretation of these terms are set in the FHIR core specification and general Da Vinci-wide expectations are defined in HRex.  A summary of all such conformance statements found in this implementation guide can be found here.'
@@ -133,7 +163,6 @@ INFORMATION: en/conformance.html: The html source contains the word 'MAY' but it
 INFORMATION: en/foundation.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'The authors of this IG acknowledge that this may limit the payer from providing full responses to all calls where a response is theoretically possible. Systems should provide the best information they can in a timely fashion and rely on other layers of the payment and adjudication process to catch issues that require longer processing. For example, if a system is able to provide a response on eligibility within the time window, but not on whether prior authorization is needed, it can return cards indicating the service is covered, but that DTR is needed (to determine prior authorization requirements). A determination that additional information is needed (e.g., via DTR) is considered to be a valid response. Where a CRD server responds with a coverage information extension indicating doc-needed of 'clinical', 'admin', or 'patient' and the payer supports DTR, the responsible organization SHOULD support soliciting the identified additional information via DTR. This expectation is intended to change to 'SHALL' in a future release.'
 INFORMATION: en/foundation.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'The expectation of CRD is that CRD servers SHOULD query all data necessary to make their coverage determination decisions if that data is available for query in the EHR and that data is not returned in prefetch.  Coverage determination decisions are whether the service is covered, whether prior authorization is required, and whether additional information needs to be gathered.  It is not acceptable for a CRD server to rely exclusively on DTR as a mechanism to retrieve data.  DTR is for data retrieval that requires human intervention or review.  There may be circumstances where time constraints prevent all needed data from being retrieved, in which case DTR retrieval of data that would not typically need human review may be necessary.  However, this should never be the design objective.  This query requirement may be tightened to 'SHALL' in a future release.'
 INFORMATION: en/changes.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'FHIR-49742 - Change logical model token 0..1 to 1..1, made expectation to provide a token 'SHALL' instead of 'will' (correction) link'
-INFORMATION: en/history.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'FHIR-49742 - Change logical model token 0..1 to 1..1, made expectation to provide a token 'SHALL' instead of 'will' (correction) link'
 INFORMATION: en/implementation.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'Key aspects of interoperability for this specification include agreement on how to identify payers, identify different types of coverage, etc. As yet, there is no industry-wide solution to this issue. However, HL7 is working with industry partners on viable solutions to these issues. Guidance and recommendations on how to manage consistent identity of payer concepts as well as other topics can be found in the CRD Implementer Support confluence page. Some of the guidance there may migrate to this specification and become 'SHALL' in future releases, so implementers are strongly encouraged to align with the guidance on the page in their early development.'
 INFORMATION: en/metrics.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'Each of these IGs recommends a set of metrics that SHOULD or MAY be collected by their respective implementations to facilitate the evaluation of adoption, functionality, processes, and improved outcomes. While there are current and proposed state requirements for prior authorization metric reporting, at the time of publication there is no requirement to report on the metrics defined here.  However, it is reasonable to believe that in the future interested entities (providers, payers, regulators, quality organizations, certification agencies, states, etc.) will ask for these metrics to evaluate the ongoing automation of the supported processes / exchanges. While this guide will not require these metrics to be captured in this release, the authors strongly recommend that each implementation do so with the expectation that collection and dissemination of these metrics may become a requirement ('SHALL') in future version of these IGs.'
 INFORMATION: en/operational.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'CRD clients and servers SHOULD support encounter-start and order-select, both to allow payer caching and to allow payers to return useful responses when possible (e.g. coverage expired, service not covered) with the limited information available in those hooks.  Requirements for either or both hook might be tightened to 'SHALL' in a future release of this specification.'
@@ -151,19 +180,14 @@ No definition could be found for URL value 'https://codesystem.x12.org/005010/13
 WARNING: ValueSet.where(id = 'X12ServiceType'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/1365' could not be found, so the value set cannot be expanded
 
 # 22. These repetitions are not expected to match any slices
-INFORMATION: Practitioner/full: Practitioner.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-practitioner|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: ServiceRequest/example: ServiceRequest.reasonCode[0].coding[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-servicerequest|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Practitioner/full: Practitioner.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-practitioner|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: ServiceRequest/example: ServiceRequest.reasonCode[0].coding[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-servicerequest|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 
-# 23. **[New] These are from real-world examples, so the status isn't a concern
-The concept '0093-0948' has a status of inactive and its use should be reviewed
-The concept '59011-410' has a status of inactive and its use should be reviewed
 
-# 24. **[Updated approval status] All terminology with the exception of two value sets has been moved into THO.  Those have THO proposals - one approved (https://jira.hl7.org/browse/UP-668), one not (https://jira.hl7.org/browse/UP-782).  The not-yet approved one is for internal IG use, not implementer use.
+# 24. All terminology with the exception of two value sets has been moved into THO.  Those have THO proposals - one approved (https://jira.hl7.org/browse/UP-668), one not (https://jira.hl7.org/browse/UP-782).  The not-yet approved one is for internal IG use, not implementer use.
 INFORMATION: CodeSystem/temp: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
 # 25. It's ok that these sets of codes isn't enumerated
-Error from https://tx.fhir.org/r4: Error: The code System "http://www.ama-assn.org/go/cpt" has a grammar, and cannot be enumerated directly
-Unable to expand included value set 'http://hl7.org/fhir/us/davinci-crd/ValueSet/deviceRequest': Unable to expand imported value set: Error from https://tx.fhir.org/r4: Error: The code System "http://www.ama-assn.org/go/cpt" has a grammar, and cannot be enumerated directly (and Error from https://tx.fhir.org/r4: Error: The code System "http://www.ama-assn.org/go/cpt" has a grammar, and cannot be enumerated directly)
 WARNING: ValueSet.where(id = 'NUBCTypeOfBill'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/TypeOfBill' could not be found, so the value set cannot be expanded
 
 # 26. The 3.0.0-ballot is newer than 2.0.0
@@ -171,3 +195,15 @@ WARNING: ImplementationGuide/hl7.fhir.us.davinci-crd: ImplementationGuide.depend
 
 # 27. This release didn't have any associated tracker items
 WARNING: DA VINCI: The Change Log page (changes.html) does not include any Jira tracker items links for the section with title Release 2.2.1
+
+# 28. This is an invalid URL (https instead of http) inherited from US Core.  We don't expect the tx server to recognize it.
+%A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded
+
+# 29. **[New Issue] - This code can't be mapped to UCUM and doesn't need to be
+The Coding provided (http://terminology.hl7.org/CodeSystem/v3-orderableDrugForm#TAB) is not in the value set 'Common UCUM units' (http://hl7.org/fhir/ValueSet/ucum-common|4.0.1), and a code is recommended to come from this value set.  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/v3-orderableDrugForm#TAB' is not in the value set 'http://hl7.org/fhir/ValueSet/ucum-common|4.0.1')
+
+# 30. **[New Issue] - This is an invalid code system URL for HCPCS inherited from US Core.  We include it still for backwards-compatibility
+WARNING: ValueSet.where(id = 'orderDetail'): Unable to expand included value set 'http://hl7.org/fhir/us/davinci-crd/ValueSet/deviceRequest': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded)
+
+# 31. **[New Issue] - Needed to avoid a vsacOpModifier error on detailed-ethnicity in Patient
+INFORMATION: Patient/example: Patient.extension[1].extension[1].value.ofType(Coding): Reference to retired ValueSet http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123
