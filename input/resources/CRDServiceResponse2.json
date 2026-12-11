@@ -23,6 +23,7 @@
       "suggestions": [
         {
           "label": "Change to lower price name brand (selected name brand not covered)",
+          "uuid": "dcbef42a-292d-419c-99af-4c2ac55918ab",
           "actions": [
             {
               "type": "delete",
@@ -122,6 +123,7 @@
       "suggestions": [
         {
           "label": "Add monthly AST test for 1st 3 months",
+          "uuid": "5be2454a-eea6-418d-9c32-a19de4694b04",
           "actions": [
             {
               "type": "create",
@@ -207,6 +209,7 @@
       "suggestions": [
         {
           "label": "Add 'completion of the ABC form' to your task list (possibly for reassignment)",
+          "uuid": "5c07ef47-a2f4-4259-a757-de82d2f3fd86",
           "actions": [
             {
               "type": "create",

@@ -74,6 +74,7 @@
       "suggestions": [
         {
           "label": "Change to an order for purchase",
+          "uuid": "503c5f03-506a-41ef-a7f2-a198a83d0253",
           "actions": [
             {
               "type": "delete",
