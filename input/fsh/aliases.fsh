@@ -2,8 +2,8 @@
 // Code Systems - external
 Alias: $cpt                     = http://www.ama-assn.org/go/cpt
 Alias: $cmsLocation             = https://www.cms.gov/Medicare/Coding/place-of-service-codes/Place_of_Service_Code_Set
-Alias: $HCPCSReleaseCodeSets    = https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets
-Alias: $HCPCSReleaseCodeSetsBad = http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets
+Alias: $HCPCSReleaseCodeSets    = http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets
+Alias: $HCPCSReleaseCodeSetsBad = https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets
 Alias: $loinc                   = http://loinc.org
 Alias: $nubcTypeOfBill          = https://www.nubc.org/CodeSystem/TypeOfBill
 Alias: $rxnorm                  = http://www.nlm.nih.gov/research/umls/rxnorm
