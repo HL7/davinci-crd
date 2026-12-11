@@ -30,6 +30,8 @@ These requirements are somewhat different from US Core and HRex because the impl
 
 Also see the mustSupport rules for the [HRex]({{site.data.fhir.ver.hrex}}/conformance.html#mustsupport) and [US Core]({{site.data.fhir.ver.uscore7}}/must-support.html) implementation guides, which apply to content adhering to data elements profiled in those guides.
 
+<p class="new-content" markdown="1"><a name="FHIR-59917"> </a>In addition to the 'generic' U.S. Core mustSupport guidance, U.S. Core provides additional textual guidance around must support expectations, for example behavior around certain choice types.  Unless this guide makes a specific conformance statement tightening expectations, this additional U.S. Core guidance applies to CRD as well.  I.e. Implementers <i>must</i> read the full U.S. Core text to understand mustSupport expectations, not just the mustSupport section.</p>
+
 ### Profiles
 This specification makes significant use of [FHIR profiles]({{site.data.fhir.path}}profiling.html), search parameter definitions, and terminology artifacts to describe the content to be shared as part of CDS Hooks calls. The implementation guide supports FHIR [R4]({{site.data.fhir.path}}) with profiles listed for each type of hook.
 
