@@ -70,6 +70,7 @@
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.uuid">
 			<path value="CDSHooksResponse.cards.suggestions.uuid"/>
+			<min value="1"/>
 		</element>
 		<element id="CDSHooksResponse.cards.suggestions.actions">
 			<path value="CDSHooksResponse.cards.suggestions.actions"/>
