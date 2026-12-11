@@ -1,5 +1,5 @@
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -19,39 +19,52 @@
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "from-server" : true,
+  "class" : "UNKNOWN",
   "error" : "Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes' could not be found, so the value set cannot be expanded"
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "language": "en", "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : false,
-    "include" : [{
-      "system" : "http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes",
-      "concept" : [{
-        "code" : "withpa"
-      },
-      {
-        "code" : "withclaim"
-      },
-      {
-        "code" : "withorder"
-      },
-      {
-        "code" : "retain-doc"
-      }]
-    }]
-  }
-}}####
-e: {
-  "from-server" : true,
-  "error" : "Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes' could not be found, so the value set cannot be expanded"
-}
--------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -74,38 +87,48 @@ e: {
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "from-server" : true,
-  "error" : "Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes' could not be found, so the value set cannot be expanded"
-}
--------------------------------------------------------------------------------------
-{"hierarchical" : true, "language": "en", "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : false,
-    "include" : [{
-      "system" : "http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes",
-      "concept" : [{
-        "code" : "performer"
-      },
-      {
-        "code" : "location"
-      },
-      {
-        "code" : "timeframe"
-      },
-      {
-        "code" : "contract-window"
-      },
-      {
-        "code" : "detail-code"
-      }]
-    }]
-  }
-}}####
-e: {
-  "from-server" : true,
+  "class" : "UNKNOWN",
   "error" : "Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://hl7.org/fhir/us/davinci-crd/CodeSystem/coverage-information-codes' could not be found, so the value set cannot be expanded"
 }
 -------------------------------------------------------------------------------------

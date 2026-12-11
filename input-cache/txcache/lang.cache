@@ -1,46 +1,42 @@
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "urn:ietf:bcp:47",
-      "filter" : [{
-        "property" : "ext-lang",
-        "op" : "exists",
-        "value" : "false"
-      },
-      {
-        "property" : "script",
-        "op" : "exists",
-        "value" : "false"
-      },
-      {
-        "property" : "variant",
-        "op" : "exists",
-        "value" : "false"
-      },
-      {
-        "property" : "extension",
-        "op" : "exists",
-        "value" : "false"
-      },
-      {
-        "property" : "private-use",
-        "op" : "exists",
-        "value" : "false"
-      }]
-    }]
-  }
+{"hierarchical" : false, "url": "http://hl7.org/fhir/us/core/ValueSet/simple-language", "version": "7.0.0", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "from-server" : true,
-  "error" : "Error from https://tx.fhir.org/r4: Error: Language valuesets cannot be expanded as they are based on a grammar"
-}
--------------------------------------------------------------------------------------
-{"hierarchical" : false, "url": "http://hl7.org/fhir/us/core/ValueSet/simple-language", "version": "7.0.0"}####
-e: {
-  "from-server" : true,
-  "error" : "Error from https://tx.fhir.org/r4: Error: Language valuesets cannot be expanded as they are based on a grammar"
+  "class" : "UNKNOWN",
+  "error" : "Error from https://tx.fhir.org/r4: Error: This filter on urn:ietf:bcp:47 cannot be expanded"
 }
 -------------------------------------------------------------------------------------
