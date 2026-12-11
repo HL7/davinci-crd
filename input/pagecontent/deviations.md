@@ -12,7 +12,7 @@ There have been multiple versions of this specification and there are likely to 
 
 This guide defines two extensions:
 * The first, [davinci-crd.version](StructureDefinition-CDSHookServicesExtensionCRDVersion.html) appears inside each services.hook declaration in the CDS Hook services discovery response.  §dev-1^crd-server^exchange:CRD servers **SHALL** declare at least one supported CRD version for each supported hook.§  §dev-2?^crd-server^exchange:If the services endpoint can handle multiple CRD versions, it **SHALL** declare all versions it supports.§
-* The second, [davinci-crd.requestedVersion](StructureDefinition-CDSHookServicesExtensionCRDVersion.html) appears in the extensions object at the root of a CRD CDS Hooks request.  §dev-3?^crd-client^exchange:The requestedVersion extension **SHALL** be present if the service indicates it supports multiple versions for that hook, but **MAY** be present always.§
+* <a name="FHIR-56608"> </a>The second, [davinci-crd.requestedVersion](StructureDefinition-CDSHookServiceRequestExtensionRequestCRDVersion.html) appears in the extensions object at the root of a CRD CDS Hooks request.  §dev-3?^crd-client^exchange:The requestedVersion extension **SHALL** be present if the service indicates it supports multiple versions for that hook, but **MAY** be present always.§
 
 In both extensions, the version declaration is limited to the first two nodes of the CRD IG's semantic version (i.e. 2.0, not 2.0.0 or 2.0.1).  The third 'patch' portion of the version number should never impact interoperability.
 
