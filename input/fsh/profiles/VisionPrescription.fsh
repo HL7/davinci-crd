@@ -38,9 +38,9 @@ Description: "This profile defines an initial profile on the VisionPrescription 
   * ^type[0].targetProfile[0].extension[$typeMS].valueBoolean = true
   * ^type[0].targetProfile[1].extension[$typeMS].valueBoolean = true
 * lensSpecification MS
-  * extension contains CRDBillingOptions named BillingOptions 0..* MS
-  * extension[BillingOptions] ^short = "Expected Billing Code(s)"
   * product MS
+    * extension contains CRDBillingOptions named BillingOptions 0..* MS
+    * extension[BillingOptions] ^short = "Expected Billing Code(s)"
   * eye MS
   * sphere MS
   * cylinder MS
