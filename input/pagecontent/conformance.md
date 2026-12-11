@@ -9,6 +9,8 @@ In order to conform to this implementation guide, in addition to adhering to any
 
 <p class="modified-content" markdown="1">This means that §conf-1^crd-client^exchange:CRD clients **SHALL** support at least one of the three specified versions of US Core.§ §conf-2^crd-server^exchange:CRD servers **SHALL** be able to handle all three US Core versions.§</p>
 
+<p class="new-content" markdown="1"><a name="FHIR-56214"> </a><a name="FHIR-56215"> </a>§conf-15^crd-client^exchange:When CRD Clients support hook invocation on a resource, they **SHALL** support update requests changing coverage-information extensions received via system actions.  However, clients **MAY** opt to perform such updates internally via a mechanism other than their FHIR API.§</p>
+
 ### MustSupport
 Profiles in this implementation guide make use of the [mustSupport]({{site.data.fhir.path}}profiling.html#mustsupport) element.
 
