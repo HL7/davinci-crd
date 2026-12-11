@@ -200,13 +200,13 @@ Payers with existing tools that process prior authorization requests may have de
 ### Propose Alternate Request Response Type
 This response type can be used by payers to present a card with suggested alternatives to the current proposed therapy. This might be updating the order to change certain information or proposing replacing the order completely with one or more alternatives. This might be used to propose a change to a first-line treatment, to alter therapy frequency or drug dosage to be consistent with coverage guidelines, to propose covered products or services as substitutes for a non-covered service, or to propose therapeutically equivalent treatments that will have a lower cost to the patient.
 
-Multiple alternatives can be proposed by providing multiple suggestions. §resp-53^crd-server^exchange:Each suggestion **SHOULD** contain either a single "update" action to revise the existing proposed order; or a "delete" action for the current proposed order and a "create" action for the new proposed order.§ In some cases, additional "create" actions might be needed if there is a need to convey a non-[contained]({{site.data.fhir.path}}references.html#contained) Medication, Device, or other resource. <span class="modified-content" markdown="1"><a name="FHIR-57472"> </a>The "delete" action identifies the resource being replaced using the action's `resourceId` element and does not include a `resource`.</span>
+Multiple alternatives can be proposed by providing multiple suggestions. §resp-53^crd-server^exchange:Each suggestion **SHOULD** contain either a single "update" action to revise the existing proposed order; or a "delete" action for the current proposed order and a "create" action for the new proposed order.§ <span class="modified-content" markdown="1"><a name="FHIR-56701"> </a>Additional "create" actions are not used for Medication or Device resources, as these represent formulary or inventory items managed by the CRD client. Any Medication or Device referenced by the proposed order will either point to a resource that already exists on the CRD client or be [contained]({{site.data.fhir.path}}references.html#contained) within the order.</span> <span class="modified-content" markdown="1"><a name="FHIR-57472"> </a>The "delete" action identifies the resource being replaced using the action's `resourceId` element and does not include a `resource`.</span>
 
 §resp-54^crd-server^exchange:The choice of "update" vs. "delete + create" **SHOULD** be based on how significant the change is and how relevant the other decision support on the original request will still be.§ If cards returned by other service providers might still be relevant (e.g., because there was just a small change in dose or frequency), then performing an update will allow updates from other decision support cards to also be applied. If the change is significant enough that other decision support will not be relevant, a "delete + create" will allow the client to suppress decision support cards that no longer apply.
 
-§§resp-55^crd-server^exchange:When using the "Propose Alternate Request" response type, the proposed orders (and any associated resources) **SHALL** comply with the required profiles.^
+<div markdown="1" class="modified-content fhir-conformance" id="resp-55^crd-server^exchange" summary="When using the 'Propose Alternate Request' response type, the proposed orders **SHALL** comply with the required profiles."><a name="FHIR-56701-a"> </a>
 
-When using the "Propose Alternate Request" response type, the proposed orders (and any associated resources) **SHALL** comply with the following profiles:
+When using the "Propose Alternate Request" response type, the proposed orders **SHALL** comply with the following profiles:
 
 <table class="grid">
   <thead>
@@ -216,20 +216,20 @@ When using the "Propose Alternate Request" response type, the proposed orders (a
     </tr>
   </thead>
   <tr>
-    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td><a href="StructureDefinition-profile-appointment-with-order.html">profile-appointment-with-order</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-appointment-no-order.html">profile-appointment-no-order</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-communicationrequest.html">profile-communicationrequest</a></td>
     <td/>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
-  </tr>
-  <tr>
-    <td><a href="StructureDefinition-profile-encounter.html">profile-encounter<sup>†</sup></a></td>
-    <td/>
-  </tr>
-  <tr>
-    <td/>
-    <td><a href="{{site.data.fhir.ver.uscore6}}/StructureDefinition-us-core-medication.html">us-core-medication</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
@@ -248,9 +248,8 @@ When using the "Propose Alternate Request" response type, the proposed orders (a
     <td/>
   </tr>
 </table>
-<sup>†</sup> Only used if updating an Encounter (e.g., to add a note)
 
-§§
+</div>
 
 For example, this card proposes replacing the draft prescription for a brand-name drug (shown only as the 'resourceType' and 'id' from the `draftOrders` entry) and instead creating an equivalent prescription with a lower-cost medication.
 
