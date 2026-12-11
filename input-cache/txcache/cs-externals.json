@@ -1,17 +1,11 @@
 {
   "https://codesystem.x12.org/005010/1365" : null,
-  "http://unstats.un.org/unsd/methods/m49/m49.htm" : null,
-  "urn:ietf:bcp:13" : null,
   "http://nucc.org/provider-taxonomy" : {
     "server" : "http://tx.fhir.org/r4",
-    "filename" : "cs-32005ab8-a0f0-4daa-86ec-f08d9b541ea5.json"
+    "filename" : "cs-b3197efe-8de2-4ff7-a3d7-730b9e9f31de.json"
   },
-  "https://example.org/some-organization/device-codes" : null,
-  "http://example.org/fhir/CodeSystem/SomeCodes" : null,
   "http://snomed.info/sct|http://snomed.info/sct/731000124108" : null,
-  "http://snomed.info/sct" : {
-    "server" : "http://tx.fhir.org/r4",
-    "filename" : "cs-6f59bc92-5551-47e2-a1eb-cca6f0054b75.json"
-  },
+  "http://example.org/some-payer/Questionnaire/123|1.3.0" : null,
+  "http://example.org/Questionnaire/XYZ|2" : null,
   "http://codesystem.x12.org/005010/1365" : null
 }
