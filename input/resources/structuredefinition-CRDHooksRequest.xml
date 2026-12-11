@@ -93,7 +93,7 @@
           <valueString value="%resource.hook = 'appointment-book'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/us/davnci-crd/StructureDefinition/CRDHookAppointmentBookContext"/>
+          <valueCode value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDAppointmentBookContext"/>
         </extension>
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
@@ -101,7 +101,7 @@
           <valueString value="%resource.hook = 'encounter-start'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/tools/StructureDefinition/CDSEncounterStartContext"/>
+          <valueCode value="http://hl7.org/fhir/tools/StructureDefinition/CDSHookEncounterStartContext"/>
         </extension>
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
@@ -109,7 +109,7 @@
           <valueString value="%resource.hook = 'encounter-discharge'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/tools/StructureDefinition/CDSEncounterDischargeContext"/>
+          <valueCode value="http://hl7.org/fhir/tools/StructureDefinition/CDSHookEncounterDischargeContext"/>
         </extension>
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
@@ -117,7 +117,7 @@
           <valueString value="%resource.hook = 'order-dispatch'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/us/davnci-crd/StructureDefinition/CRDOrderDispatchContext"/>
+          <valueCode value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDOrderDispatchContext"/>
         </extension>
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
@@ -125,7 +125,7 @@
           <valueString value="%resource.hook = 'order-select'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/us/davnci-crd/StructureDefinition/CRDHookOrderSignContext"/>
+          <valueCode value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDOrderSelectContext"/>
         </extension>
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
@@ -133,7 +133,7 @@
           <valueString value="%resource.hook = 'order-sign'"/>
         </extension>
         <extension url="type">
-          <valueCode value="http://hl7.org/fhir/us/davnci-crd/StructureDefinition/CRDHookOrderSignContext"/>
+          <valueCode value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDOrderSignContext"/>
         </extension>
       </extension>
       <path value="CDSHooksRequest.context"/>
