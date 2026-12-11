@@ -13,5 +13,4 @@ Description: "This profile specifies constraints on the Coverage resource to sup
 * beneficiary only Reference(CRDPatient)
 * dependent MS
 * payor only Reference(CRDOrganization)
-* network MS
 * costToBeneficiary ..0
