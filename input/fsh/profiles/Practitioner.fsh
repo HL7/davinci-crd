@@ -1,5 +1,5 @@
 Profile: CRDPractitioner
-Parent: USCorePractitionerProfile
+Parent: USCorePractitionerProfile|7.0.0
 Id: profile-practitioner
 Title: "CRD Practitioner"
 Description: "This profile specifies additional constraints on the US Core Practitioner profile to support coverage requirements discovery."
