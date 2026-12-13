@@ -83,9 +83,12 @@
     </element>
 		<element id="CDSHooksRequest.fhirAuthorization.subject">
       <path value="CDSHooksRequest.fhirAuthorization.subject"/>
+			<mustSupport value="true"/>
+    </element>
+		<element id="CDSHooksRequest.fhirAuthorization.patient">
+      <path value="CDSHooksRequest.fhirAuthorization.patient"/>
 			<short value="Patient id for access"/>
 			<definition value="If the granted SMART scopes include patient scopes (i.e. 'patient/'), the access token is restricted to a specific patient. This field SHOULD be populated to identify the FHIR id of that patient."/>
-			<mustSupport value="true"/>
     </element>
 		<element id="CDSHooksRequest.context">
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/type-specifier">
