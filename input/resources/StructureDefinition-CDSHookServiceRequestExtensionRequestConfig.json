@@ -6,7 +6,7 @@
   "title": "CDS Hooks Service Request Configuration Extension",
   "status": "active",
   "experimental": false,
-  "description": "Allows passing configuration parameters when invoking a card",
+  "description": "Allows passing configuration parameters when invoking a service",
   "fhirVersion": "4.0.1",
   "kind": "logical",
   "abstract": false,

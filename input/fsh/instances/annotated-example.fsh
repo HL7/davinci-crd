@@ -13,7 +13,7 @@ Usage: #example
   * extension[billingCode].valueCoding = $cpt#77065
   * extension[billingCode].valueCoding = $cpt#77066
   * extension[billingCode].valueCoding = $cpt#77067
-  * extension[reason].valueCodeableConcept.text = "Prior auth waved due to gold-card status"
+  * extension[reason].valueCodeableConcept.text = "Prior auth waived due to gold-card status"
   * extension[reason].valueCodeableConcept = $temp#gold-card
   * extension[detail]
     * extension[category].valueCode = CoverageInformationCodes#cat-other

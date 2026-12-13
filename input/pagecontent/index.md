@@ -29,7 +29,7 @@ Individuals interested in participating in the Da Vinci Burden Reduction project
 
 A summary of the major changes from the previous release can be found [here](changes.html).
 
-One of the changes in this release is migrating a number of codes from a temporary 'custom' code system in this IG to a standard code system that will eventually allow codes to evolve without a new release of this IG and to be shared with other specifications.  Support for the CRD-specific code system alongside the new code system continues to be mandated in this release to ease transition.  The set of codes for one value set - [Coverage Assertion Reasons](ValueSet-coverageAssertionReasons.html) did not complete it's migration in time for this release.  See the comment on that value set for recommendations.
+One of the changes in this release is migrating a number of codes from a temporary 'custom' code system in this IG to a standard code system that will eventually allow codes to evolve without a new release of this IG and to be shared with other specifications.  Support for the CRD-specific code system alongside the new code system continues to be mandated in this release to ease transition.  The set of codes for one value set - [Coverage Assertion Reasons](ValueSet-coverageAssertionReasons.html) did not complete its migration in time for this release.  See the comment on that value set for recommendations.
 </blockquote>
 
 
@@ -70,7 +70,7 @@ The CRD client may actually involve multiple systems. For example, the systems t
 * The 'access token' and FHIR endpoint exposed to the CRD server has access to all relevant data, independent of which physical data store it resides.
 * The intermediary could take responsibility for the FHIR interface, such as determining which payer should receive a coverage request.
 
-There are three distinct sets of capabilities for CRD clients, one for [USCDI v1 (US-Core 3.1.1)](CapabilityStatement-crd-client3.1.html), one for [USCDI v3 (US-Core 6.1.0)](CapabilityStatement-crd-client6.1.html), and one for [USCDI v4 (US-Core 7.0.0)](CapabilityStatement-crd-client7.0.html).  Typically, a client would support only one of these, based on which US Core release the client supports internally.  There is a single CRD server set of capabilities which must be able to handle data from any of the three supported USCDI versions.
+There are three distinct sets of capabilities for CRD clients, one for [USCDI v1 (US Core 3.1.1)](CapabilityStatement-crd-client3.1.html), one for [USCDI v3 (US Core 6.1.0)](CapabilityStatement-crd-client6.1.html), and one for [USCDI v4 (US Core 7.0.0)](CapabilityStatement-crd-client7.0.html).  Typically, a client would support only one of these, based on which US Core release the client supports internally.  There is a single CRD server set of capabilities which must be able to handle data from any of the three supported USCDI versions.
 
 <blockquote class="stu-note" markdown="1">
 When CRD clients are made up of multiple systems, there will be orchestration requirements to allow each system to interact in a way that together they appear as a single monolithic system from the perspective of the CRD server. This IG provides some discussion of this on the [electronic prior authorization (ePA) Coordinators page](epa.html), though it does not yet provide any standardization about how components should interoperate to achieve the intended monolithic behavior. If there is industry interest, future releases of this IG may work to standardize some of these "intra-client" interactions.
@@ -78,7 +78,7 @@ When CRD clients are made up of multiple systems, there will be orchestration re
 
 CRD servers (or servers) are systems that act on behalf of payer organizations to share information with healthcare providers about rules and requirements related to healthcare products and services covered by a patient's health plan. A CRD server will provide coverage information related to one or more insurance plans. CRD servers are a type of CDS service as defined in the CDS Hooks Specification.
 
-There are is a single [set of capabilities for CRD servers](CapabilityStatement-crd-server.html) that spans USCDI v1 (US-Core 3.1.1) USCDI v3 (US-Core 6.1.0), and USCDI v4 (US-Core 7.0.0) expectations.  Payers will need to handle content from any of the releases, as CRD clients will be transitioning support for the versions at different times - and in some cases may provide content that spans a mixture of versions.
+There is a single [set of capabilities for CRD servers](CapabilityStatement-crd-server.html) that spans USCDI v1 (US Core 3.1.1), USCDI v3 (US Core 6.1.0), and USCDI v4 (US Core 7.0.0) expectations.  Payers will need to handle content from any of the releases, as CRD clients will be transitioning support for the versions at different times - and in some cases may provide content that spans a mixture of versions.
 
 ### Content and Organization
 This implementation guide (and the menu for it) is organized into the following sections:
@@ -89,23 +89,23 @@ This implementation guide (and the menu for it) is organized into the following 
   * [Project and Participants](credits.html) gives a high-level overview of Da Vinci and identifies the individuals and organizations involved in developing this implementation guide
   * [Burden Reduction](burden.html) identifies related specifications this implementation guide builds upon that developers should read and understand prior to implementing this specification
   * [ePA Coordinators](epa.html) acknowledges that neither the payer nor provider systems involved in CRD are monolithic and shows how the various components of provider and payer systems might interact with "ePA Coordinator" systems to satisfy the requirements of this IG
-  * [Operational Recommendations](operational.html) highlights topics that organizations should take into account when implementing the specification that fall outside the boundaries of conformance validation.
+  * [Operational Considerations](operational.html) highlights topics that organizations should take into account when implementing the specification that fall outside the boundaries of conformance validation.
 * *Specification* - Pages that set conformance expectations
   * [Conformance Expectations](conformance.html) defines base language and expectations for declaring conformance with the guide
   * [Privacy, Safety, and Security](security.html) covers considerations around data access, protection, and similar concepts that apply to all implementations
-  * [Foundational Guidance](foundation.html) covers high-level conformance expectations  that apply to all implementations
-  * [Deviations and Enhancements](deviations.html) covers detailed implementation requirements and conformance expectations that are independent of specific hooks or cards
+  * [Foundational Requirements](foundation.html) covers high-level conformance expectations  that apply to all implementations
+  * [CDS Hooks Deviations and Enhancements](deviations.html) covers detailed implementation requirements and conformance expectations that are independent of specific hooks or cards
   * [Supported Hooks](hooks.html) identifies the expectations for support for specific CDS hooks
-  * [Hook Response Profiles](cards.html) defines patterns for CDS Hooks cards and system actions that can be returned as part of this specification
-  * [Implementation Guidance](implementation.html) provides recommendations for implementation that fall outside the technical scope of the specification
+  * [CDS Hooks Response Profiles](cards.html) defines patterns for CDS Hooks cards and system actions that can be returned as part of this specification
+  * [Implementation Considerations](implementation.html) provides recommendations for implementation that fall outside the technical scope of the specification
   * [CRD Metrics](metrics.html) provides a logical model describing how to capture data that may be relevant to measuring or reporting on CRD use
 * *FHIR Artifacts*
-  * [Artifacts Overview](allartifacts.html) introduces and provides links to the profiles, search parameters and other FHIR artifacts used in this implementation guide
+  * [FHIR Artifacts](allartifacts.html) introduces and provides links to the profiles, search parameters and other FHIR artifacts used in this implementation guide
   * Additional links point to complete lists of all artifacts defined in this guide as well as ancestor guides
 * *Base Specifications* - Quick links to the various specifications this guide derives from
 * *Support* - Links to help with use of this guide
   * *Discussion Forum* is a place to ask questions about the guide, discuss potential issues, and search through prior discussions
-  * *Project Home* includes information about project calls, agendas, past minutes, and instructions for how to participate
+  * *Project Page* includes information about project calls, agendas, past minutes, and instructions for how to participate
   * *Implementer Support* provides information about reference implementations, resources for testing, known errata, regulatory considerations, and practical implementation pathways
   * *Project Dashboard* shows new and historical issues that have been logged against the specification, proposed dispositions, unapplied changes, etc.
   * *Propose a Change* allows formal submission of requests for change to the specification.  (Consider raising the issue on the discussion forum first.)

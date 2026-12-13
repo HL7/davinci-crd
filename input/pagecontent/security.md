@@ -1,4 +1,4 @@
-Guidance and conformance expectations around privacy and security are provided by all three specifications this implementation guide relies on. 
+Guidance and conformance expectations around privacy and security are provided by all the specifications this implementation guide relies on. 
 
 §§sec-1^crd-client,crd-server^exchange:Implementers **SHALL** adhere to inherited security and privacy rules^
 
@@ -24,7 +24,7 @@ In addition to these, this implementation guide imposes the following additional
 <div class="new-content" markdown="1"><div class="fhir-conformance" id="sec-9^crd-client-org^processing" summary="Access tokens provided as part of CRD calls **SHOULD NOT** be forwarded to systems that are not managed by the same organization or have business associate agreements that allow centralized audit of access."><a name="FHIR-55757"> </a>
 * <a name="FHIR-49757"> </a>Access tokens provided as part of CRD calls **SHOULD NOT** be forwarded to systems that are not managed by the same organization or have business associate agreements that allow centralized audit of access.  Possible alternatives to token-sharing include:
   * Routing all requests for information through the initial endpoint system
-  * Making use of RFC 8693 to allow the creation of 'delegate' tokens for downstream systems"
+  * Making use of RFC 8693 to allow the creation of 'delegate' tokens for downstream systems
 </div>
 
 <blockquote class="dragon" markdown="1">

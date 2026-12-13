@@ -21,8 +21,8 @@ In the absence of guidance from the CDS Hooks specification, CRD Servers are exp
 §§hook-13^crd-server^exchange:CRD Servers **SHALL** use the 400 and 422 codes in a manner consistent with the FHIR RESTful [Create Action]({{site.data.fhir.path}}http.html#create)^
 
 * While any 4xx or 5xx response code could be raised, the CRD Server **SHALL** use the 400 and 422 codes in a manner consistent with the FHIR RESTful Create Action, specifically:
-    * 400 - Bad Request - The request is not parsable as JSON or the content fails validation against FHIR core or CDS Hooks specification rules.  Also used if a CRD server receives a call where the primary Coverage (either provided by prefetch or queried by the payer) does not have a payer.identifier that identifies a payer that is handled by that CRD server endpoint, the server **SHALL** return a 400 error and **SHOULD** provide an OperationOutcome.  This includes situations where no Coverage is accessible, multiple Coverages are accessible, or the provided Coverage does not have a payer.identifier at all.
-    * 422 - Unprocessable Entity - The request is valid JSON and meets FHIR and CDS Hook validation rules, but fails to adhere to constraints imposed by this specification.
+    * 400 - Bad Request - The request is not parsable as JSON or the content fails validation against FHIR core or CDS Hooks specification rules.  It is also used if a CRD server receives a call where the primary Coverage (either provided by prefetch or queried by the payer) does not have a payer.identifier that identifies a payer that is handled by that CRD server endpoint.  In that case, the server **SHALL** return a 400 error and **SHOULD** provide an OperationOutcome.  This includes situations where no Coverage is accessible, multiple Coverages are accessible, or the provided Coverage does not have a payer.identifier at all.
+    * 422 - Unprocessable Entity - The request is valid JSON and meets FHIR and CDS Hooks validation rules, but fails to adhere to constraints imposed by this specification.
 
 §§    
 
@@ -34,17 +34,17 @@ In the absence of guidance from the CDS Hooks specification, CRD Servers are exp
 
 
 ### Hook Categories
-The hooks supported by this guide can be categorized into two types: 'primary' hooks and 'supporting' hooks.
+The hooks supported by this guide can be categorized into two types: 'primary' hooks and 'secondary' hooks.
 
-The 'primary' hooks are [Appointment Book](#appointment-book), [Orders Sign](#order-sign), and [Order Dispatch](#order-dispatch).  <span class="modified-content" markdown="1"><a name="FHIR-55842"> </a>§hook-16^crd-server^exchange:Unless reporting an error or coverage information already exists and there is no new information, CRD Servers **SHALL** include a Coverage Information system action in the response for 'primary' hooks, even if the response indicates that further information is needed or that the level of detail provided is insufficient to determine coverage.§</span>
+The 'primary' hooks are [Appointment Book](#appointment-book), [Order Sign](#order-sign), and [Order Dispatch](#order-dispatch).  <span class="modified-content" markdown="1"><a name="FHIR-55842"> </a>§hook-16^crd-server^exchange:Unless reporting an error or coverage information already exists and there is no new information, CRD Servers **SHALL** include a Coverage Information system action in the response for 'primary' hooks, even if the response indicates that further information is needed or that the level of detail provided is insufficient to determine coverage.§</span>
 
-The 'secondary' hooks are [Orders Select](#order-select), [Encounter Start](#encounter-start), and [Encounter Discharge](#encounter-discharge).  §hook-17^crd-client^exchange:These hooks **MAY** return cards or system actions, but are not expected to, and CRD clients are free to ignore any cards or actions returned.§  §hook-18?^crd-client^exchange:CRD clients **SHOULD** use the [configuration options](deviations.html#new-hook-configuration-mechanism) to instruct CRD servers to not even try to return responses if the client does not intend to display/process them.§  §hook-19?^crd-server^exchange:If Coverage Information is returned for these hooks, it **SHALL NOT** include messages indicating a need for [clinical](ValueSet-AdditionalDocumentation.html) or [administrative](ValueSet-AdditionalDocumentation.html) information, as such information is expected to be made available later in the process and therefore such guidance is not useful.§
+The 'secondary' hooks are [Order Select](#order-select), [Encounter Start](#encounter-start), and [Encounter Discharge](#encounter-discharge).  §hook-17^crd-client^exchange:These hooks **MAY** return cards or system actions, but are not expected to, and CRD clients are free to ignore any cards or actions returned.§  §hook-18?^crd-client^exchange:CRD clients **SHOULD** use the [configuration options](deviations.html#new-hook-configuration-mechanism) to instruct CRD servers to not even try to return responses if the client does not intend to display/process them.§  §hook-19?^crd-server^exchange:If Coverage Information is returned for these hooks, it **SHALL NOT** include messages indicating a need for [clinical](ValueSet-AdditionalDocumentation.html) or [administrative](ValueSet-AdditionalDocumentation.html) information, as such information is expected to be made available later in the process and therefore such guidance is not useful.§
 
 <div class="modified-content" markdown="1"><a name="FHIR-53579-a"> </a>
 
 The following sections describe the hooks covered by this implementation guide as well as setting conformance expectations related to those hooks. 
 
-<a name="FHIR-55850"> </a>§hook-20^crd-client^exchange:The body of hook invocations **SHALL** conform to the [CRD CDSHooks Request logical model.  Additionally, profiles are provided in a table for the hook sections below.§  §hook-21^crd-client^exchange:CRD clients **SHALL** ensure that data included in the hook invocation complies with the listed profiles.§  §hook-22^crd-server^processing:CRD servers **SHALL NOT** depend on data not covered by the identified profiles in order to return valid coverage-information responses.§
+<a name="FHIR-55850"> </a>§hook-20^crd-client^exchange:The body of hook invocations **SHALL** conform to the [CRD CDSHooks Request logical model](StructureDefinition-CRDHooksRequest.html).  Additionally, profiles are provided in a table for the hook sections below.§  §hook-21^crd-client^exchange:CRD clients **SHALL** ensure that data included in the hook invocation complies with the listed profiles.§  §hook-22^crd-server^processing:CRD servers **SHALL NOT** depend on data not covered by the identified profiles in order to return valid coverage-information responses.§
 
 </div>
 
@@ -79,7 +79,7 @@ Potentially relevant CRD advice related to this hook might include:
 
 While this hook supports userIds of Patient and RelatedPerson, for CRD purposes it is enough to support Practitioner and PractitionerRole.  Support for Patient and RelatedPerson as users is optional.  (Note that Practitioner and PractitionerRole include both licensed healthcare professionals as well as administrative staff.)
 
-<p class="modified-content" markdown="1"><a name="FHIR-53579-b"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-a"> </a>§hook-24?^crd-client^exchange:The 'context' field in invocations of the appointment-book hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDAppointmentBookContext.html)§</p>
+<p class="modified-content" markdown="1"><a name="FHIR-53579-b"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-a"> </a>§hook-24?^crd-client^exchange:The 'context' field in invocations of the appointment-book hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDAppointmentBookContext.html)§</p>
 
 <table class="grid">
   <thead>
@@ -123,7 +123,7 @@ The advice returned for this hook would include the same sorts of advice as prov
 
 Note that Practitioner and PractitionerRole include both licensed healthcare professionals, as well as administrative staff.
 
-<p class="modified-content" markdown="1"><a name="FHIR-53579-c"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-b"> </a>§hook-27?^crd-client^exchange:The 'context' field in invocations of the encounter-start hook **SHALL** conform to the logical model specified [here]({{site.data.fhir.ver.tools}}/StructureDefinition-CDSHookEncounterStartContext.html)§</p>
+<p class="modified-content" markdown="1"><a name="FHIR-53579-c"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the resource referenced by the encounterId context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-b"> </a>§hook-27?^crd-client^exchange:The 'context' field in invocations of the encounter-start hook **SHALL** conform to the logical model specified [here]({{site.data.fhir.ver.tools}}/StructureDefinition-CDSHookEncounterStartContext.html)§</p>
 
 <table class="grid">
   <thead>
@@ -164,7 +164,7 @@ Potentially relevant CRD advice related to this hook might include:
 
 * Ensuring that required follow-up planning is complete and appropriate transfer of care has been arranged, particularly for accountable care models
 
-<p class="modified-content" markdown="1"><a name="FHIR-53579-d"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-c"> </a>§hook-29?^crd-client^exchange:The 'context' field in invocations of the encounter-discharge hook **SHALL** conform to the logical model specified [here]({{site.data.fhir.ver.tools}}/StructureDefinition-CDSHookEncounterDischargeContext.html)§</p>
+<p class="modified-content" markdown="1"><a name="FHIR-53579-d"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the resource referenced by the encounterId context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-c"> </a>§hook-29?^crd-client^exchange:The 'context' field in invocations of the encounter-discharge hook **SHALL** conform to the logical model specified [here]({{site.data.fhir.ver.tools}}/StructureDefinition-CDSHookEncounterDischargeContext.html)§</p>
 
 <table class="grid">
   <thead>
@@ -218,7 +218,7 @@ CRD responses might include:
 * Information about preauthorization and clinical documentation requirements, including forms to be completed
 * Alternative performers (e.g. in-network providers)
 
-<p class="modified-content" markdown="1"><a name="FHIR-53579-e"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-d"> </a>§hook-31?^crd-client^exchange:The 'context' field in invocations of the order-dispatch hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDOrderDispatchContext.html)§</p>
+<p class="modified-content" markdown="1"><a name="FHIR-53579-e"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the dispatchedOrders and fulfillmentTasks context elements, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-d"> </a>§hook-31?^crd-client^exchange:The 'context' field in invocations of the order-dispatch hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDOrderDispatchContext.html)§</p>
 
 <table class="grid">
   <thead>
@@ -300,7 +300,7 @@ The different relevant resource types are as follows (support can vary between c
 * **MedicationRequest**: Used to order inpatient and outpatient medications.<sup>*</sup>  Can also be used to order vaccinations.
 * **ServiceRequest**: Used to order a referral, lab tests, diagnostic imaging, and sometimes to schedule a future appointment (also see [appointment-book](#appointment-book)).
 * **NutritionOrder**: Used to order the preparation of specific meal types.  Generally used for in-patient care, but potentially also relevant for homecare.
-* <span class="new-content" span="1"><a name="FHIR-49805b"> </a>**VisionPrescription**: Used to order eyeglasses, contacts, and similar vision-related prosthetics.</span>
+* <span class="new-content" markdown="1"><a name="FHIR-49805b"> </a>**VisionPrescription**: Used to order eyeglasses, contacts, and similar vision-related prosthetics.</span>
 
 <sup>*</sup> - Note: in the medication space, regulations may mandate alternate standards for some of the functionality covered by CRD for certain classes of medications.  E.g. NCPDP Script
 
@@ -313,7 +313,7 @@ CRD responses might include:
 * Recommendations about in-network vs. out-of-network providers for referrals
 
 
-<p class="modified-content" markdown="1"><a name="FHIR-53579-f"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the the appointments context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-e"> </a>§hook-35?^crd-client^exchange:The 'context' field in invocations of the order-select hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDOrderSelectContext.html)§</p>
+<p class="modified-content" markdown="1"><a name="FHIR-53579-f"> </a>The following table contains the essential profiles relevant to the invocation of the hook, including the resources passed in the draftOrders context element, as well as those retrieved via mandatory prefetch.  The conformance rules stated in [Hook Categories](#FHIR-53579-a) above apply to the use of these profiles.  <a name="FHIR-55850-e"> </a>§hook-35?^crd-client^exchange:The 'context' field in invocations of the order-select hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDOrderSelectContext.html)§</p>
 
 <table class="grid">
   <thead>
@@ -373,7 +373,7 @@ Notes:
 ### order-sign
 This hook is described in the CDS Hooks specification [here]({{site.data.fhir.ver.hooks}}/order-sign.html).  This version of the CRD implementation guide refers to version 1.0 of the hook.
 
-This hook serves a very similar purpose to [order-select](#order-select).  The main difference is that all the listed draft orders are considered 'complete'.  That means that it is appropriate to provide warnings if there is insufficient information to determine coverage requirements.  Also, all `draftOrders` are appropriate to comment on when using order-sign as the `selections` field found in in order-select is not used in order-sign.
+This hook serves a very similar purpose to [order-select](#order-select).  The main difference is that all the listed draft orders are considered 'complete'.  That means that it is appropriate to provide warnings if there is insufficient information to determine coverage requirements.  Also, all `draftOrders` are appropriate to comment on when using order-sign as the `selections` field found in order-select is not used in order-sign.
 
 Use and profiles for [order-select](#order-select) also apply to `order-sign`.  <a name="FHIR-55850-f"> </a>§hook-37?^crd-client^exchange:The 'context' field in invocations of the order-sign hook **SHALL** conform to the logical model specified [here](StructureDefinition-CRDOrderSignContext.html)§
 

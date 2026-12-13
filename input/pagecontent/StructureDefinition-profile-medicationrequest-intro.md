@@ -2,9 +2,9 @@
 
 ### Usage
 
-§§prof-9^crd-client^exchange:CRD Clients **SHALL** use the CRD MedicationRequest profile to [resolve references](foundation.html#additional-data-retrieval) to MedicationRequest resources passed to CRD Servers (e.g. `selections` context references) and to populate `draftOrders` context objects^
+§§prof-9^crd-client^exchange:CRD Clients **SHALL** use the CRD MedicationRequest profile to [resolve references](foundation.html#additional-data-retrieval) to MedicationRequest resources passed to CRD Servers (e.g. `selections` or `dispatchedOrders` context references) and to populate `draftOrders` context objects^
 
-CRD Clients **SHALL** use the CRD MedicationRequest profile to [resolve references](foundation.html#additional-data-retrieval) to MedicationRequest resources passed to CRD Servers (e.g. `selections` context references) and to populate `draftOrders` context objects when invoking the following CDS Hooks:
+CRD Clients **SHALL** use the CRD MedicationRequest profile to [resolve references](foundation.html#additional-data-retrieval) to MedicationRequest resources passed to CRD Servers (e.g. `selections` or `dispatchedOrders` context references) and to populate `draftOrders` context objects when invoking the following CDS Hooks:
 * [order-select](hooks.html#order-select)
 * [order-sign](hooks.html#order-sign)
 * [order-dispatch](hooks.html#order-dispatch)

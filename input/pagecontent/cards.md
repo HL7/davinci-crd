@@ -54,7 +54,7 @@ Notes:
 
 * Hook responses may contain multiple cards and/or system actions corresponding to a mixture of the response types defined in this IG. For example, providing links, textual guidance, as well as suggestions for alternative orders.
 
-* The response types listed here are *not* the same as the [Configuration Options](deviations.html#configuration-options-extension) specified above. A single response type could correspond to multiple configuration options. For example, [External Reference](#external-reference-response-type) could apply to clinical practice guidelines, prior authorization requirements, claims attachment requirements, and other things. Similarly, one configuration option could be satisfied with multiple response types. For example, required prior authorization forms could include both [External References](#external-reference-response-type) and explicit [Request Form Completion](#request-form-completion-response-type) responses.
+* The response types listed here are *not* the same as the [Configuration Options](deviations.html#configuration-options-extension) described on the Deviations page. A single response type could correspond to multiple configuration options. For example, [External Reference](#external-reference-response-type) could apply to clinical practice guidelines, prior authorization requirements, claims attachment requirements, and other things. Similarly, one configuration option could be satisfied with multiple response types. For example, required prior authorization forms could include both [External References](#external-reference-response-type) and explicit [Request Form Completion](#request-form-completion-response-type) responses.
 
 ### External Reference Response Type
 This response type presents a card with one or more links to external web pages, PDFs, or other resources that provide relevant coverage information. The links might provide clinical guidelines, prior authorization requirements, printable forms, etc. Typically, these references would be links to information available from the payer's website, though pointers to other authoritative sources are possible too. §resp-17^crd-server^exchange:CRD servers **SHALL NOT** use "External Reference" cards to direct users to a portal for the purpose of initiating prior authorization or determining coverage.§ Use the [Coverage Information](#coverage-information-response-type) response instead.
@@ -85,7 +85,7 @@ This example CDS Hooks [card]({{site.data.fhir.ver.cdshooks}}/index.html#cds-ser
 ### Coverage Information Response Type
 This response type uses a [systemAction]({{site.data.fhir.ver.cdshooks}}/index.html#system-action) to automatically update the order or other resource in the CRD client with an extension that conveys information related to the coverage of the order. As discussed on the [home page](index.html#cmsdiscretion), the functionality of this response type has been enhanced to allow directly returning a prior authorization number as part of a CRD response.  §resp-25^crd-server^exchange:Regardless of the content, this "Coverage Information" response type **SHALL NOT** use a card.§
 
-Support expectations for this hook by CRD servers are as follows:
+Support expectations for this response type by CRD servers are as follows:
 
 1. §resp-26^crd-server^exchange:CRD servers **SHALL** support supplying coverage information for all primary hooks: order-sign, order-dispatch, and appointment-book.§
 2. §resp-27^crd-server^exchange:CRD servers **MAY** support supplying coverage information for all other (non-primary) hooks.§
@@ -134,11 +134,11 @@ Specific response requirements:
 This specification allows returning either a single coverage-information repetition that says "conditional" or multiple coverage-information repetitions with specific assumptions that then indicate "covered", "auth-needed", etc.  The recommended criteria for deciding whether to return a single or multiple are as follows:
 
 * If the decision is driven by different subsets of billing codes or different timeframes (i.e. discrete information that can be conveyed using coverage-information.billingCode or detail codes of allowed-period), then use multiple repetitions.
-* If the decision is driven by other information that cannot be easily listed in the coverage-information (e.g. what specific provider delivers the service, where it happens, etc.) then use 'Conditional' and indicate the specific additional information needed to make a decision.
+* If the decision is driven by other information that cannot be easily listed in the coverage-information (e.g. what specific provider delivers the service, where it happens, etc.) then use 'conditional' and indicate the specific additional information needed to make a decision.
 
 For example, if the payer does not know whether authorization is necessary (or if the service is covered at all) because it is necessary to know whether the performer will be in network or not, this ought to be conveyed as a single coverage-information extension that is marked as 'conditional' for authorization and/or coverage with info-needed set to at least include provider and/or location, with a 'reason' indicating the authorization rules.  This might be the standard code of auth-out-network-only.
 
-<a name="FHIR-49950"> </a>§resp-46?^crd-client^storage,ui:If a system action containing a coverage-information extension is returned, the CRD client **SHALL** retain that coverage-information extension and expose it as part of the Request resource in all subsequent communications with that payer, including communications made using DTR and PAS.§  The coverage-information.coverage-assertion-id will service as a 'linking' id allowing the payer to associate any cached information they have retained relating to the processing of this Request.
+<a name="FHIR-49950"> </a>§resp-46?^crd-client^storage,ui:If a system action containing a coverage-information extension is returned, the CRD client **SHALL** retain that coverage-information extension and expose it as part of the Request resource in all subsequent communications with that payer, including communications made using DTR and PAS.§  The coverage-information.coverage-assertion-id will serve as a 'linking' id allowing the payer to associate any cached information they have retained relating to the processing of this Request.
 </div>
 
 §§resp-47^crd-server^exchange:When using the "Coverage Information" response type, the proposed order or appointment being submitted for update **SHALL** comply with the required profiles^
@@ -313,17 +313,21 @@ This example proposes adding a monthly test to check liver function:
 
 {% fragment Binary/CRDServiceResponse2 JSON BASE:cards.where(source.topic.where(code='clinical-reminder').exists()).suggestions %}
 
-<p class="new-content" markdown="1"><a name="FHIR-55852-e"> </a>§resp-58^crd-server^exchange:Additional Orders responses **SHALL** comply with the logical model profile= found [here](StructureDefinition-CRDHooksResponse-additionalOrders.html).§</p>
+<p class="new-content" markdown="1"><a name="FHIR-55852-e"> </a>§resp-58^crd-server^exchange:Additional Orders responses **SHALL** comply with the logical model profile found [here](StructureDefinition-CRDHooksResponse-additionalOrders.html).§</p>
 
 
 ### Request Form Completion Response Type
 NOTE: DTR is the preferred solution where forms are needed for capturing information for payer purposes including, but not limited to, prior authorization, claims submission, or audit because of its ability to minimize data entry burden.
 
-<div markdown="1" class="modified-content fhir-conformance" id="resp-59^crd-server^exchange" summary="The Request Form Completion response type **SHALL NOT** be used in place of DTR"><a name="FHIR-52588"> </a>
+<div markdown="1" class="modified-content"><a name="FHIR-52588"> </a>
+§§resp-59^crd-server^exchange:The Request Form Completion response type **SHALL NOT** be used in place of DTR^
+
 The Request Form Completion response type **SHALL NOT** be used if:
 1. DTR is applicable to the use case (i.e. the form relates to prior auth, claim submission, appropriate use, or order fulfillment),
 2. DTR is supported by the CRD client (whether voluntarily or as required by regulation), and
 3. DTR is available from the server (e.g. not temporarily unavailable or not supported by a payer not subject to regulation).
+
+§§
 </div>
 
 This response type can be used to present a card that indicates that there are forms that need to be completed. The indicated forms might indicate additional documentation that must be submitted for prior authorization, attachments for claims submission, documentation that must be completed and retained as proof that clinical need protocols have been followed, or that must otherwise be retained and available for future audits. While forms can also be expressed as static or active PDFs referenced by [External References](#external-reference-response-type), or within a [SMART Application](#launch-smart-application-response-type), this response type provides the form definition as a FHIR Questionnaire and creates a Task within the CRD client allowing the completion of the form to be appropriately scheduled and/or delegated. Alternatively, the provider could choose to execute the task and fill out the form immediately if that makes more sense from a clinical workflow perspective.
@@ -357,7 +361,7 @@ Note:
 * Where CRD servers use the SDC profiles, they have the option of indicating an endpoint for submission of the questionnaire using Task.input or the SDC Questionnaire.endpoint extension to specify a service endpoint to submit completed questionnaires. If an endpoint is specified in both locations, both apply.
 * §resp-64^crd-client^storage:CRD clients **SHOULD** retain a copy of all completed forms for future reference.§
 
-The following is an example CDS Hooks [Suggestion]({{site.data.fhir.ver.cdshooks}}/index.html#suggestion), where the specified questionnaire is either expected to be available within the CRD client or available for retrieval through its canonical URL. As such, the [Action]({{site.data.fhir.ver.cdshooks}}/index.html#action) only contains the FHIR [Task]({{site.data.fhir.path}}task.html) resource. An example showing inclusion of both the Task and the referenced Questionnaire can be found [above](deviations.html#if-none-exist).
+The following is an example CDS Hooks [Suggestion]({{site.data.fhir.ver.cdshooks}}/index.html#suggestion), where the specified questionnaire is either expected to be available within the CRD client or available for retrieval through its canonical URL. As such, the [Action]({{site.data.fhir.ver.cdshooks}}/index.html#action) only contains the FHIR [Task]({{site.data.fhir.path}}task.html) resource. An example showing inclusion of both the Task and the referenced Questionnaire can be found [on the Deviations page](deviations.html#if-none-exist).
 
 {% fragment Binary/CRDServiceResponse2 JSON BASE:cards.where(source.topic.where(code='123').exists()).suggestions EXCEPT:url BASE:actions.where(resource is Questionnaire).resource %}
 
@@ -367,7 +371,7 @@ The following is an example CDS Hooks [Suggestion]({{site.data.fhir.ver.cdshooks
 <div class="modified-content" markdown="1">
 <a name="FHIR-49825"> </a>
 ### Update Coverage Records Response Type
-This response type is used when the CRD server has updates or corrections to make to the primary insurance coverage record held by the CRD client being used for the CRD call. For example, the CRD client might be aware that a patient has coverage with a provider, but have incorrect details such as expiry date, coverage types, etc. This response allows the CRD server to convey that information to the CRD client and link it to the current/proposed action. In theory, this type of response could also be used to convey corrected/additional prior authorization information the payer was aware of, however that functionality is out of scope for this release of the implementation guide.
+This response type is used when the CRD server has updates or corrections to make to the primary insurance coverage record held by the CRD client being used for the CRD call. For example, the CRD client might be aware that a patient has coverage with a payer, but have incorrect details such as expiry date, coverage types, etc. This response allows the CRD server to convey that information to the CRD client and link it to the current/proposed action. In theory, this type of response could also be used to convey corrected/additional prior authorization information the payer was aware of, however that functionality is out of scope for this release of the implementation guide.
 
 §resp-66^crd-server^exchange:Instead of using a card for "Update Coverage Records", CRD servers **MAY** opt to use a [systemAction]({{site.data.fhir.ver.cdshooks}}/index.html#system-action) instead.§ §resp-67^crd-client^exchange:CRD clients supporting the Update Coverage Records response type **SHALL** support both the card and system action approach.§ §resp-68?^crd-client^processing:If receiving a system action, a CRD client **MAY** opt to place the updated record in a holding area for human review rather than directly modifying their source of truth.§
 
@@ -383,7 +387,7 @@ For example, this CDS Hooks [card]({{site.data.fhir.ver.cdshooks}}/index.html#cd
 
 §resp-70?^crd-server^exchange:If returning a card rather than a system action, the "Update Coverage Records" response type **SHOULD NOT** be returned for hook types that are likely to be triggered by clinical users rather than administrative staff. Cards of this type would be appropriate for hooks such as encounter-start or appointment-book but would not be appropriate for order-select or order-sign.§
 
-<p class="new-content" markdown="1"><a name="FHIR-55852-g"> </a>§resp-71^crd-server^exchange:Adjust Coverage responses **SHALL** comply with the logical model profile found [here](StructureDefinition-CRDHooksResponse-adjustCoverage.html).§</p>
+<p class="new-content" markdown="1"><a name="FHIR-55852-g"> </a>§resp-71^crd-server^exchange:Update Coverage Records responses **SHALL** comply with the logical model profile found [here](StructureDefinition-CRDHooksResponse-adjustCoverage.html).§</p>
 
 
 ### Launch SMART Application Response Type

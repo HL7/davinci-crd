@@ -2,11 +2,11 @@ This page lists considerations and recommendations for implementation that fall 
 
 ### Suppressing Guidance
 
-Some CRD clients might suppress certain types of payer guidance as being the 'default' presumption. For example, "Covered, no prior authorization required". In cases where CRD systems do this, there might be an issue if the CRD server becomes unable to respond and the CRD client does not clearly flag to the user that the service is not available. In that case, providers might incorrectly presume that authorization is not needed. §impl-1^crd-client^ui:Clients that suppress 'default presumption' coverage-information of messages **SHALL** mitigate the potential for misinterpretation in the event CRD is unavailable.§
+Some CRD clients might suppress certain types of payer guidance as being the 'default' presumption. For example, "Covered, no prior authorization required". In cases where CRD systems do this, there might be an issue if the CRD server becomes unable to respond and the CRD client does not clearly flag to the user that the service is not available. In that case, providers might incorrectly presume that authorization is not needed. §impl-1^crd-client^ui:Clients that suppress 'default presumption' coverage-information messages **SHALL** mitigate the potential for misinterpretation in the event CRD is unavailable.§
 
 ### Availability
 <a name="FHIR-48625"> </a>
-<p class="modified-content" markdown="1">While CRD availability is not mission critical, outages will negatively impact both provider and payer healthcare experiences.  §impl-2^crd-server^processing:CRD servers **SHOULD** strive to achieve a minimum of 3-9s availability for their services and strive to provide at least some level of useful response to CRD clients even if some of their back-end systems are unavailable.§</p>
+<p class="modified-content" markdown="1">While CRD availability is not mission critical, outages will negatively impact both provider and payer healthcare experiences.  §impl-2^crd-server^processing:CRD servers **SHOULD** strive to achieve a minimum of 99.9% availability for their services and strive to provide at least some level of useful response to CRD clients even if some of their back-end systems are unavailable.§</p>
 
 ### Limitations on Accuracy
 
@@ -16,7 +16,7 @@ In rare situations, circumstances might change in a way that invalidates informa
 
 As discussed in the section on [ePA coordinators](epa.html), CRD clients and/or CRD servers might not be monolithic, but instead constructed of various components (referred to on the page as provider HIT and payer HIT), respectively.  §impl-3^crd-client,crd-server^exchange:Even if implemented using multiple components, there is still a requirement that the exchanges between the provider HIT (including any ePA coordinators) and the payer HIT (including any ePA coordinators) **SHALL** replicate all of the defined exchanges between provider and payer.§  I.e. A system implemented as components should appear no different to its communication partner than a monolithic system.
 
-### Managing 
+### Managing Identities
 
 Key aspects of interoperability for this specification include agreement on how to identify payers, identify different types of coverage, etc. As yet, there is no industry-wide solution to this issue. However, HL7 is working with industry partners on viable solutions to these issues. Guidance and recommendations on how to manage consistent identity of payer concepts as well as other topics can be found in the [CRD Implementer Support](https://confluence.hl7.org/pages/viewpage.action?pageId=91991946) confluence page. Some of the guidance there may migrate to this specification and become 'SHALL' in future releases, so implementers are strongly encouraged to align with the guidance on the page in their early development.
 
@@ -24,7 +24,7 @@ Key aspects of interoperability for this specification include agreement on how 
 
 CRD functionality will typically not be able to be fully implemented using payers' existing adjudication engines. The business process involved is quite different:
 
-* Traditional adjudication engines expect a formal submission of a prior authorization request that includes all elements necessary for adjudication, including specific billing codes, modifier codes, billing diagnoses, service types, etc. The specific performer, quantity, performer, timeframe, etc. will all be known and properly specified. A specific response is expected *only* for the service described.
+* Traditional adjudication engines expect a formal submission of a prior authorization request that includes all elements necessary for adjudication, including specific billing codes, modifier codes, billing diagnoses, service types, etc. The specific performer, quantity, timeframe, etc. will all be known and properly specified. A specific response is expected *only* for the service described.
 
 * With CRD, the only information available is what the clinical user specifically enters when creating a clinical order, appointment, etc. Back-office or financially oriented users will generally not be involved at all. The user's objective is to drive the clinical process, not the billing process. The codes provided will be clinical ones and the information entered will focus on what the performer needs to execute the request, not on what a payer might want to support prior authorization. Information such as who will perform, where they will perform, when they will perform, etc. may not be known. With CRD there can be multiple contingent responses. For example "Not covered if billed as A or B, covered with prior authorization needed if billed as C or D, and no authorization required if billed as E".
 

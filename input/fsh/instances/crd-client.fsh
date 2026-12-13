@@ -4,7 +4,7 @@ Title: "CRD Client USCDI 1"
 Usage: #definition
 * url = "http://hl7.org/fhir/us/davinci-crd/CapabilityStatement/crd-client3.1"
 * name = "CRDClient3_1"
-* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 1 (US Core 3.1.1).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does  define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
+* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 1 (US Core 3.1.1).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does not define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
 * imports = "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|3.1.1"
 * insert CommonClient
 
@@ -14,7 +14,7 @@ Title: "CRD Client USCDI 3"
 Usage: #definition
 * url = "http://hl7.org/fhir/us/davinci-crd/CapabilityStatement/crd-client6.1"
 * name = "CRDClient6_1"
-* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 3 (US-Core 6.1.0).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does not define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
+* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 3 (US Core 6.1.0).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does not define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
 * imports = "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|6.1.0"
 * insert CommonClient
 
@@ -24,7 +24,7 @@ Title: "CRD Client USCDI 4"
 Usage: #definition
 * url = "http://hl7.org/fhir/us/davinci-crd/CapabilityStatement/crd-client7.0"
 * name = "CRDClient7_0"
-* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 4 (US-Core 7.9.0).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does not define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
+* description = "This statement defines the expected capabilities of systems wishing to conform to the ''CRD Client'' role for USCDI 4 (US Core 7.0.0).  This role is responsible for initiating CDS Hooks calls and consuming received decision support.  It is *also* responsible for returning the data requested by the CRD Server needed to provide that decision support.  This capability statement does not define the CDS Hooks capabilities as there is no standard way to do that yet.  Instead, it focuses on the 'server' capabilities needed to respond to CRD Server queries.  These capabilities are based on US Core."
 * imports = "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|7.0.0"
 * insert CommonClient
 
@@ -38,7 +38,7 @@ RuleSet: CommonClient
 * rest
   * mode = #server
   * documentation = "A CRD Client provides a FHIR server endpoint, returning patient information to the CRD server, ensuring it has the needed information to perform decision support."
-  * security.description = "Implementations **SHALL** meet the general security requirements documented in the [[http://hl7.org/fhir/us/davinci-hrex/STU1.2.0/security.html|HRex implementation guide]]."
+  * security.description = "Implementations **SHALL** meet the general security requirements documented in the [HRex implementation guide](http://hl7.org/fhir/us/davinci-hrex/1.2.0/security.html)."
   * insert CSresourceCRD(#Appointment, profile-appointment-with-order)
     * resource[=].supportedProfile[+] = "http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-appointment-no-order"
     * resource[=].versioning = #versioned-update
@@ -78,4 +78,4 @@ RuleSet: CommonClient
   * insert CSresource(#Practitioner, "http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner")
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of ordering and/or performing provider's information if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresource(#PractitionerRole, "http://hl7.org/fhir/us/davinci-hrex/StructureDefinition/hrex-practitionerrole")
-    * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of ordering and/or performing provider's (including associated Practitioners and Organizations) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
+    * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of ordering and/or performing provider's information (including associated Practitioners and Organizations) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])

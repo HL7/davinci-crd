@@ -148,7 +148,7 @@
     </element>
 		<element id="CDSHooksRequest.prefetch.key">
       <path value="CDSHooksRequest.prefetch.key"/>
-			<short value="Key as specfied in server prefetch config"/>
+			<short value="Key as specified in server prefetch config"/>
 			<mustSupport value="true"/>
     </element>
 		<element id="CDSHooksRequest.prefetch.value">

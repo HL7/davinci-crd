@@ -23,7 +23,7 @@
         <a href="{{site.data.info.assets}}epa.html">ePA Coordinators</a>
       </li>
       <li>
-        <a href="{{site.data.info.assets}}operational.html">Operational Recommendations</a>
+        <a href="{{site.data.info.assets}}operational.html">Operational Considerations</a>
       </li>
     </ul>
   </li>
@@ -42,19 +42,19 @@
         <a href="{{site.data.info.assets}}security.html">Privacy, Safety, and Security</a>
       </li>
       <li>
-        <a href="{{site.data.info.assets}}foundation.html">Foundational Guidance</a>
+        <a href="{{site.data.info.assets}}foundation.html">Foundational Requirements</a>
       </li>
       <li>
-        <a href="{{site.data.info.assets}}deviations.html">Deviations and Enhancements</a>
+        <a href="{{site.data.info.assets}}deviations.html">CDS Hooks Deviations and Enhancements</a>
       </li>
       <li>
         <a href="{{site.data.info.assets}}hooks.html">Supported Hooks</a>
       </li>
       <li>
-        <a href="{{site.data.info.assets}}cards.html">Hook Response Profiles</a>
+        <a href="{{site.data.info.assets}}cards.html">CDS Hooks Response Profiles</a>
       </li>
       <li>
-        <a href="{{site.data.info.assets}}implementation.html">Implementation Guidance</a>
+        <a href="{{site.data.info.assets}}implementation.html">Implementation Considerations</a>
       </li>
       <li>
         <a href="{{site.data.info.assets}}metrics.html">CRD Metrics</a>
@@ -67,7 +67,7 @@
     </a>
     <ul class="dropdown-menu">
       <li>
-        <a href="{{site.data.info.assets}}allartifacts.html">Artifacts Overview</a>
+        <a href="{{site.data.info.assets}}allartifacts.html">FHIR Artifacts</a>
       </li>
       <li>
         <a href="{{site.data.info.assets}}artifacts.html">CRD-specific Artifacts</a>
@@ -137,6 +137,6 @@
     </ul>
   </li>
   <li>
-    <a href="{{site.data.info.assets}}changes.html">Change Log</a>
+    <a href="{{site.data.info.assets}}changes.html">Change History</a>
   </li>
 </ul>
