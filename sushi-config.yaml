@@ -41,7 +41,7 @@ parameters:
   term-params-in-artifacts: true
   pin-canonicals: pin-multiples
   version-comparison: 
-   - 2.1.0
+   - 2.2.1
   shownav: true
   toggle-changes: true
 
