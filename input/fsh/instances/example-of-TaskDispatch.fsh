@@ -3,7 +3,7 @@ InstanceOf: CRDTaskDispatch
 Title: "Dispatch Task example"
 Description: "Example dispatch Task populated based on CRD profile"
 Usage: #example
-* status = #draft
+* status = #requested
 * intent = #order
 * focus = Reference(ServiceRequest/example)
 * for = Reference(Patient/example)
