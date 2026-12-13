@@ -116,12 +116,14 @@ Description: "Captures assertions from a payer about the coverage rules for a se
     * ^short = "Type of detail"
     * ^definition = "Indicates the nature of the detail, which in turn provides guidance for when it should be displayed."
     * ^comment = "CRD clients **SHOULD** make both limitation and decisional details available to clinical users."
+    * value[x] 1..1
     * value[x] only code
     * value[x] from CRDCoverageDetailCategories (required)
   * extension[code] only Extension
     * ^short = "Name of name-value pair"
     * ^definition = "The type of detail or qualification expressed."
     * ^comment = "The binding to the old temporary code system is retained for now for backward compatibility"
+    * value[x] 1..1
     * value[x] only CodeableConcept
     * valueCodeableConcept from CRDCoverageDetailCodesNew (extensible)
     * valueCodeableConcept
@@ -135,21 +137,25 @@ Description: "Captures assertions from a payer about the coverage rules for a se
   * extension[value] only Extension
     * ^short = "Value of name-value pair"
     * ^definition = "The detail or qualification that applies to this coverage assertion."
+    * value[x] 1..1
     * value[x] only boolean or string or url or SimpleQuantity or Period
   * extension[qualification] only Extension
     * ^short = "Additional info about detail"
     * ^definition = "Additional text that qualifies/expands on the computable detail.  E.g. 'Provided coverage is renewed' or 'Does not account for deductible'"
+    * value[x] 1..1
     * value[x] only string
 * extension[dependency] only Extension
   * ^short = "Resources that impact this assertion"
   * ^definition = "If present, indicates that the determination represented here is dependent on the content, determination, and possibly execution of the referenced order(s)"
   * ^requirements = "For example, the authorization decision on a request for post-surgical physiotherapy might be dependent on the order for the surgery itself.  If coverage for the surgery is not approved or the order for the surgery is cancelled, that might impact the decision on covering the physiotherapy."
+  * value[x] 1..1
   * value[x] only Reference(CRDAppointmentWithOrder or CRDAppointmentNoOrder or CRDCommunicationRequest or CRDDeviceRequest or CRDMedicationRequest or CRDNutritionOrder or CRDServiceRequest or CRDVisionPrescription)
 * extension[questionnaire] only Extension
   * ^short = "Questionnaire to complete"
   * ^definition = "A form to be filled out to gather more information."
   * ^comment = "If using DTR, this will be used by DTR to determine the Questionnaire packages to be returned.  If empty, DTR will determine the questionnaire packages itself.  If not using DTR, providing a Questionnaire url is the only way to indicate what form to complete."
   * ^condition[+] = "crd-ci-q1"
+  * value[x] 1..1
   * value[x] only canonical
     * ^type.targetProfile = "http://hl7.org/fhir/StructureDefinition/Questionnaire"
 * extension[date] only Extension
@@ -167,17 +173,19 @@ Description: "Captures assertions from a payer about the coverage rules for a se
   * ^definition = "An identifier indicating that prior authorization requirements have been met"
   * ^comment = "When operating under the CMS enforcement discretion, this element is a prior authorization number and can be submitted in the corresponding X12 element when submitting an eventual claim"
   * ^condition = crd-ci-q5
+  * value[x] 1..1
   * value[x] only string
 * extension[contact] only Extension
   * ^short = "Contact information"
   * ^definition = "Name, phone number, fax number, email address, website, or other contact information that can be used to ask questions/escalate issues related to a coverage assertion."
   * ^comment = "This **SHOULD** only be populated if the contact information is context-specific rather than a generic contact for the payer as a whole."
+  * value[x] 1..1
   * value[x] only ContactDetail
 * extension[expiry-date] only Extension
   * ^short = "Expiration date"
   * ^definition = "Date after which the coverage assertion would no longer be valid."
   * ^comment = "In this case, mustSupport means that if the payer knows of an expiry date, they must share it.  However, if the payer never has expiry dates for their assertions, it is fine to omit."
-  * value[x] 0..1
+  * value[x] 1..1
   * value[x] only date
 * url only uri
 
