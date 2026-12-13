@@ -7,7 +7,7 @@ Description: "This profile specifies constraints on the Task resource to capture
 * ^experimental = false
 * ^extension[$fmm].valueInteger = 1
 * status MS
-* status = #draft (exactly)
+* status = #requested (exactly)
 * intent MS
 * intent = #order (exactly)
 * code = $task-code#fulfill
