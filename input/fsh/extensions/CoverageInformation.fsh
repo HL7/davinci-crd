@@ -149,7 +149,7 @@ Description: "Captures assertions from a payer about the coverage rules for a se
   * ^short = "Questionnaire to complete"
   * ^definition = "A form to be filled out to gather more information."
   * ^comment = "If using DTR, this will be used by DTR to determine the Questionnaire packages to be returned.  If empty, DTR will determine the questionnaire packages itself.  If not using DTR, providing a Questionnaire url is the only way to indicate what form to complete."
-  * ^condition[+] = "crd-ci-q1"
+  * ^condition[+] = crd-ci-q1
   * value[x] only canonical
     * ^type.targetProfile = "http://hl7.org/fhir/StructureDefinition/Questionnaire"
 * extension[date] only Extension

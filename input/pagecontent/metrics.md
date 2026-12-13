@@ -1,4 +1,4 @@
-This Implementation Guide (IG) is one of 4 HL7 Da Vinci IGs that are designed to address the challenges of automating the exchange of information between a provider and the responsible payer to determine coverage of services, items, and referrals. In particular, these IGs standardize the exchange of information required to automate the Prior Authorization (PA) process. The specific IG are:
+This Implementation Guide (IG) is one of 4 HL7 Da Vinci IGs that are designed to address the challenges of automating the exchange of information between a provider and the responsible payer to determine coverage of services, items, and referrals. In particular, these IGs standardize the exchange of information required to automate the Prior Authorization (PA) process. The specific IGs are:
 
 1. Coverage Requirements Discovery (CRD) (this IG)
 2. [Documentation Templates and Rules (DTR)](http://hl7.org/fhir/us/davinci-dtr)
@@ -17,7 +17,7 @@ The table below defines a set of measures with a short name, purpose, conformanc
 
 <table class="grid">
   <thead>
-    <tr style="background-color:light-grey">
+    <tr style="background-color:lightgrey">
       <th>Nbr</th>
       <th>Metric</th>
       <th>Metric Type</th>
@@ -109,7 +109,7 @@ The table below defines a set of measures with a short name, purpose, conformanc
       <td>All the above by payer for provider metrics and for provider for payer metrics</td>
       <td>Segmentation</td>
       <td>Both</td>
-      <td>Segmentation based on CRDMetricData.source and (CRDMetricData.payerID or CRDMetricData.groupID)</td>
+      <td>Segmentation based on CRDMetricData.source and (CRDMetricData.payerId or CRDMetricData.groupId)</td>
     </tr>
     <tr>
       <td>9</td>

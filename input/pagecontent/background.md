@@ -21,7 +21,7 @@ This IG also draws on content from the [Davinci Health Record Exchange (HRex)]({
 
 Implementers should also familiarize themselves with the FHIR resources used within the guide:
 
-<table vlass="grid">
+<table class="grid">
   <thead>
     <tr>
       <th>Resource</th>
@@ -29,18 +29,17 @@ Implementers should also familiarize themselves with the FHIR resources used wit
     </tr>
   </thead>
   <tbody>
-    <tr><td><a href="http://hl7.org/fhir/r5/actordefinion.html">ActorDefinition</a></td><td>Used to help identify the entities that are subject to conformance expectations (pre-adopted from R5)</td></tr>
+    <tr><td><a href="http://hl7.org/fhir/r5/actordefinition.html">ActorDefinition</a></td><td>Used to help identify the entities that are subject to conformance expectations (pre-adopted from R5)</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}appointment.html">Appointment</a></td><td>One of the resources that can trigger payer decision support</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}binary.html">Binary</a></td><td>Used to represent example instances of CDS Hooks JSON structures</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}bundle.html">Bundle</a></td><td>Used when delivering collections of resources in a CDS Hooks call, also used for queries</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}capabilitystatement.html">CapabilityStatement</a></td><td>Used to define conformance expectations for this guide</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}codesystem.html">CodeSystem</a></td><td>Used to define custom codes specific to this guide</td></tr>
-    <tr><td><a href="{{site.data.fhir.path}}conceptmap.html">ConceptMap</a></td><td>Used to map location codes between terminologies</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}coverage.html">Coverage</a></td><td>Used to identify the member and the relevant insurance coverage to a payer</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}communicationrequest.html">CommunicationRequest</a></td><td>One of the resources that can trigger payer decision support</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}device.html">Device</a></td><td>Supporting information for device requests</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}devicerequest.html">DeviceRequest</a></td><td>One of the resources that can trigger payer decision support</td></tr>
-    <tr><td><a href="{{site.data.fhir.path}}encounter.html">Encounter</a></td><td>Oner of the resources that can trigger payer decision support, and also provides context for other resources</td></tr>
+    <tr><td><a href="{{site.data.fhir.path}}encounter.html">Encounter</a></td><td>One of the resources that can trigger payer decision support, and also provides context for other resources</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}location.html">Location</a></td><td>Supporting information for encounters and request resources</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}organization.html">Organization</a></td><td>Used when identifying providers in Encounters, Tasks, and all requests</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}medication.html">Medication</a></td><td>Supporting information for medication requests</td></tr>
@@ -60,13 +59,13 @@ Implementers should also familiarize themselves with the FHIR resources used wit
 </table>
 
 #### CDS Hooks
-Provider systems will use the specification and workflows defined by [CDS Hooks 2.0]({{site.data.fhir.ver.cdshooks}}) to initiate Coverage Requirements Discovery with the payers. Implementers must be familiar with all aspects of this specification.
+Provider systems will use the specification and workflows defined by [CDS Hooks 3.0]({{site.data.fhir.ver.cdshooks}}) to initiate Coverage Requirements Discovery with the payers. Implementers must be familiar with all aspects of this specification.
 
 #### SMART on FHIR
 SMART on FHIR is expected to be used in two principal ways:
 
 ##### *Ad Hoc* Coverage Requirements Discovery
-CDS Hooks provides a mechanism for payers to advise clinicians on coverage requirements as part of their regular workflow: when ordering medications, making referrals, scheduling appointments, discharging patients, etc. However, sometimes clinicians may be interested in learning about coverage requirements without going through the workflow steps within their CRD client. In this case, they do not want to actually create a referral, they just want to ask the question "what would the requirements or recommendations be if I *wanted* to create a referral?
+CDS Hooks provides a mechanism for payers to advise clinicians on coverage requirements as part of their regular workflow: when ordering medications, making referrals, scheduling appointments, discharging patients, etc. However, sometimes clinicians may be interested in learning about coverage requirements without going through the workflow steps within their CRD client. In this case, they do not want to actually create a referral, they just want to ask the question "what would the requirements or recommendations be if I *wanted* to create a referral?"
 
 Such recommendations might be from decision support (such as ImmunizationRecommendation or a CarePlan with an intent of 'proposed') or from standard protocols (e.g. "this patient is due for a pap smear").  In such cases, the EHR can support automated generation of 'draft' requests (such as MedicationRequest or ServiceRequest) based on the decision support or protocol resources and use them when invoking CRD.  Alternatively, the EHR might support launching a SMART on FHIR app that would capture the key information needed to drive a CRD response.
 

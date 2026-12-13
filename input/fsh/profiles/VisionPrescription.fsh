@@ -2,7 +2,7 @@ Profile: CRDVisionPrescription
 Parent: $VisionPrescription
 Id: profile-visionprescription
 Title: "CRD Vision Prescription"
-Description: "This profile defines an initial profile on the VisionPrescription resource to support coverage requirements discovery."
+Description: "This profile specifies constraints on the VisionPrescription resource to support coverage requirements discovery."
 * ^experimental = false
 * ^extension[$fmm].valueInteger = 1
 * extension ^slicing.discriminator[+].type = #value

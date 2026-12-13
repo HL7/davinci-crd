@@ -34,7 +34,7 @@ The following graphic and table provides an example of the type of interactions 
 2. Providing access to the patient record via a FHIR API
 3. Retrieving coverage information
 4. Retrieving required and allowed clinical and administrative information
-5. Returning the CDS Hooks response (cards and systems actions)
+5. Returning the CDS Hooks response (cards and system actions)
 
 The table briefly describes each action along with:
 

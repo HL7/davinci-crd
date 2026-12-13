@@ -4,7 +4,7 @@ To meet requirements identified by Da Vinci project participants, it is necessar
 
 Each capability listed here has been proposed to the CDS Hooks community and could become part of the official specification in a future release.  However, there is a significant likelihood that the way the requirements are met will vary from the syntax or even the architectural approach proposed in this guide.  Future versions of this implementation guide will be updated to align with how these requirements are addressed in future versions of the CDS Hooks specification.  Until both the CDS Hooks content and the FHIR and US Core content underlying this specification are *Normative* (locked into backward compatibility mode), the CRD implementation guide will remain as STU.
 
-<span class="modified-content" markdown="1"><a name="FHIR-55805"> </a>This implementation guide extends/customizes CDS Hooks in four ways: adding [version declaration](#crd-version-declaration), adding a [hook configuration mechanism](#new-hook-configuration-mechanism), adding [additional response capabilities](#additional-response-capabilities), and the introducing ability to [link responses to their corresponding request](#linking-responses-to-requests).  This page also defines [custom constraints](#hook-invocation-for-multi-coverage-patients) on how coverage prefetch is populated.</span>
+<span class="modified-content" markdown="1"><a name="FHIR-55805"> </a>This implementation guide extends/customizes CDS Hooks in four ways: adding [version declaration](#crd-version-declaration), adding a [hook configuration mechanism](#new-hook-configuration-mechanism), adding [additional response capabilities](#additional-response-capabilities), and introducing the ability to [link responses to their corresponding request](#linking-responses-to-requests).  This page also defines [custom constraints](#hook-invocation-for-multi-coverage-patients) on how coverage prefetch is populated.</span>
 
 <div class="new-content" markdown="1">
 ### CRD Version declaration
@@ -26,7 +26,7 @@ An example of the declaration of requested version is:
 {% fragment Binary/CRDServiceRequest4 JSON EXCEPT:extension %}
 {% endraw %}
 
-We are exploring with CDS Hooks whether there can be a more generic mechanism to indicated supported implementation guides and versions.  If one is introduced, it will likely supercede this custom mechanism in a future release.
+We are exploring with CDS Hooks whether there can be a more generic mechanism to indicate supported implementation guides and versions.  If one is introduced, it will likely supersede this custom mechanism in a future release.
 </div>
 
 ### New hook configuration mechanism
@@ -65,7 +65,7 @@ Extensions will be enabled in two places:
 
 §§
 
-§dev-5^crd-server^exchange:CRD servers **SHALL**, at minimum, offer configuration options for each type of card they support (with a code corresponding to the [CRD Response Types](ValueSet-cardType.html) ValueSet and a type of ‘boolean’, where setting the flag to false will result in the server not returning any cards of the specified type).§ This allows CRD clients to control what types of cards they wish to receive at all, or to receive in particular workflow contexts or for certain users.  This configuration mechanism also allows EHRs to minimize information overload and avoid presentation of duplicative or low-utility CRD alerts.
+§dev-5^crd-server^exchange:CRD servers **SHALL**, at minimum, offer configuration options for each type of card they support (with a code corresponding to the [CRD Response Types](ValueSet-cardType.html) ValueSet and a type of 'boolean', where setting the flag to false will result in the server not returning any cards of the specified type).§ This allows CRD clients to control what types of cards they wish to receive at all, or to receive in particular workflow contexts or for certain users.  This configuration mechanism also allows EHRs to minimize information overload and avoid presentation of duplicative or low-utility CRD alerts.
 
 For example, a [CDS Discovery Response]({{site.data.fhir.ver.cdshooks}}/index.html#response) from a CRD Server might look like this:
 
@@ -132,7 +132,7 @@ For this release of the implementation guide, these requirements will be handled
 #### Linkage between created resources
 The linkage between resources by `id` in different Actions within a single Suggestion does not require any extension to CDS Hooks, but it does require additional guidance.  §dev-21^crd-client^processing:For the purposes of this implementation guide, the inclusion of the `id` element in 'created' resources and references in created and updated resources within multi-action suggestions **SHALL** be handled as per FHIR's [transaction processing rules]({{site.data.fhir.path}}http.html#trules).§ I.e. Treating each requested action as being an entry in a FHIR transaction bundle where the base URL is the base URL of the CRD Client's server.  POST corresponds to an `action.type` of 'create' and PUT corresponds to an action.type of 'update'.  §dev-22^crd-client^processing:Specifically, this means that if a FHIR Reference points to the resource type and `id` of a resource of another 'create' Action in the same Suggestion, then the reference to that resource **SHALL** be updated by the CRD client to point to the `id` assigned by the client when performing the 'create'.§  §dev-23^crd-client^processing:CRD Clients **SHALL** perform 'creates' in an order that ensures that referenced resources are created prior to referencing resources.§
 
-For example, the following [CDS Hooks Suggestion]({{site.data.fhir.ver.cdshooks}}/index.html#suggestion) will cause the creation of a new [ServiceRequest]({{site.data.fhir.path}}servicerequest.html) that will be pointed to by a newly created ([DeviceRequest]({{site.data.fhir.path}}devicerequest.html) resource):
+For example, the following [CDS Hooks Suggestion]({{site.data.fhir.ver.cdshooks}}/index.html#suggestion) will cause the creation of a new [ServiceRequest]({{site.data.fhir.path}}servicerequest.html) that will be pointed to by a newly created [DeviceRequest]({{site.data.fhir.path}}devicerequest.html) resource:
 
 {% fragment Binary/CRDServiceResponse JSON BASE:cards.where(source.topic.where(code='therapy-alternatives-opt').exists()).suggestions ELIDE:actions.where(type='delete') EXCEPT:id | basedOn BASE:actions.resource %}
 

@@ -73,7 +73,7 @@ Description: "This profile specifies extensions and constraints on the Nutrition
   * baseFormulaType MS
   * baseFormulaType from EnteralFormulaTypeCodes (extensible)
   * additiveType MS
-  * additiveType from 	EnteralFormulaAdditiveTypeCode (extensible)
+  * additiveType from EnteralFormulaAdditiveTypeCode (extensible)
   * caloricDensity MS
   * routeofAdministration MS
   * routeofAdministration from EnteralRouteCodes (extensible)

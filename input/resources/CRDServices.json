@@ -3,7 +3,7 @@
     {
       "hook": "appointment-book",
       "title": "Payer XYZ Appointment Booking Decision Support",
-      "description": "Indicates coverage requirements associated with draft orders, including expectations for prior authorization, recommended therapy alternatives, etc.",
+      "description": "Indicates coverage requirements associated with proposed appointments, including expectations for prior authorization, recommended therapy alternatives, etc.",
       "id": "appointment-book-crd",
       "prefetch" : {
         "patient": "Patient/{{context.patientId}}",
@@ -144,7 +144,7 @@
             "code": "duplicate-therapy",
             "type": "boolean",
             "name": "Duplicate Therapy",
-            "description": "Alerts that the being performed is in close proximity to an already delivered or scheduled service and may be unnecessary",
+            "description": "Alerts that the service being performed is in close proximity to an already delivered or scheduled service and may be unnecessary",
             "default": true
           },
           {
@@ -235,12 +235,12 @@
         "patient": "Patient/{{context.patientId}}",
         "encounter": "Encounter/{{context.encounterId}}",
         "coverage": "Coverage?patient={{context.patientId}}&status=active",
-	      "communicationRequests": "CommunicationRequest?_id={{context.dispatchedOrders.resolve().ofType(CommunicationRequest).id}}",
-	      "deviceRequests": "DeviceRequest?_id={{context.dispatchedOrders.resolve().ofType(DeviceRequest).id}}",
+        "communicationRequests": "CommunicationRequest?_id={{context.dispatchedOrders.resolve().ofType(CommunicationRequest).id}}",
+        "deviceRequests": "DeviceRequest?_id={{context.dispatchedOrders.resolve().ofType(DeviceRequest).id}}",
         "medicationRequests": "MedicationRequest?_id={{context.dispatchedOrders.resolve().ofType(MedicationRequest).id}}",
         "nutritionOrders": "NutritionOrder?_id={{context.dispatchedOrders.resolve().ofType(NutritionOrder).id}}",
         "serviceRequests": "ServiceRequest?_id={{context.dispatchedOrders.resolve().ofType(ServiceRequest).id}}",
-	      "visionPrescriptions": "VisionPrescription?_id={{context.dispatchedOrders.resolve().ofType(VisionPrescription).id}}",
+        "visionPrescriptions": "VisionPrescription?_id={{context.dispatchedOrders.resolve().ofType(VisionPrescription).id}}",
         "devices": "Device?_id={{%deviceRequests.entry.resource.code.resolve().id}}",
         "medications": "Medication?_id={{%medicationRequests.entry.resource.medication.resolve().id}}",
         "practitionerRoles": "PractitionerRole?_id={{%encounter.participant.individual.resolve().ofType(PractitionerRole).id|%communicationRequests.entry.resource.sender.resolve().ofType(PractitionerRole).id|%communicationRequests.entry.resource.recipient.resolve().ofType(PractitionerRole).id|%communicationRequests.entry.resource.requester.resolve().ofType(PractitionerRole).id|%deviceRequests.entry.resource.performer.resolve().ofType(PractitionerRole).id|%deviceRequests.entry.resource.requester.resolve().ofType(PractitionerRole).id|%medicationRequests.entry.resource.performer.resolve().ofType(PractitionerRole).id|%medicationRequests.entry.resource.requester.resolve().ofType(PractitionerRole).id|%serviceRequests.entry.resource.performer.resolve().ofType(PractitionerRole).id|%serviceRequests.entry.resource.requester.resolve().ofType(PractitionerRole).id|%nutritionOrders.entry.resource.orderer.resolve().ofType(PractitionerRole).id|%visionPrescriptions.entry.resource.prescriber.resolve().ofType(PractitionerRole).id}}",
@@ -312,7 +312,7 @@
             "code": "duplicate-therapy",
             "type": "boolean",
             "name": "Duplicate Therapy",
-            "description": "Alerts that the service being booked is in close proximity to an already delivered or scheduled service and may be unnecessary",
+            "description": "Alerts that the service being ordered is in close proximity to an already delivered or scheduled service and may be unnecessary",
             "default": true
           },
           {
@@ -326,7 +326,7 @@
             "code": "guideline",
             "type": "boolean",
             "name": "Guidelines",
-            "description": "Indication that there is a guideline available for the proposed appointment (with an option to view)",
+            "description": "Indication that there is a guideline available for the proposed order (with an option to view)",
             "default": true
           },
           {
@@ -439,7 +439,7 @@
             "code": "guideline",
             "type": "boolean",
             "name": "Guidelines",
-            "description": "Indication that there is a guideline available for the proposed appointment (with an option to view)",
+            "description": "Indication that there is a guideline available for the proposed order (with an option to view)",
             "default": true
           },
           {

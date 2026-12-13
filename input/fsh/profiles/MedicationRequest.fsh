@@ -20,7 +20,7 @@ Description: "This profile specifies additional constraints on the US Core Medic
   * ^short = "inpatient, outpatient, etc."
 * category[serviceType] from X12ServiceType (required)
 * category[serviceType]
-  * ^short = "X-ray, Lab, consulation, surgical, etc."
+  * ^short = "X-ray, Lab, consultation, surgical, etc."
 * doNotPerform ..0
 * reported[x] only boolean or Reference(CRDPatient or CRDPractitioner or CRDOrganization)
 * medication[x] only CodeableConcept or Reference(CRDMedication)

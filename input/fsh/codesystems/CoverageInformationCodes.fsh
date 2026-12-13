@@ -19,7 +19,7 @@ Description: "Codes used by 'code' elements within the Coverage-Information exte
 // Coverage guidance - auth
 * #no-auth                 "No Prior Authorization"            "The ordered service does not require prior authorization"
 * #auth-needed             "Prior Authorization Needed"        "The ordered service will require prior authorization" 
-  * #performpa             "Performer Prior Authorization"     "Prior authorization is needed for the service, however such prior authoriation must be initiated by the performing (rather than ordering) provider."
+  * #performpa             "Performer Prior Authorization"     "Prior authorization is needed for the service, however such prior authorization must be initiated by the performing (rather than ordering) provider."
 * #satisfied               "Authorization Satisfied"           "While prior authorization would typically be needed, the conditions evaluated by prior authorization have already been evaluated and therefore prior authorization can be bypassed"
 // Coverage guidance - doc
 * #clinical                "Clinical Documentation"            "Details most likely to originate from a clinician are required to satisfy additional documentation requirements, determine coverage and/or prior auth applicability - e.g. via DTR by clinician.  Indicates that the CRD client should expose the need to launch DTR to clinical users."
@@ -42,4 +42,4 @@ Description: "Codes used by 'code' elements within the Coverage-Information exte
 // Coverage detail-category
 * #cat-limitation       "Coverage Limitation"      "The statement being made about coverage or authorization that are being constrained in scope in some way.  I.e. It is not safe to interpret the statements of 'this is covered' or 'this does not require prior auth' without looking at this detail."
 * #cat-decisional       "Decision Considerations"  "The statement does not qualify the coverage statement, however it does provide information that may be relevant to the patient & caregiver decision of whether a therapy is appropriate/reasonable."
-* #cat-other            "Other Details"            "The statement does not limit the coverage statement being made and is unlikely to influence a decision to proceed with care.  For example, instructions on how to submit a claim, reference to to policy, etc."
+* #cat-other            "Other Details"            "The statement does not limit the coverage statement being made and is unlikely to influence a decision to proceed with care.  For example, instructions on how to submit a claim, reference to policy, etc."

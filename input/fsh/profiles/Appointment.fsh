@@ -84,11 +84,11 @@ Description: "An appointment where the details of what the appointment is being 
   * ^short = "inpatient, outpatient, etc."
 * serviceCategory[serviceType] from X12ServiceType (required)
 * serviceCategory[serviceType]
-  * ^short = "X-ray, Lab, consulation, surgical, etc."
+  * ^short = "X-ray, Lab, consultation, surgical, etc."
 * serviceType MS
 * serviceType from CRDServiceRequestCodes (extensible)
   * ^short = "Codes to identify requested services. (CPT, SNOMED CT or LOINC)"
-  * ^binding.description = "Codes describing the type of  Service"
+  * ^binding.description = "Codes describing the type of Service"
   * extension contains CRDBillingOptions named BillingOptions 0..* MS
   * extension[BillingOptions] ^short = "Expected Billing Code(s)"
 * specialty MS

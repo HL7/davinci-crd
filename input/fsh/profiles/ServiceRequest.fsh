@@ -22,14 +22,14 @@ Description: "This profile specifies constraints on the ServiceRequest resource 
   * ^short = "inpatient, outpatient, etc."
 * category[serviceType] from X12ServiceType (required)
 * category[serviceType]
-  * ^short = "X-ray, Lab, consulation, surgical, etc."
+  * ^short = "X-ray, Lab, consultation, surgical, etc."
 * doNotPerform MS
   * ^comment = "...Client systems that do not allow ordering services with 'doNotPerform' of 'true' do not need to add support for this capability.  CRD servers SHALL understand this element if populated.  Typically, 'doNotPerform' orders will not result in coverage-related card responses and might not result in any decision support at all.  In some cases, a payer might have documentation or other requirements relating to doNotPerform orders that they wish to communicate."
 * code 1.. MS
 * code only CodeableConcept
 * code from CRDServiceRequestCodes (extensible)
   * ^short = "Codes to identify requested services. (CPT, SNOMED CT or LOINC)"
-  * ^binding.description = "Codes describing the type of  Service"
+  * ^binding.description = "Codes describing the type of Service"
   * extension contains CRDBillingOptions named BillingOptions 0..* MS
   * extension[BillingOptions] ^short = "Expected Billing Code(s)"
 * quantity[x] MS
