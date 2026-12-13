@@ -36,7 +36,8 @@ Usage: #example
   * text = "One tablet daily for 4 days"
   * additionalInstruction = $sct#311504000 "With or after food"
   * timing.repeat
-    * frequency = 4
+    * boundsDuration = 4 'd' "days"
+    * frequency = 1
     * period = 1
     * periodUnit = #d
   * route = $sct#26643006 "Oral Route"

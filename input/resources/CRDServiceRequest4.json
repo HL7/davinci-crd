@@ -25,7 +25,7 @@
             "id": "example",
             "text": {
               "status": "generated",
-              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Request for transfer of Liver Pathology biopsy report for Amy V. Baxter from Dr. Smith to Good Health Clinic<br/>Requested by Dr. Jones, June 10, 2016</div>"
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Proposed appointment for Amy V. Baxter with Dr. Jones, June 10, 2016, 9:00 to 9:30 AM, based on service request 456</div>"
             },
             "status": "proposed",
             "serviceType": [{
@@ -34,12 +34,23 @@
                 "code": "24"
               }]
             }],
+            "start": "2016-06-10T09:00:00-08:00",
+            "end": "2016-06-10T09:30:00-08:00",
+            "basedOn": [{
+              "reference": "http://example.org/fhir/ServiceRequest/456"
+            }],
             "participant": [{
               "actor": {
                 "reference": "http://example.org/fhir/Patient/123"
               },
               "status": "accepted"
             }, {
+              "type": [{
+                "coding": [{
+                  "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
+                  "code": "PPRF"
+                }]
+              }],
               "actor": {
                 "reference": "http://example.org/fhir/PractitionerRole/987"
               },

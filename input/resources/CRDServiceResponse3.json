@@ -48,7 +48,7 @@
         ],
         "basedOn": [
           {
-            "reference": "http://example.org/fhir/EligibilityRequest/xyz"
+            "display": "Some service request"
           }
         ],
         "status": "draft",
@@ -59,7 +59,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-CommunicationRequest.payload.content[x]",
+                "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-CommunicationRequest.payload.content",
                 "valueCodeableConcept": {
                   "coding": [
                     {
