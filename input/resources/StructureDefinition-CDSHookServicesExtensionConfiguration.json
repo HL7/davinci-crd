@@ -51,7 +51,7 @@
           }
         ],
         "binding": {
-          "strength": "required",
+          "strength": "extensible",
           "valueSet": "http://hl7.org/fhir/us/davinci-crd/ValueSet/cardType"
         }
       },
