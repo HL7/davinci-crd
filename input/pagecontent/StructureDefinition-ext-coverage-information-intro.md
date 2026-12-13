@@ -22,7 +22,7 @@ These elements limit the applicability of the statement being made.  For example
 NOTE: The coverage information repetitions may not provide full coverage.  For example, it is possible that the eventual billed code will fall outside the list of billing codes and/or date ranges of any of the coverage-information repetitions present.  In that situation, no inference can be made about the coverage, prior authorization, or documentation requirements for the performed service.
 
 * **billingCode** indicates the specific billing (codes) the coverage assertion applies to.  This reflects the fact that the code used for an ordered product or service could vary from the performed or billed code.  This is especially useful if the ordered code is not already a 'billing' code, but even if the ordered code _is_ a billing code, the performed code might still vary.
-* **detail** can have multiple uses.  If the `detail.category` is 'limitation', then it acts as a scoping limitation.  For example, limitation to quantity or performance period
+* **detail** can have multiple uses.  If the `detail.category` is 'cat-limitation', then it acts as a scoping limitation.  For example, limitation to quantity or performance period
 * **dependency** indicates that the assertion is dependent on the occurrence of one or more other orders.  For example, coverage for post-surgery rehabilitation might be dependent on the associated surgery proceeding as planned
 * **expiry-date** is the date after which the provided coverage information should no longer be considered valid (typically when the patient's coverage ends or when coverage policies could change)
 
@@ -33,7 +33,7 @@ These elements provide additional details about the assertion being made, such a
 * **doc-purpose** indicates the purposes for which additional documentation is needed when _doc-needed_ is indicated
 * **info-needed** indicates the nature of additional information that is necessary to make a decision about coverage, prior authorization, or documentation in situations where one or more of _covered_, _pa-needed_, or _doc-needed_ is set to 'conditional'.
 * **reason** indicates why the coverage decisions made apply.  These would typically be reasons for no coverage, why prior auth is necessary, or why documentation is needed. But it could also convey why prior authorization is NOT necessary (e.g. gold carded provider).  If one or more of the key decisions is "conditional", this will convey the details of the rules.  §covinfo-2?^crd-server^exchange:If there are multiple reason repetitions, each repetition **SHOULD** make clear exactly what aspect of the coverage information assertion the reason applies to.§
-* **detail** can have multiple uses.  If the `detail.category` is 'decisional' or 'other', then the information provides additional detail, such as instructions for claim or authorization submission, copay information, etc.
+* **detail** can have multiple uses.  If the `detail.category` is 'cat-decisional' or 'cat-other', then the information provides additional detail, such as instructions for claim or authorization submission, copay information, etc.
 * **questionnaire** indicates the questionnaire(s) to be completed in situations where _doc-needed_ is flagged.  (Note that DTR is capable of determining the set of questionnaires if they are not listed in the coverage-information extension.)
 * **satisfied-pa-id** is the authorization number that applies if the _pa-needed_ element is 'satisfied'
 
