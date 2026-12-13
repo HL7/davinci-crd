@@ -211,7 +211,7 @@ resources:
   Binary/CRDServiceRequest:
     groupingId: "-ex-example-hooks"
     name: "Example CRD Request with ServiceRequests"
-    description: "An example of a CRD request for order-sign with ServiceRequests"
+    description: "An example of a CRD request for order-sign with ServiceRequests. The ServiceRequest code includes the HCPCS code twice: once using the 'https' code system URL published in US Core and once using the corrected 'http' code system URL."
     extension:
       - url: http://hl7.org/fhir/tools/StructureDefinition/implementationguide-resource-format
         valueCode: application/json
@@ -247,7 +247,7 @@ resources:
   Binary/CRDServiceResponse:
     groupingId: "-ex-example-hooks"
     name: "Example CRD Response with: Links, Information, Coverage Information, and Order Replacement example"
-    description: "An example of a CRD response of all 'mustSupport' response types, plus 'change order' response type"
+    description: "An example of a CRD response of all 'mustSupport' response types, plus 'change order' response type. The ServiceRequest code includes the HCPCS code twice: once using the 'https' code system URL published in US Core and once using the corrected 'http' code system URL."
     extension:
       - url: http://hl7.org/fhir/tools/StructureDefinition/implementationguide-resource-format
         valueCode: application/json

@@ -102,7 +102,7 @@
                     {
                       "system": "https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
                       "code": "E0430",
-                      "display": "Incorrect coding using invalid old HCPCS code system URI"
+                      "display": "Portable gaseous oxygen system, purchase; includes regulator, flowmeter, humidifier, cannula or mask, and tubing"
                     }
                   ]
                 },
