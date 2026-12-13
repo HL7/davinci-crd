@@ -10,9 +10,9 @@ Usage: #example
   * extension[doc-needed].valueCode = CoverageInformationCodes#admin
   * extension[doc-purpose].valueCode = CoverageInformationCodes#withclaim
   * extension[info-needed].valueCode = CoverageInformationCodes#performer
-  * extension[billingCode].valueCoding = $cpt#77065
-  * extension[billingCode].valueCoding = $cpt#77066
-  * extension[billingCode].valueCoding = $cpt#77067
+  * extension[billingCode][+].valueCoding = $cpt#77065
+  * extension[billingCode][+].valueCoding = $cpt#77066
+  * extension[billingCode][+].valueCoding = $cpt#77067
   * extension[reason].valueCodeableConcept.text = "Prior auth waved due to gold-card status"
   * extension[reason].valueCodeableConcept = $temp#gold-card
   * extension[detail]
@@ -40,7 +40,7 @@ Usage: #example
 * note
   * authorString = "XYZ Insurance"
   * time = "2019-02-15T15:07:18-05:00"
-  * text = "Unsolicited prior authorization for Jane Smith to receive 6 tablets Cellcept 250 MG Oral Capsule BID granted.  Please note prior authorization # 12345 on claim submission."
+  * text = "Unsolicited prior authorization for Jane Smith to receive 6 tablets Cellcept 250 MG Oral Capsule BID granted.  Please note prior authorization # XXYYZ on claim submission."
 * dosageInstruction
   * text = "6 tablets every 12 hours."
   * timing.repeat

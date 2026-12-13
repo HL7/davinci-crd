@@ -5,16 +5,16 @@ Description: "Example patient populated based on CRD profile"
 Usage: #example
 * id = "example"
 * extension[race]
-  * extension[ombCategory].valueCoding = $raceEthnicity#2106-3 "White"
-  * extension[ombCategory].valueCoding = $raceEthnicity#1002-5 "American Indian or Alaska Native"
-  * extension[ombCategory].valueCoding = $raceEthnicity#2028-9 "Asian"
-  * extension[detailed].valueCoding = $raceEthnicity#1586-7 "Shoshone"
-  * extension[detailed].valueCoding = $raceEthnicity#2036-2 "Filipino"
+  * extension[ombCategory][+].valueCoding = $raceEthnicity#2106-3 "White"
+  * extension[ombCategory][+].valueCoding = $raceEthnicity#1002-5 "American Indian or Alaska Native"
+  * extension[ombCategory][+].valueCoding = $raceEthnicity#2028-9 "Asian"
+  * extension[detailed][+].valueCoding = $raceEthnicity#1586-7 "Shoshone"
+  * extension[detailed][+].valueCoding = $raceEthnicity#2036-2 "Filipino"
   * extension[text].valueString = "Mixed"
 * extension[ethnicity]
-  * extension[ombCategory].valueCoding = $raceEthnicity#2135-2 "Hispanic or Latino"
-  * extension[detailed].valueCoding = $raceEthnicity#2184-0 "Dominican"
-  * extension[detailed].valueCoding = $raceEthnicity#2148-5 "Mexican"
+  * extension[ombCategory][+].valueCoding = $raceEthnicity#2135-2 "Hispanic or Latino"
+  * extension[detailed][+].valueCoding = $raceEthnicity#2184-0 "Dominican"
+  * extension[detailed][+].valueCoding = $raceEthnicity#2148-5 "Mexican"
   * extension[text].valueString = "Hispanic or Latino"
 * extension[birthsex].valueCode = #F
 * identifier[+]

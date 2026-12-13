@@ -24,7 +24,7 @@ Usage: #example
   * line[+] = "Suite 100"
   * line[+] = "101 Some Street"
   * city = "Las Vegas"
-  * state = "CA"
+  * state = "NV"
   * postalCode = "99999"
   * country = "U.S.A."
 * address[+]

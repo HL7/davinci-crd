@@ -11,7 +11,7 @@
     "patient": "123"
   },
   "context": {
-    "userId": "Practitioner/ABC",
+    "userId": "PractitionerRole/ABC",
     "patientId": "123",
     "encounterId": "987",
     "draftOrders": {

@@ -7,7 +7,7 @@ Usage: #example
 * identifier
   * system = "http://example.org/insurer/123456"
   * value = "ABC123"
-* basedOn.display = "EligibilityRequest"
+* basedOn.display = "Some service request"
 * replaces.display = "prior CommunicationRequest"
 * groupIdentifier.value = "12345"
 * status = #draft

@@ -18,11 +18,11 @@ Usage: #example
   * actor = Reference(Patient/example) "Amy Baxter"
   * status = #accepted
 * participant[PrimaryPerformer]
-  * actor = Reference(Practitioner/full) "Dr Adam Careful"
+  * actor = Reference(Practitioner/full) "Dr. Bone"
   * status = #accepted
 * requestedPeriod
-  * start = "2020-11-01"
-  * end = "2020-12-15"
+  * start = "2013-12-01"
+  * end = "2013-12-15"
 
 Instance: example-of-Appointment2
 InstanceOf: CRDAppointmentNoOrder
@@ -48,8 +48,8 @@ Usage: #example
   * actor = Reference(Patient/example) "Amy Baxter"
   * status = #accepted
 * participant[PrimaryPerformer]
-  * actor = Reference(Practitioner/full) "Dr Adam Careful"
+  * actor = Reference(Practitioner/full) "Dr. Bone"
   * status = #accepted
 * requestedPeriod
-  * start = "2020-11-01"
-  * end = "2020-12-15"
+  * start = "2013-12-01"
+  * end = "2013-12-15"

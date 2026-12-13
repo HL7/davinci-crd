@@ -164,7 +164,7 @@
       "type": "update",
       "resource": {
         "resourceType": "ServiceRequest",
-        "id": "idfromcontext",
+        "id": "1357",
         "extension": [
           {
             "url": "http://hl7.org/fhir/us/davinci-crd/StructureDefinition/ext-coverage-information",
@@ -234,7 +234,7 @@
                 "extension": [
                   {
                     "url": "category",
-                    "valueCode": "cat-limitation"
+                    "valueCode": "cat-decisional"
                   },
                   {
                     "url": "code",
@@ -304,7 +304,7 @@
         },
         "subject": {
           "reference": "http://example.org/fhir/Patient/123",
-          "display": "Jane Smith"
+          "display": "Amy Baxter"
         },
         "encounter": {
           "reference": "http://example.org/fhir/Encounter/987"
