@@ -70,9 +70,9 @@ The table below defines a set of measures with a short name, purpose, conformanc
       <td>Both</td>
       <td>
         <i>For volume:</i><br/>
-          <code>CRDMetricData.request.where(response.coverageInfo.where((docNeeded='clinical' or docNeeded='admin' or docNeeded='both') and questionnaire.exists())).count()</code><br/>
+          <code>CRDMetricData.request.where(response.coverageInfo.where(docNeeded.where($this in ('clinical' | 'admin' | 'patient')).exists() and questionnaire.exists()).exists()).count()</code><br/>
         <i>For percent:</i><br/>
-          divide volume above by <code>CRDMetricData.request.exists(response.coverageInfo.where(docNeeded='clinical' or docNeeded='admin' or docNeeded='both')).count()</code> and express as percentage
+          divide volume above by <code>CRDMetricData.request.where(response.coverageInfo.where(docNeeded.where($this in ('clinical' | 'admin' | 'patient')).exists()).exists()).count()</code> and express as percentage
       </td>
     </tr>
     <tr>
