@@ -10,7 +10,7 @@ Description: "This profile specifies extensions and constraints on the Nutrition
 * extension ^slicing.discriminator[+].type = #value
 * extension ^slicing.discriminator[=].path = "value"
 * extension ^slicing.rules = #open
-* extension contains CRDCoverageInformation named Coverage-Information 0..* MS and RequestCategory named EncounterCategory 0..1 MS and RequestCategory named ServiceCategory 0..1 MS
+* extension contains CRDCoverageInformation named Coverage-Information 0..* MS and RequestCategory named EncounterCategory 0..1 MS and RequestCategory named ServiceCategory 0..1 MS and CRDBillingOptions named BillingOptions 0..* MS
 // and WorkflowReason named WorkflowReason 0..* MS
 * extension[Coverage-Information] ^short = "Coverage Info"
 * extension[EncounterCategory]
@@ -19,6 +19,7 @@ Description: "This profile specifies extensions and constraints on the Nutrition
 * extension[ServiceCategory]
   * ^short = "Service Category"
   * valueCodeableConcept from X12ServiceType
+* extension[BillingOptions] ^short = "Expected Billing Code(s)"
 /* Need to update this once inter-version extensions are working
 
  * extension[WorkflowReason]
