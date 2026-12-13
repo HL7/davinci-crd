@@ -197,9 +197,9 @@ Severity: #error
 Expression: "extension.where((url = 'covered' or url = 'pa-needed' or url = 'doc-needed') and value = 'conditional').count() >= 1 implies extension.where(url = 'info-needed').exists()"
 
 Invariant: crd-ci-q4
-Description: "If 'pa-needed' is 'satisfied', 'noauth', or 'not-covered', then 'Doc-purpose' cannot be 'withpa'."
+Description: "If 'pa-needed' is 'satisfied', 'no-auth', or 'indeterminate', or 'covered' is 'not-covered', then 'doc-purpose' cannot be 'withpa'."
 Severity: #error
-Expression: "extension.where(url = 'pa-needed' and (value = 'satisfied' or value = 'noauth' or value = 'not-covered')) and extension.where(url = 'doc-purpose').exists() implies extension.where(url = 'doc-purpose').all(value != 'withpa')"
+Expression: "(extension.where(url='pa-needed' and (value='satisfied' or value='no-auth' or value='indeterminate')).exists() or extension.where(url='covered' and value='not-covered').exists()) implies extension.where(url='doc-purpose').all(value != 'withpa')"
 
 Invariant: crd-ci-q5
 Description: "'satisfied-pa-id' must exist if and only if 'pa-needed' is set to 'satisfied'."
