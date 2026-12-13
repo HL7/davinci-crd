@@ -93,7 +93,27 @@ While this hook supports userIds of Patient and RelatedPerson, for CRD purposes 
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-coverage.html">profile-coverage</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-encounter.html">profile-encounter</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-location.html">profile-location</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-medication.html">profile-medication</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-organization.html">profile-organization</a></td>
     <td/>
   </tr>
   <tr>
@@ -133,7 +153,19 @@ Note that Practitioner and PractitionerRole include both licensed healthcare pro
     </tr>
   </thead>
   <tr>
+    <td><a href="StructureDefinition-profile-coverage.html">profile-coverage</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-encounter.html">profile-encounter</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-location.html">profile-location</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-organization.html">profile-organization</a></td>
     <td/>
   </tr>
   <tr>
@@ -174,7 +206,19 @@ Potentially relevant CRD advice related to this hook might include:
     </tr>
   </thead>
   <tr>
+    <td><a href="StructureDefinition-profile-coverage.html">profile-coverage</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-encounter.html">profile-encounter</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-location.html">profile-location</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-organization.html">profile-organization</a></td>
     <td/>
   </tr>
   <tr>
@@ -232,6 +276,14 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-coverage.html">profile-coverage</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
   </tr>
@@ -240,11 +292,23 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-location.html">profile-location</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-medication.html">profile-medication</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
     <td/>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-nutritionorder.html">profile-nutritionorder</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-organization.html">profile-organization</a></td>
     <td/>
   </tr>
   <tr>
@@ -327,6 +391,14 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-coverage.html">profile-coverage</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-device.html">profile-device</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-devicerequest.html">profile-devicerequest</a></td>
     <td/>
   </tr>
@@ -335,11 +407,23 @@ CRD responses might include:
     <td/>
   </tr>
   <tr>
+    <td><a href="StructureDefinition-profile-location.html">profile-location</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-medication.html">profile-medication</a></td>
+    <td/>
+  </tr>
+  <tr>
     <td><a href="StructureDefinition-profile-medicationrequest.html">profile-medicationrequest</a></td>
     <td/>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-nutritionorder.html">profile-nutritionorder</a></td>
+    <td/>
+  </tr>
+  <tr>
+    <td><a href="StructureDefinition-profile-organization.html">profile-organization</a></td>
     <td/>
   </tr>
   <tr>
