@@ -40,12 +40,12 @@ The table below defines a set of measures with a short name, purpose, conformanc
     </tr>
     <tr>
       <td>2</td>
-      <td>% of orders/appointments by coverage response type (covered, not covered,  conditional)</td>
+      <td>% of orders/appointments by coverage response type (covered, not covered,  conditional, indeterminate)</td>
       <td>Segmentation</td>
       <td>Both</td>
       <td>
         <i>For volume:</i><br/>
-          Iterate where $ResponseType is one of covered, not-covered, conditional
+          Iterate where $ResponseType is one of covered, not-covered, conditional, indeterminate
           <code>CRDMetricData.request.exists(response.coverageInfo.where(covered=$ResponseType)).count()</code><br/>
         <i>For percent:</i><br/>
           Divide volume above by <code>CRDMetricData.where(httpResponse=200).request.count()</code> and express as percentage
