@@ -100,7 +100,7 @@ This implementation guide (and the menu for it) is organized into the following 
   * [Implementation Guidance](implementation.html) provides recommendations for implementation that fall outside the technical scope of the specification
   * [CRD Metrics](metrics.html) provides a logical model describing how to capture data that may be relevant to measuring or reporting on CRD use
 * *FHIR Artifacts*
-  * [Artifacts Overview](allartifacts.html) introduces and provides links to the profiles, search parameters and other FHIR artifacts used in this implementation guide
+  * [Artifacts Overview](allartifacts.html) introduces and provides links to the profiles and other FHIR artifacts used in this implementation guide
   * Additional links point to complete lists of all artifacts defined in this guide as well as ancestor guides
 * *Base Specifications* - Quick links to the various specifications this guide derives from
 * *Support* - Links to help with use of this guide
