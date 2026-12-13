@@ -71,6 +71,8 @@ RuleSet: CommonClient
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of the device requested in a DeviceRequest if it is not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresourceCRD(#Location, profile-location)
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of the location associated with an order or appointment if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
+  * insert CSresourceCRD(#Medication, profile-medication)
+    * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of the medication referenced in a MedicationRequest if it is not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresourceCRD(#Organization, profile-organization)
     * insert CSinteraction(#SHOULD, #read, [[Allows retrieval of ordering and/or performing organization's information if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
   * insert CSresourceCRD(#Patient, profile-patient)
