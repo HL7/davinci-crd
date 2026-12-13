@@ -49,7 +49,6 @@ Description: "This profile specifies constraints on the ServiceRequest resource 
 * performerType from NUCCCareProviderTaxonomyIndividualOrGroups (extensible)
   * ^comment = "If there are multiple possible codes that could apply, send them using codeOptions and omit the coding elements"
   * extension contains CodeOptions named codeOptions 0..* MS
-// TODO: Put the correct extension name here
 * performer only Reference(CRDPractitioner or HRexPractitionerRole or HRexOrganization)
   * ^type[0].targetProfile[0].extension[$typeMS].valueBoolean = true
   * ^type[0].targetProfile[1].extension[$typeMS].valueBoolean = true
