@@ -3,16 +3,16 @@ Parent: Task
 Id: profile-task-dispatch
 Title: "CRD Dispatch Task"
 Description: "This profile specifies constraints on the Task resource to capture details of dispatching a request to a particular performer."
-* obeys crd-tsk-d1
+* obeys crd-tsk-d1 and crd-tsk-d2
 * ^experimental = false
 * ^extension[$fmm].valueInteger = 1
 * status MS
-* status = #draft (exactly)
+  * ^comment = "A future version of this guide will restrict the status to 'requested'."
 * intent MS
 * intent = #order (exactly)
 * code = $task-code#fulfill
 * focus 1.. MS
-* focus only Reference(CRDServiceRequest)
+* focus only Reference(CRDCommunicationRequest or CRDDeviceRequest or CRDMedicationRequest or CRDNutritionOrder or CRDServiceRequest or CRDVisionPrescription)
 * for 1.. MS
 * for only Reference(CRDPatient)
 * owner MS
@@ -30,3 +30,8 @@ Invariant: crd-tsk-d1
 Description: "Must have at least one of owner and location"
 Severity: #error
 Expression: "owner.exists() or location.exists()"
+
+Invariant: crd-tsk-d2
+Description: "Status must be 'draft' or 'requested'"
+Severity: #error
+Expression: "status = 'draft' or status = 'requested'"
