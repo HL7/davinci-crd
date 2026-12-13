@@ -237,7 +237,7 @@
                 "id": "1",
                 "basedOn": [
                   {
-                    "reference": "MedicationRequest/2222"
+                    "reference": "http://example.org/fhir/MedicationRequest/2222"
                   }
                 ],
                 "status": "ready",
