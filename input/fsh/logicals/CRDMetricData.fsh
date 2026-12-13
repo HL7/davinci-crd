@@ -56,9 +56,9 @@ Description: "A logical model describing the information that should be captured
       * covered       from CRDCoveredInfo              (required)
       * paNeeded      0..1 code            "auth-needed | no-auth | satisfied +" "Indicates whether prior authorization is necessary or not, as well as considerations about applying for prior authorization."
       * paNeeded      from CRDCoveragePaDetail         (required)
-      * docNeeded     0..1 code            "no-doc | clinical | admin | both +"  "Indicates whether additional information is necessary (for prior auth, claims submission, or some other purpose)."
+      * docNeeded     0..* code            "clinical | admin | patient | conditional | indeterminate" "Indicates whether additional information is necessary (for prior auth, claims submission, or some other purpose)."
       * docNeeded     from CRDAdditionalDoc            (required)
-      * infoNeeded    0..1 code            "performer | location | timeframe"    "Indicates what additional information is necessary to determine authorization/coverage - which might be available on a later hook invocation."
+      * infoNeeded    0..* code            "performer | location | timeframe | contract-window | detail-code | OTH" "Indicates what additional information is necessary to determine authorization/coverage - which might be available on a later hook invocation."
       * infoNeeded    from CRDInformationNeeded        (required)
       * questionnaire 0..* BackboneElement "Questionnaire(s) returned"           "Information about the Questionnaire(s) returned to gather additional information (e.g. through DTR)."
         * ^requirements = "Allows linking metadata about forms identified 'to be filled out' in CRD with what is actually completed in DTR, and eventually submitted in CDex, PAS or claims"
