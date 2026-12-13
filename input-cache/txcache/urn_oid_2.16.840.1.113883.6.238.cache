@@ -1,0 +1,148 @@
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "code" : "2028-9",
+  "display" : "Asian"
+}, "url": "http://hl7.org/fhir/us/core/ValueSet/omb-race-category", "version": "7.0.0", "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-race|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Asian",
+  "code" : "2028-9",
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "version" : "3.1.1",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n8ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Analysing http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0 for validation purposes\n8ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Parameters: disp-lang=en, generate-narrative, default-to-latest\n8ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/731000124108, override:http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877#20251123\n8ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Prepare include[0]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836)\"\n8ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025 for validation purposes\n8ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: Prepare include[0]: \"(urn:oid:2.16.840.1.113883.6.238)(1002-5,2028-9,2054-5,2076-8,2106-3,2131-1)\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n10ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Prepare include[1]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102)\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028 for validation purposes\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: Prepare include[0]: \"(http://terminology.hl7.org/CodeSystem/v3-NullFlavor)(ASKU,UNK)\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: CodeSystem found: \"http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0\"\n10ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Validate \"[urn:oid:2.16.840.1.113883.6.238#2028-9 (\"Asian\")]\"\n10ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Check \"urn:oid:2.16.840.1.113883.6.238#2028-9\"\n10ms http://hl7.org/fhir/us/core/ValueSet/omb-race-category|7.0.0: Check included value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: Check \"urn:oid:2.16.840.1.113883.6.238#2028-9\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: CodeSystem found: urn:oid:2.16.840.1.113883.6.238|3.1.1 for urn:oid:2.16.840.1.113883.6.238\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: check code in (urn:oid:2.16.840.1.113883.6.238)(1002-5,2028-9,2054-5,2076-8,2106-3,2131-1) at Coding\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836|20121025: Code \"2028-9\" found in urn:oid:2.16.840.1.113883.6.238|3.1.1",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "code" : "2036-2",
+  "display" : "Filipino"
+}, "url": "http://hl7.org/fhir/us/core/ValueSet/detailed-race", "version": "7.0.0", "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-race|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Filipino",
+  "code" : "2036-2",
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "version" : "1.2",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n6ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Analysing http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0 for validation purposes\n6ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Parameters: disp-lang=en, generate-narrative, default-to-latest\n6ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/731000124108, override:http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877#20251123\n6ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Prepare include[0]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914)\"\n6ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522 for validation purposes\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: Prepare include[0]: \"(urn:oid:2.16.840.1.113883.6.238)(conceptdescendent-of1000-9)\"\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|1.2\"\n7ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Prepare include[1]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103)\"\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113 for validation purposes\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: Prepare include[0]: \"(http://terminology.hl7.org/CodeSystem/v3-NullFlavor)(ASKU,OTH,UNK)\"\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: CodeSystem found: \"http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0\"\n7ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Prepare exclude[0]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3)\"\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213 for validation purposes\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: Prepare include[0]: \"(urn:oid:2.16.840.1.113883.6.238)(1002-5,2028-9,2054-5,2076-8,2106-3)\"\n7ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n7ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Validate \"[urn:oid:2.16.840.1.113883.6.238#2036-2 (\"Filipino\")]\"\n8ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Check \"urn:oid:2.16.840.1.113883.6.238#2036-2\"\n8ms http://hl7.org/fhir/us/core/ValueSet/detailed-race|7.0.0: Check included value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914\n8ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: Check \"urn:oid:2.16.840.1.113883.6.238#2036-2\"\n8ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: CodeSystem found: urn:oid:2.16.840.1.113883.6.238|1.2 for urn:oid:2.16.840.1.113883.6.238|1.2\n8ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: check code in (urn:oid:2.16.840.1.113883.6.238)(conceptdescendent-of1000-9) at Coding\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.1.11.14914|20190522: Filter concept descendent-of 1000-9: Code \"2036-2\" found in urn:oid:2.16.840.1.113883.6.238|1.2\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: Check \"urn:oid:2.16.840.1.113883.6.238#2036-2\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: CodeSystem found: urn:oid:2.16.840.1.113883.6.238|3.1.1 for urn:oid:2.16.840.1.113883.6.238\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.2074.1.1.3|20160213: check code in (urn:oid:2.16.840.1.113883.6.238)(1002-5,2028-9,2054-5,2076-8,2106-3) at Coding",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "code" : "2135-2",
+  "display" : "Hispanic or Latino"
+}, "url": "http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category", "version": "7.0.0", "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Hispanic or Latino",
+  "code" : "2135-2",
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "version" : "3.1.1",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n2ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Analysing http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0 for validation purposes\n2ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Parameters: disp-lang=en, generate-narrative, default-to-latest\n2ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/731000124108, override:http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877#20251123\n2ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Prepare include[0]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837)\"\n2ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025 for validation purposes\n2ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: Prepare include[0]: \"(urn:oid:2.16.840.1.113883.6.238)(2135-2,2186-5)\"\n2ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n2ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Prepare include[1]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102)\"\n2ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028 for validation purposes\n2ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: Prepare include[0]: \"(http://terminology.hl7.org/CodeSystem/v3-NullFlavor)(ASKU,UNK)\"\n3ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.102|20211028: CodeSystem found: \"http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0\"\n3ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Validate \"[urn:oid:2.16.840.1.113883.6.238#2135-2 (\"Hispanic or Latino\")]\"\n3ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Check \"urn:oid:2.16.840.1.113883.6.238#2135-2\"\n3ms http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category|7.0.0: Check included value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837\n3ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: Check \"urn:oid:2.16.840.1.113883.6.238#2135-2\"\n3ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: CodeSystem found: urn:oid:2.16.840.1.113883.6.238|3.1.1 for urn:oid:2.16.840.1.113883.6.238\n3ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: check code in (urn:oid:2.16.840.1.113883.6.238)(2135-2,2186-5) at Coding\n3ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837|20121025: Code \"2135-2\" found in urn:oid:2.16.840.1.113883.6.238|3.1.1",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "code" : "2148-5",
+  "display" : "Mexican"
+}, "url": "http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity", "version": "7.0.0", "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Mexican",
+  "code" : "2148-5",
+  "system" : "urn:oid:2.16.840.1.113883.6.238",
+  "version" : "3.1.1",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n4ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Analysing http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0 for validation purposes\n4ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Parameters: disp-lang=en, generate-narrative, default-to-latest\n4ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/731000124108, override:http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877#20251123\n5ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Prepare include[0]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877)\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123 for validation purposes\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Prepare include[0]: \"(urn:oid:2.16.840.1.113883.6.238)(conceptdescendent-of2133-7)\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Prepare exclude[0]: \"(urn:oid:2.16.840.1.113883.6.238)(concept=2135-2)\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n9ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Prepare exclude[1]: \"(urn:oid:2.16.840.1.113883.6.238)(concept=2186-5)\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: CodeSystem found: \"urn:oid:2.16.840.1.113883.6.238|3.1.1\"\n10ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Prepare include[1]: \"(^http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103)\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: Analysing http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113 for validation purposes\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: Prepare include[0]: \"(http://terminology.hl7.org/CodeSystem/v3-NullFlavor)(ASKU,OTH,UNK)\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.103|20211113: CodeSystem found: \"http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0\"\n10ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Validate \"[urn:oid:2.16.840.1.113883.6.238#2148-5 (\"Mexican\")]\"\n10ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Check \"urn:oid:2.16.840.1.113883.6.238#2148-5\"\n10ms http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0: Check included value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Check \"urn:oid:2.16.840.1.113883.6.238#2148-5\"\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: CodeSystem found: urn:oid:2.16.840.1.113883.6.238|3.1.1 for urn:oid:2.16.840.1.113883.6.238\n10ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: check code in (urn:oid:2.16.840.1.113883.6.238)(conceptdescendent-of2133-7) at Coding\n11ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Filter concept descendent-of 2133-7: Code \"2148-5\" found in urn:oid:2.16.840.1.113883.6.238|3.1.1\n11ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: check code not in (urn:oid:2.16.840.1.113883.6.238)(concept=2135-2) at Coding\n11ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Filter concept = 2135-2: Code \"2148-5\" not found in urn:oid:2.16.840.1.113883.6.238|3.1.1\n11ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: check code not in (urn:oid:2.16.840.1.113883.6.238)(concept=2186-5) at Coding\n11ms http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123: Filter concept = 2186-5: Code \"2148-5\" not found in urn:oid:2.16.840.1.113883.6.238|3.1.1",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "MSG_RETIRED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://tx.fhir.org/r4"
+    }],
+    "severity" : "information",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "status-check"
+      }],
+      "text" : "Reference to retired ValueSet http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+    }
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------

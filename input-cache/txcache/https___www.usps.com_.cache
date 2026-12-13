@@ -1,30 +1,158 @@
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "https://www.usps.com/"
-    }]
-  }
+{"code" : {
+  "system" : "https://www.usps.com/",
+  "code" : "MA"
+}, "valueSet" :null, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-jurisdiction|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Massachusetts",
+  "code" : "MA",
+  "system" : "https://www.usps.com/",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms https://www.usps.com//vs: Validate \"[https://www.usps.com/#MA (\"undefined\")]\"\n1ms https://www.usps.com//vs: Check \"https://www.usps.com/#MA\"\n1ms https://www.usps.com//vs: CodeSystem found: https://www.usps.com/|null for https://www.usps.com/\n1ms https://www.usps.com//vs: check code in (https://www.usps.com/) at Coding\n1ms https://www.usps.com//vs: Code \"MA\" found in https://www.usps.com/|null",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "https://www.usps.com/",
+  "code" : "MA"
+}, "url": "http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0", "version": "7.0.0", "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[http://hl7.org/fhir/us/core/StructureDefinition/us-core-jurisdiction|7.0.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Massachusetts",
+  "code" : "MA",
+  "system" : "https://www.usps.com/",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Analysing http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0 for validation purposes\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Parameters: disp-lang=en, generate-narrative, default-to-latest\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/731000124108, override:http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877#20251123\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Prepare include[0]: \"(https://www.usps.com/)\"\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: CodeSystem found: \"https://www.usps.com/|null\"\n1ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Validate \"[https://www.usps.com/#MA (\"undefined\")]\"\n2ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Check \"https://www.usps.com/#MA\"\n2ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: CodeSystem found: https://www.usps.com/|null for https://www.usps.com/\n2ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: check code in (https://www.usps.com/) at Coding\n2ms http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state--0|7.0.0: Code \"MA\" found in https://www.usps.com/|null",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "https://www.usps.com/",
+  "code" : "MA"
+}, "valueSet" :null, "langs":"en", "useServer":"true", "useClient":"false", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Massachusetts",
+  "code" : "MA",
+  "system" : "https://www.usps.com/",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms https://www.usps.com//vs: Validate \"[https://www.usps.com/#MA (\"undefined\")]\"\n1ms https://www.usps.com//vs: Check \"https://www.usps.com/#MA\"\n1ms https://www.usps.com//vs: CodeSystem found: https://www.usps.com/|null for https://www.usps.com/\n1ms https://www.usps.com//vs: check code in (https://www.usps.com/) at Coding\n1ms https://www.usps.com//vs: Code \"MA\" found in https://www.usps.com/|null",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"hierarchical" : false, "url": "http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state", "version": "7.0.0", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.16.840.1.113883.4.642.3.40"
+  }],
+  "version" : "7.0.0",
+  "name" : "UspsTwoLetterAlphabeticCodes",
+  "title" : "USPS Two Letter Alphabetic Codes",
   "status" : "active",
+  "experimental" : false,
+  "date" : "2022-09-29",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "US"
+    }]
+  }],
   "expansion" : {
-    "identifier" : "urn:uuid:5bfcdd12-ba30-4685-9aa4-2c0f8d067bc9",
-    "timestamp" : "2026-03-26T20:25:43.843Z",
+    "identifier" : "urn:uuid:bf12e635-0ed7-4b6a-b7fa-8d50f46a4fa7",
+    "timestamp" : "2026-12-11T06:10:38.937Z",
     "total" : 62,
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
       "valueBoolean" : true
-    },
-    {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
     },
     {
       "name" : "offset",

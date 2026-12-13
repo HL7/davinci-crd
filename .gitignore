@@ -4,3 +4,4 @@ temp
 template
 /FHIR-us-davinci-crd.xml
 /Requirements-fromNarrative.json
+/_genonce.bat

@@ -9,6 +9,10 @@
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -17,17 +21,16 @@ v: {
   "display" : "Enteral feeding",
   "code" : "229912004",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#229912004 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#229912004\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"229912004\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#229912004 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#229912004\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"229912004\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
 
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -44,24 +47,63 @@ v: {
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/d520fc4b-c343-47eb-b659-fb848e35fe76-137-inc-2",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:cbd80f72-2392-4bfc-ab02-1354041ce750",
-    "timestamp" : "2026-03-24T08:10:49.614Z",
+    "identifier" : "urn:uuid:34c3a7bc-a0fb-4e7c-8721-2a6897885a91",
+    "timestamp" : "2026-12-11T06:07:19.407Z",
     "total" : 3,
     "offset" : 0,
     "parameter" : [{
-      "name" : "excludeNested",
-      "valueBoolean" : false
+      "name" : "displayLanguage",
+      "valueCode" : "en"
     },
     {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
+      "name" : "excludeNested",
+      "valueBoolean" : true
     },
     {
       "name" : "offset",
@@ -73,7 +115,7 @@ e: {
     },
     {
       "name" : "used-codesystem",
-      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901"
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901"
     },
     {
       "name" : "system-version",
@@ -82,7 +124,7 @@ e: {
     "contains" : [{
       "system" : "http://snomed.info/sct",
       "code" : "35011000087100",
-      "display" : "Mixed milk feeding"
+      "display" : "Mixed breast milk and bottle feeding"
     },
     {
       "system" : "http://snomed.info/sct",
@@ -109,18 +151,21 @@ e: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Edible substance (substance)",
+  "display" : "Edible substance",
   "code" : "762766007",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#762766007 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#762766007\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"762766007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#762766007 (\"undefined\")]\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#762766007\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"762766007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -137,18 +182,21 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Infant formula (product)",
+  "display" : "Infant formula",
   "code" : "412413001",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#412413001 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#412413001\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"412413001\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#412413001 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#412413001\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"412413001\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -165,18 +213,21 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Enteral+supplement feeds",
+  "display" : "Enteral and supplement feeds",
   "code" : "346415002",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#346415002 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#346415002\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"346415002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#346415002 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#346415002\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"346415002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -193,25 +244,28 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Potable water (substance)",
+  "display" : "Potable water",
   "code" : "890302005",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#890302005 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#890302005\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"890302005\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#890302005 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#890302005\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"890302005\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
 
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -225,24 +279,63 @@ v: {
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/d520fc4b-c343-47eb-b659-fb848e35fe76-131-inc-5",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:26f01a93-07c3-4c89-b234-31fbffc2300e",
-    "timestamp" : "2026-03-24T08:10:51.172Z",
+    "identifier" : "urn:uuid:4a56cba4-7863-43db-8b1f-c1a025877402",
+    "timestamp" : "2026-12-11T06:07:19.818Z",
     "total" : 2,
     "offset" : 0,
     "parameter" : [{
-      "name" : "excludeNested",
-      "valueBoolean" : false
+      "name" : "displayLanguage",
+      "valueCode" : "en"
     },
     {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
+      "name" : "excludeNested",
+      "valueBoolean" : true
     },
     {
       "name" : "offset",
@@ -254,7 +347,7 @@ e: {
     },
     {
       "name" : "used-codesystem",
-      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901"
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901"
     },
     {
       "name" : "system-version",
@@ -285,25 +378,28 @@ e: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Foods",
+  "display" : "Food",
   "code" : "255620007",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#255620007 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#255620007\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"255620007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#255620007 (\"undefined\")]\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#255620007\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"255620007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
 
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -323,24 +419,63 @@ v: {
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/d520fc4b-c343-47eb-b659-fb848e35fe76-140-inc-0",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:0c740ad5-fb3d-4d46-baf1-3ac42059de63",
-    "timestamp" : "2026-03-24T08:10:51.867Z",
+    "identifier" : "urn:uuid:09116bd6-51bd-4674-b8b4-7b935baabbee",
+    "timestamp" : "2026-12-11T06:07:20.107Z",
     "total" : 3,
     "offset" : 0,
     "parameter" : [{
-      "name" : "excludeNested",
-      "valueBoolean" : false
+      "name" : "displayLanguage",
+      "valueCode" : "en"
     },
     {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
+      "name" : "excludeNested",
+      "valueBoolean" : true
     },
     {
       "name" : "offset",
@@ -352,7 +487,7 @@ e: {
     },
     {
       "name" : "used-codesystem",
-      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901"
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901"
     },
     {
       "name" : "system-version",
@@ -361,7 +496,15 @@ e: {
     "contains" : [{
       "system" : "http://snomed.info/sct",
       "code" : "33463005",
-      "display" : "Fluid"
+      "display" : "Fluid",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000549004"
+        },
+        "value" : "Liquid substance"
+      }]
     },
     {
       "system" : "http://snomed.info/sct",
@@ -378,7 +521,7 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
+{"hierarchical" : false, "language": "en", "valueSet" :{
   "resourceType" : "ValueSet",
   "compose" : {
     "inactive" : false,
@@ -440,24 +583,63 @@ e: {
       }]
     }]
   }
+}, "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "en"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
 }}####
 e: {
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/d520fc4b-c343-47eb-b659-fb848e35fe76-140-inc-2",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:da176383-ae75-4afd-89d1-5760e9c21327",
-    "timestamp" : "2026-03-24T08:10:52.175Z",
+    "identifier" : "urn:uuid:b5df1ef4-09d8-4b68-bc12-6d5b8da9553b",
+    "timestamp" : "2026-12-11T06:07:20.186Z",
     "total" : 18,
     "offset" : 0,
     "parameter" : [{
-      "name" : "excludeNested",
-      "valueBoolean" : false
+      "name" : "displayLanguage",
+      "valueCode" : "en"
     },
     {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
+      "name" : "excludeNested",
+      "valueBoolean" : true
     },
     {
       "name" : "offset",
@@ -469,7 +651,7 @@ e: {
     },
     {
       "name" : "used-codesystem",
-      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901"
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901"
     },
     {
       "name" : "system-version",
@@ -580,6 +762,10 @@ e: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -588,10 +774,9 @@ v: {
   "display" : "Person",
   "code" : "125676002",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#125676002 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#125676002\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"125676002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#125676002 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#125676002\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"125676002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -608,6 +793,10 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -616,10 +805,9 @@ v: {
   "display" : "Healthcare professional",
   "code" : "223366009",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#223366009 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#223366009\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"223366009\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#223366009 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#223366009\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"223366009\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -636,21 +824,24 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
 }}####
 v: {
-  "display" : "Healthcare related organisation (qualifier value)",
+  "display" : "Healthcare related organization",
   "code" : "394730007",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "severity" : "warning",
   "error" : "The concept '394730007' has a status of inactive and its use should be reviewed",
   "server" : "https://tx.fhir.org/r4",
   "inactive" : true,
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#394730007 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#394730007\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"394730007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#394730007 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#394730007\"\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"394730007\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -687,6 +878,10 @@ v: {
     "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
   },
   {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "en"
   }]
@@ -695,10 +890,40 @@ v: {
   "display" : "Procedure",
   "code" : "71388002",
   "system" : "http://snomed.info/sct",
-  "version" : "http://snomed.info/sct/731000124108/version/20250901",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
   "server" : "https://tx.fhir.org/r4",
-  "diagnostics" : "0ms tx-op\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Validate \"[http://snomed.info/sct#71388002 (\"undefined\")]\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Check \"http://snomed.info/sct#71388002\"\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: check code in (http://snomed.info/sct) at Coding\n0ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20250901: Code \"71388002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20250901",
-  "unknown-systems" : "",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#71388002 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#71388002\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"71388002\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://snomed.info/sct",
+  "code" : "49062001"
+}, "valueSet" :null, "langs":"", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/731000124108"
+  },
+  {
+    "name" : "force-valueset-version",
+    "valueCanonical" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20251123"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "Device",
+  "code" : "49062001",
+  "system" : "http://snomed.info/sct",
+  "version" : "http://snomed.info/sct/731000124108/version/20260901",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Validate \"[http://snomed.info/sct#49062001 (\"undefined\")]\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Check \"http://snomed.info/sct#49062001\"\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: CodeSystem found: http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901 for http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901\n1ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: check code in (http://snomed.info/sct) at Coding\n2ms http://snomed.info/sct/vs|http://snomed.info/sct/731000124108/version/20260901: Code \"49062001\" found in http://snomed.info/sct|http://snomed.info/sct/731000124108/version/20260901",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }

@@ -17,10 +17,5 @@ Usage: #example
 * length = 140 'min' "min"
 * reasonCode = $sct#34068001 "Heart valve replacement"
 * hospitalization
-  * preAdmissionIdentifier
-    * use = #official
-    * system = "http://example.org/zorgportal/identifiers/pre-admissions"
-    * value = "93042"
-  * admitSource = $sct#305956004 "Referral by physician"
-  * dischargeDisposition = $sct#306689006 "Discharge to home"
+  * dischargeDisposition = $nubc-PatDischargeStatus#01 "Discharged to home or self-care (routine discharge)"
 * serviceProvider = Reference(Organization/example) "University Medical Center"
