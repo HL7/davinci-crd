@@ -58,7 +58,7 @@ Extensions will be enabled in two places:
 
 *  Each configuration option **SHALL** include four mandatory elements:
     *  A `code` that will be used when setting configuration during hook invocation, and has an ([extensible](http://www.hl7.org/fhir/terminologies.html#extensible)) binding to the [CRD Response Types](ValueSet-cardType.html) ValueSet.
-    *  A data `type` for the parameter.  At present, allowed values are "boolean" and "integer". (NOTE: These are the JSON data types and not the FHIR data types.)
+    *  A data `type` for the parameter.  At present, allowed values are "boolean" and "integer". (NOTE: These are the JSON data types and not the FHIR data types, i.e. only simple values may be provided, no 'id' or 'extension' elements.)
     *  A display `name` for the configuration option to appear in the client's user interface when performing configuration.
     *  A `description` providing a 1-2 sentence description of the effect of the configuration option.
 *  A `default` value **SHALL** also be provided to show users what to expect when an override is not specified.
@@ -92,7 +92,7 @@ Notes:
 *  §dev-10^crd-server^exchange:CRD servers providing more than one type of coverage requirement information/guidance **SHOULD** expose configuration options allowing clients to dynamically control what information is returned by the service.§
 
 #### Hook configuration extension
-<p class="modified-content" markdown="1">An extension called [davinci-crd.configuration](StructureDefinition-CDSHookServiceRequestExtensionRequestConfig.html) will define a second configuration object that will contain an array of codes and values corresponding to the configuration options configured within the CRD Client.</p>
+<p class="modified-content" markdown="1">An extension called [davinci-crd.configuration](StructureDefinition-CDSHookServiceRequestExtensionRequestConfig.html) will define a second configuration object that will contain a set of properties and values corresponding to the configuration options configured within the CRD Client.</p>
 
 For example, the hook [HTTP Request]({{site.data.fhir.ver.cdshooks}}/index.html#http-request_1) would look like this:
 
