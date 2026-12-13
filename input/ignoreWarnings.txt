@@ -54,12 +54,6 @@ ERROR: Patient/example: Patient.extension[0].extension[0].value.ofType(Coding): 
 ERROR: Patient/example: Patient.extension[1].extension[1].value.ofType(Coding): The Coding provided (urn:oid:2.16.840.1.113883.6.238#2148-5) is not in the value set 'Detailed ethnicity' (http://hl7.org/fhir/us/core/ValueSet/detailed-ethnicity|7.0.0), and a code is required from this value set.  (error message = Error from https://tx.fhir.org/r4: Error: The value set http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.877|20190518 can't be processed: ValueSet.compose.exclude[0].filter[0] has a modifier extension that isn't understood (vsacOpModifier))
 
 
-
-
-A definition for CodeSystem 'http://www.nlm.nih.gov/research/umls/rxnorm' version '05062024' could not be found, so the code cannot be validated. Valid versions: 11022026
-
-
-
 # 01. While technically invalid, US Core has approved this as a patch https://jira.hl7.org/browse/FHIR-39382
 ERROR: StructureDefinition/profile-organization: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization|3.1.1' because: The max value of '*' on the path Organization.identifier:NPI does not comply with the value '1' from the claimed profile and The max value of '*' on the path Organization.identifier:CLIA does not comply with the value '1' from the claimed profile
 ERROR: StructureDefinition/profile-practitioner: StructureDefinition: This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner|3.1.1' because: The max value of '*' on the path Practitioner.identifier:NPI does not comply with the value '1' from the claimed profile
@@ -185,25 +179,25 @@ INFORMATION: Practitioner/full: Practitioner.identifier[0]: This element does no
 INFORMATION: ServiceRequest/example: ServiceRequest.reasonCode[0].coding[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-crd/StructureDefinition/profile-servicerequest|2.2.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 
 
-# 24. All terminology with the exception of two value sets has been moved into THO.  Those have THO proposals - one approved (https://jira.hl7.org/browse/UP-668), one not (https://jira.hl7.org/browse/UP-782).  The not-yet approved one is for internal IG use, not implementer use.
+# 23. All terminology with the exception of two value sets has been moved into THO.  Those have THO proposals - one approved (https://jira.hl7.org/browse/UP-668), one not (https://jira.hl7.org/browse/UP-782).  The not-yet approved one is for internal IG use, not implementer use.
 INFORMATION: CodeSystem/temp: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
-# 25. It's ok that these sets of codes isn't enumerated
+# 24. It's ok that these sets of codes isn't enumerated
 WARNING: ValueSet.where(id = 'NUBCTypeOfBill'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/TypeOfBill' could not be found, so the value set cannot be expanded
 
-# 26. The 3.0.0-ballot is newer than 2.0.0
+# 25. The 3.0.0-ballot is newer than 2.0.0
 WARNING: ImplementationGuide/hl7.fhir.us.davinci-crd: ImplementationGuide.dependsOn[10]: The ImplementationGuide uses package hl7.fhir.uv.cds-hooks#3.0.0-ballot released on 2025-12-15, but the most recent appropriate version is 2.0.1. This reference is getting old and the more recent version should be considered
 
-# 27. This release didn't have any associated tracker items
+# 26. This release didn't have any associated tracker items
 WARNING: DA VINCI: The Change Log page (changes.html) does not include any Jira tracker items links for the section with title Release 2.2.1
 
-# 28. This is an invalid URL (https instead of http) inherited from US Core.  We don't expect the tx server to recognize it.
+# 27. This is an invalid URL (https instead of http) inherited from US Core.  We don't expect the tx server to recognize it.
 %A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded
 
-# 29. **[New Issue] - This code can't be mapped to UCUM and doesn't need to be
+# 28. **[New Issue] - This code can't be mapped to UCUM and doesn't need to be
 The Coding provided (http://terminology.hl7.org/CodeSystem/v3-orderableDrugForm#TAB) is not in the value set 'Common UCUM units' (http://hl7.org/fhir/ValueSet/ucum-common|4.0.1), and a code is recommended to come from this value set.  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/v3-orderableDrugForm#TAB' is not in the value set 'http://hl7.org/fhir/ValueSet/ucum-common|4.0.1')
 
-# 30. **[New Issue] - This is an invalid code system URL for HCPCS inherited from US Core.  We include it still for backwards-compatibility
+# 29. **[New Issue] - This is an invalid code system URL for HCPCS inherited from US Core.  We include it still for backwards-compatibility
 WARNING: ValueSet.where(id = 'orderDetail'): Unable to expand included value set 'http://hl7.org/fhir/us/davinci-crd/ValueSet/deviceRequest': Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded (and Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' could not be found, so the value set cannot be expanded)
 
 # 31. **[New Issue] - Needed to avoid a vsacOpModifier error on detailed-ethnicity in Patient
