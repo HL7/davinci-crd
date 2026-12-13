@@ -9,7 +9,7 @@ Description: "This profile specifies constraints on the CommunicationRequest res
 * contained MS
   * ^comment = "Any references found in this resource, with the exception of 'Patient' could potentially be resource-specific and thus transmitted as contained resources."
 * identifier MS
-* basedOn 1..1 MS
+* basedOn MS
 * replaces only Reference(CRDCommunicationRequest)
   * ^comment = "potentially relevant for CRD in some situations."
 * status MS
