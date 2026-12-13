@@ -182,9 +182,9 @@ Description: "Captures assertions from a payer about the coverage rules for a se
 * url only uri
 
 Invariant: crd-ci-q1
-Description: "Questionnaire is only allowed when doc-needed exists"
+Description: "Questionnaire is only allowed when doc-needed exists with a value other than 'indeterminate'"
 Severity: #error
-Expression: "extension.where(url='questionnaire').exists() implies extension.where(url = 'doc-needed').exists()"
+Expression: "extension.where(url='questionnaire').exists() implies extension.where(url='doc-needed' and value != 'indeterminate').exists()"
 
 Invariant: crd-ci-q2
 Description: "If covered is set to 'not-covered', then 'pa-needed' must not exist."
