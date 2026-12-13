@@ -139,7 +139,7 @@
         <code value="http://hl7.org/fhir/tools/StructureDefinition/CDSHooksElement"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse-formCompletion">
           <extension url="http://hl7.org/fhir/StructureDefinition/elementdefinition-profile-element">
-            <valueString value="CDSHooksResponse.cards.suggestions.actions"/>
+            <valueString value="CDSHooksResponse.systemActions"/>
           </extension>
         </profile>
       </type>
@@ -151,7 +151,7 @@
         <code value="http://hl7.org/fhir/tools/StructureDefinition/CDSHooksElement"/>
         <profile value="http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CRDHooksResponse-adjustCoverage">
           <extension url="http://hl7.org/fhir/StructureDefinition/elementdefinition-profile-element">
-            <valueString value="CDSHooksResponse.cards.suggestions.actions"/>
+            <valueString value="CDSHooksResponse.systemActions"/>
           </extension>
         </profile>
       </type>
