@@ -8,13 +8,6 @@
   "experimental": false,
   "description": "An extension for the CDS Hooks 'services' object that indicates configuration options supported by the CDS server",
   "fhirVersion": "4.0.1",
-  "mapping": [
-    {
-      "identity": "rim",
-      "uri": "http://hl7.org/v3",
-      "name": "RIM Mapping"
-    }
-  ],
   "kind": "logical",
   "abstract": false,
   "type": "http://hl7.org/fhir/us/davinci-crd/StructureDefinition/CDSHookServicesExtensionConfiguration",
