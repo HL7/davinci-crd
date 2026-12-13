@@ -108,7 +108,7 @@
         ],
         "path": "CDSHookServicesExtensionConfiguration.default",
         "short": "Shows users what to expect when an override is not specified",
-        "definition": "A default value SHOULD also be provided to show users what to expect when an override is not specified",
+        "definition": "A default value SHALL also be provided to show users what to expect when an override is not specified",
         "min": 1,
         "max": "1",
         "type": [
