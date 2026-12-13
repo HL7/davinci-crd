@@ -14,7 +14,7 @@ Description: "This profile specifies constraints on the Task resource to support
 * intent MS
 * intent = #order
 * focus 0..0
-  * ^requirements = "Questionnaire tasks resulting from decision support are never orders, merely to-dos"
+  * ^requirements = "While nominally 'orders' in that they are requesting action, they are merely 'to dos', not clinical orders"
 * for 1.. MS
 * for only Reference(CRDPatient)
 * encounter MS
