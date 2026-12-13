@@ -51,7 +51,7 @@ RuleSet: CommonClient
     * insert CSinteraction(#MAY, #update, [[Allows annotating the device request in response to a card.  (CRD Clients **SHALL** support update requests received via supported system actions, but it is acceptable if clients opt to perform such updates via a mechanism other than their FHIR API.)]])
   * insert CSresourceCRD(#Encounter, profile-encounter)
     * insert CSinteraction(#MAY, #update, [[Allows annotating the encounter in response to a card.  (CRD Clients **SHALL** support update requests received via supported system actions, but it is acceptable if clients opt to perform such updates via a mechanism other than their FHIR API.]])
-    * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of the encounter for a nutrition order (including referenced location) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
+    * insert CSinteraction(#SHOULD, #search-type, [[Allows retrieval of the encounter for a request (including referenced location) if not retrieved as part of pre-fetch.  (Support is mandatory if not supported as part of pre-fetch.)]])
     * resource[=].versioning = #versioned-update
   * insert CSresourceCRD(#MedicationRequest, profile-medicationrequest)
     * resource[=].versioning = #versioned-update
