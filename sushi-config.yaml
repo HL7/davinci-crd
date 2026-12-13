@@ -60,7 +60,7 @@ dependencies:
     version: 7.1.0
     uri: http://terminology.hl7.org/ImplementationGuide/hl7.terminology
     reason: |
-      LOCKED version of HL7 terminology to align with 2.1.1 publicaiton
+      LOCKED version of HL7 terminology to align with 2.1.1 publication
   hl7.fhir.uv.xver-r5.r4:
     id: xver
     version: 0.1.0
