@@ -33,7 +33,7 @@ The table below defines a set of measures with a short name, purpose, conformanc
       <td>Both</td>
       <td>
         <i>For volume:</i><br/>
-          <code>CRDMetricData.request.exists(response.coverageInfo).count()</code><br/>
+          <code>CRDMetricData.request.where(response.coverageInfo).count()</code><br/>
         <i>For percent:</i><br/>
           Divide volume above by <code>CRDMetricData.where(httpResponse=200).request.count()</code> and express as percentage
       </td>
@@ -46,7 +46,7 @@ The table below defines a set of measures with a short name, purpose, conformanc
       <td>
         <i>For volume:</i><br/>
           Iterate where $ResponseType is one of covered, not-covered, conditional
-          <code>CRDMetricData.request.exists(response.coverageInfo.where(covered=$ResponseType)).count()</code><br/>
+          <code>CRDMetricData.request.where(response.coverageInfo.where(covered=$ResponseType)).count()</code><br/>
         <i>For percent:</i><br/>
           Divide volume above by <code>CRDMetricData.where(httpResponse=200).request.count()</code> and express as percentage
       </td>
@@ -58,9 +58,9 @@ The table below defines a set of measures with a short name, purpose, conformanc
       <td>Both</td>
       <td>
         <i>For volume:</i><br/>
-          <code>CRDMetricData.request.exists(response.coverageInfo.where(paNeeded = "auth-needed" and questionnaire.exists())).count()</code><br/>
+          <code>CRDMetricData.request.where(response.coverageInfo.where(paNeeded = "auth-needed" and questionnaire.exists())).count()</code><br/>
         <i>For percent:</i><br/>
-          divide volume above by <code>CRDMetricData.request.exists(response.coverageInfo.where(paNeeded = 'auth-needed')).count()</code> and express as percentage
+          divide volume above by <code>CRDMetricData.request.where(response.coverageInfo.where(paNeeded = 'auth-needed')).count()</code> and express as percentage
       </td>
     </tr>
     <tr>
@@ -72,7 +72,7 @@ The table below defines a set of measures with a short name, purpose, conformanc
         <i>For volume:</i><br/>
           <code>CRDMetricData.request.where(response.coverageInfo.where((docNeeded='clinical' or docNeeded='admin' or docNeeded='both') and questionnaire.exists())).count()</code><br/>
         <i>For percent:</i><br/>
-          divide volume above by <code>CRDMetricData.request.exists(response.coverageInfo.where(docNeeded='clinical' or docNeeded='admin' or docNeeded='both')).count()</code> and express as percentage
+          divide volume above by <code>CRDMetricData.request.where(response.coverageInfo.where(docNeeded='clinical' or docNeeded='admin' or docNeeded='both')).count()</code> and express as percentage
       </td>
     </tr>
     <tr>
