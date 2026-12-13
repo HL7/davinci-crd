@@ -194,7 +194,7 @@ Expression: "extension.where(url = 'covered' and value = 'not-covered').exists()
 Invariant: crd-ci-q3
 Description: "'info-needed' SHALL exist if and only if at least one of 'covered', 'pa-needed', or 'doc-needed' is set to 'conditional'."
 Severity: #error
-Expression: "extension.where((url = 'covered' or url = 'pa-needed' or url = 'doc-needed') and value = 'conditional').count() >= 1 implies extension.where(url = 'info-needed').exists()"
+Expression: "extension.where((url='covered' or url='pa-needed' or url='doc-needed') and value='conditional').exists() = extension.where(url='info-needed').exists()"
 
 Invariant: crd-ci-q4
 Description: "If 'pa-needed' is 'satisfied', 'noauth', or 'not-covered', then 'Doc-purpose' cannot be 'withpa'."
