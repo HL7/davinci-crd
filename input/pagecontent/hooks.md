@@ -108,6 +108,10 @@ While this hook supports userIds of Patient and RelatedPerson, for CRD purposes 
     <td/>
     <td><a href="{{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-practitionerrole.html">hrex-practitionerrole</a></td>
   </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-relatedperson.html">US Core relatedperson</a></td>
+  </tr>
 </table>
 
 Notes: 
@@ -147,6 +151,10 @@ Note that Practitioner and PractitionerRole include both licensed healthcare pro
   <tr>
     <td/>
     <td><a href="{{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-practitionerrole.html">hrex-practitionerrole</a></td>
+  </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-relatedperson.html">US Core relatedperson</a></td>
   </tr>
 </table>
 
@@ -188,6 +196,10 @@ Potentially relevant CRD advice related to this hook might include:
   <tr>
     <td/>
     <td><a href="{{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-practitionerrole.html">hrex-practitionerrole</a></td>
+  </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-relatedperson.html">US Core relatedperson</a></td>
   </tr>
 </table>
 
@@ -258,6 +270,10 @@ CRD responses might include:
   <tr>
     <td/>
     <td><a href="{{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-practitionerrole.html">hrex-practitionerrole<sup>†</sup></a></td>
+  </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-relatedperson.html">US Core relatedperson</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-servicerequest.html">profile-servicerequest</a></td>
@@ -353,6 +369,10 @@ CRD responses might include:
   <tr>
     <td/>
     <td><a href="{{site.data.fhir.ver.hrex}}/StructureDefinition-hrex-practitionerrole.html">hrex-practitionerrole<sup>†</sup></a></td>
+  </tr>
+  <tr>
+    <td/>
+    <td><a href="{{site.data.fhir.ver.uscore7}}/StructureDefinition-us-core-relatedperson.html">US Core relatedperson</a></td>
   </tr>
   <tr>
     <td><a href="StructureDefinition-profile-servicerequest.html">profile-servicerequest</a></td>
