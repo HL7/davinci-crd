@@ -28,7 +28,7 @@
         <key value="crd-resfc-1"/>
         <severity value="error"/>
         <human value="Each suggestion must include a Task create action"/>
-        <expression value="actions.where(resource is Task).exists()"/>
+        <expression value="actions.where(type = 'create' and resource is Task).exists()"/>
       </constraint>
 			<mustSupport value="true"/>
 		</element>
