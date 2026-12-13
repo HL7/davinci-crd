@@ -33,8 +33,9 @@ Description: "This profile specifies additional constraints on the US Core Medic
   * ^comment = "potentially relevant for CRD in some situations."
 * authoredOn 1..
 * requester 1.. MS
-//* requester only Reference(CRDPractitioner or HRexPractitionerRole)
-* requester only Reference(CRDPractitioner)
+* requester only Reference(CRDPractitioner or HRexPractitionerRole)
+  * ^type[0].targetProfile[0].extension[$typeMS].valueBoolean = true
+  * ^type[0].targetProfile[1].extension[$typeMS].valueBoolean = true
 * performer MS
 * performer only Reference(CRDPractitioner or HRexPractitionerRole)
   * ^type[0].targetProfile[0].extension[$typeMS].valueBoolean = true
